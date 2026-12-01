@@ -1,0 +1,18 @@
+{
+  "command": [
+    "C:\\Users\\wang479\\miniconda3\\python.exe",
+    "-B",
+    "-u",
+    "C:\\Users\\wang479\\Downloads\\sub-KG-extractor\\decision_models\\google_decisions_nalt.py",
+    "--benchmark",
+    "pest_management",
+    "--output-dir",
+    "C:\\Users\\wang479\\Downloads\\sub-KG-extractor\\decision_models\\results\\nalt\\pest_management\\gemini-decision-1\\20261201T112830Z"
+  ],
+  "started_at_utc": "2026-12-01T11:28:30.949970+00:00",
+  "finished_at_utc": "2026-12-01T11:30:39.128698+00:00",
+  "process_wall_seconds": 128.17835360000026,
+  "exit_code": 0,
+  "status": "complete",
+  "run_dir": "decision_models/results/nalt/pest_management/gemini-decision-1/20261201T112830Z"
+}

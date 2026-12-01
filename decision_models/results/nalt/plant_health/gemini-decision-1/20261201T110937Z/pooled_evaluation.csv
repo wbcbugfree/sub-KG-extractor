@@ -1,0 +1,810 @@
+uri,prefLabel,gold_include,visited,final_classification,model_classification,decision_source,p_include,p_exclude
+https://lod.nal.usda.gov/nalt/1223,16SrI (Aster yellows group),False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/1258,16SrIV (Coconut lethal yellows group),False,True,EXCLUDE,EXCLUDE,google_decisions,0.11372926257432311,0.8862707374256769
+https://lod.nal.usda.gov/nalt/729,abiotic stress,False,True,INCLUDE,INCLUDE,google_decisions,0.6938855518655345,0.30611444813446553
+https://lod.nal.usda.gov/nalt/70456,acid rain,False,True,EXCLUDE,EXCLUDE,google_decisions,0.017291454157892315,0.9827085458421078
+https://lod.nal.usda.gov/nalt/154508,actinorhizae,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/316327,acute oak decline,True,True,INCLUDE,INCLUDE,google_decisions,0.9887669037783702,0.011233096221629865
+https://lod.nal.usda.gov/nalt/703,adenoma,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136780,aerial spraying,False,True,EXCLUDE,EXCLUDE,google_decisions,0.026292728095461057,0.973707271904539
+https://lod.nal.usda.gov/nalt/301719,agricultural productivity,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/5537,Agrobacterium radiobacter,False,True,EXCLUDE,EXCLUDE,google_decisions,0.009217642663652981,0.9907823573363471
+https://lod.nal.usda.gov/nalt/196151,agroinfiltration,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/6025,Albugo,False,True,EXCLUDE,EXCLUDE,google_decisions,0.025650880544200023,0.9743491194558
+https://lod.nal.usda.gov/nalt/214239,almond leaf scorch,True,True,INCLUDE,INCLUDE,google_decisions,0.9947204184077131,0.005279581592286813
+https://lod.nal.usda.gov/nalt/6768,almonds,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0012336179063110043,0.998766382093689
+https://lod.nal.usda.gov/nalt/7077,Alternaria alternata,False,True,EXCLUDE,EXCLUDE,google_decisions,0.013397056466818519,0.9866029435331816
+https://lod.nal.usda.gov/nalt/324036,Alternaria arborescens,False,True,EXCLUDE,EXCLUDE,google_decisions,0.005692100251909529,0.9943078997480904
+https://lod.nal.usda.gov/nalt/343376,Alternaria brown spot,True,True,INCLUDE,INCLUDE,google_decisions,0.9887918769232311,0.011208123076768812
+https://lod.nal.usda.gov/nalt/8468,analytical methods,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/8929,Anguinidae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.00948686079231543,0.9905131392076846
+https://lod.nal.usda.gov/nalt/325,animal injuries,False,True,EXCLUDE,EXCLUDE,google_decisions,0.003622862143751178,0.9963771378562489
+https://lod.nal.usda.gov/nalt/732,animal stress,False,True,EXCLUDE,EXCLUDE,google_decisions,0.025728360982165157,0.9742716390178349
+https://lod.nal.usda.gov/nalt/9084,animal welfare,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/10052,anthracnose,True,True,INCLUDE,INCLUDE,google_decisions,0.967342532805757,0.03265746719424293
+https://lod.nal.usda.gov/nalt/3054,anti-infective agents,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0051428406849591685,0.9948571593150408
+https://lod.nal.usda.gov/nalt/10142,anti-infective properties,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/10184,antibiotic resistance,False,True,EXCLUDE,EXCLUDE,google_decisions,0.00602892768869789,0.9939710723113022
+https://lod.nal.usda.gov/nalt/331461,antibrowning agents,False,True,EXCLUDE,EXCLUDE,google_decisions,0.032850347372456935,0.967149652627543
+https://lod.nal.usda.gov/nalt/71923,anticarcinogenic agents,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/877,antimicrobial proteins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/71981,antineoplastic activity,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/3816,antineoplastic agents,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/10687,Aphelenchidae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.005639639179036365,0.9943603608209636
+https://lod.nal.usda.gov/nalt/10691,Aphelenchoididae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.017276873872474587,0.9827231261275253
+https://lod.nal.usda.gov/nalt/11242,apoptosis,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/310277,apple proliferation disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9952146546614933,0.004785345338506711
+https://lod.nal.usda.gov/nalt/72098,apple scab,True,True,INCLUDE,INCLUDE,google_decisions,0.989826519495815,0.010173480504184948
+https://lod.nal.usda.gov/nalt/11308,apples,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0031746378458192975,0.9968253621541806
+https://lod.nal.usda.gov/nalt/3096,Arecaceae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.006275052907529965,0.9937249470924701
+https://lod.nal.usda.gov/nalt/4983,Armillaria,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03910114543700755,0.9608988545629925
+https://lod.nal.usda.gov/nalt/300759,Armillaria root rot,True,True,INCLUDE,INCLUDE,google_decisions,0.9749198458172849,0.02508015418271512
+https://lod.nal.usda.gov/nalt/13231,aster yellows,True,True,INCLUDE,INCLUDE,google_decisions,0.9888708255788716,0.011129174421128379
+https://lod.nal.usda.gov/nalt/1227,Aster yellows phytoplasma,False,True,EXCLUDE,EXCLUDE,google_decisions,0.21669029706065343,0.7833097029393467
+https://lod.nal.usda.gov/nalt/206099,autophagy,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/2350,bacteria,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0077961377050662665,0.9922038622949338
+https://lod.nal.usda.gov/nalt/342641,bacterial brown spot,True,True,INCLUDE,INCLUDE,google_decisions,0.9873995193688628,0.012600480631137043
+https://lod.nal.usda.gov/nalt/250627,bacterial canker,True,True,INCLUDE,INCLUDE,google_decisions,0.9930862959898147,0.006913704010185335
+https://lod.nal.usda.gov/nalt/15131,bacterial diseases of plants,True,True,INCLUDE,INCLUDE,google_decisions,0.9844656630121935,0.015534336987806346
+https://lod.nal.usda.gov/nalt/8545,bacterial infections,False,True,EXCLUDE,EXCLUDE,google_decisions,0.006955802223177755,0.9930441977768222
+https://lod.nal.usda.gov/nalt/326052,bacterial leaf streak,True,True,INCLUDE,INCLUDE,google_decisions,0.9952763884565826,0.004723611543417363
+https://lod.nal.usda.gov/nalt/222118,bacterial ring rot,True,True,INCLUDE,INCLUDE,google_decisions,0.9979733503238574,0.0020266496761426798
+https://lod.nal.usda.gov/nalt/325534,bacterial soft rot,True,True,INCLUDE,INCLUDE,google_decisions,0.9860844191051698,0.013915580894830278
+https://lod.nal.usda.gov/nalt/331424,bacterial speck,True,True,INCLUDE,INCLUDE,google_decisions,0.9931063399706013,0.006893660029398656
+https://lod.nal.usda.gov/nalt/15135,bacterial wetwood,True,True,INCLUDE,INCLUDE,google_decisions,0.9909826506810367,0.009017349318963348
+https://lod.nal.usda.gov/nalt/15136,bacterial wilt,True,True,INCLUDE,INCLUDE,google_decisions,0.9891853070726541,0.010814692927345942
+https://lod.nal.usda.gov/nalt/209963,basic reproduction number,False,True,EXCLUDE,EXCLUDE,google_decisions,0.020495293919971326,0.9795047060800286
+https://lod.nal.usda.gov/nalt/285882,bean rust,True,True,INCLUDE,INCLUDE,google_decisions,0.9717197940929159,0.028280205907084254
+https://lod.nal.usda.gov/nalt/16204,beans,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0007195176058446723,0.9992804823941553
+https://lod.nal.usda.gov/nalt/300802,beech bark disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9889826307603572,0.0110173692396428
+https://lod.nal.usda.gov/nalt/16338,Beet necrotic yellow vein virus,False,True,EXCLUDE,EXCLUDE,google_decisions,0.4597227187603758,0.5402772812396243
+https://lod.nal.usda.gov/nalt/1757,behavior disorders,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/16539,Belonolaimidae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.017866770766731016,0.9821332292332691
+https://lod.nal.usda.gov/nalt/114,biological resistance,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/17220,biopesticides,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/17515,biosecurity,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/5282,bioterrorism,False,True,EXCLUDE,EXCLUDE,google_decisions,0.025221715706435287,0.9747782842935647
+https://lod.nal.usda.gov/nalt/196568,biotic stress,False,True,INCLUDE,INCLUDE,google_decisions,0.5370186241116541,0.46298137588834587
+https://lod.nal.usda.gov/nalt/106,birds,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/735,bites and stings,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0051633457209984985,0.9948366542790016
+https://lod.nal.usda.gov/nalt/11311,bitter pit,True,True,INCLUDE,INCLUDE,google_decisions,0.9705225040648889,0.029477495935111033
+https://lod.nal.usda.gov/nalt/316281,black pod rot,True,True,INCLUDE,INCLUDE,google_decisions,0.9874114214472133,0.012588578552786724
+https://lod.nal.usda.gov/nalt/198760,black point disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9771030359918479,0.022896964008152117
+https://lod.nal.usda.gov/nalt/235049,black root rot,True,True,INCLUDE,INCLUDE,google_decisions,0.9846856516248796,0.015314348375120393
+https://lod.nal.usda.gov/nalt/263011,black shank disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9817432805024903,0.018256719497509653
+https://lod.nal.usda.gov/nalt/17811,black Sigatoka,True,True,INCLUDE,INCLUDE,google_decisions,0.9957648417002847,0.004235158299715324
+https://lod.nal.usda.gov/nalt/292365,blackleg of crucifers,True,True,INCLUDE,INCLUDE,google_decisions,0.9905355554701685,0.009464444529831664
+https://lod.nal.usda.gov/nalt/292378,blackleg of potato,True,True,INCLUDE,INCLUDE,google_decisions,0.9912843487604357,0.008715651239564165
+https://lod.nal.usda.gov/nalt/17904,blast disease,True,True,INCLUDE,INCLUDE,google_decisions,0.990060597647519,0.009939402352481069
+https://lod.nal.usda.gov/nalt/942,blight,True,True,INCLUDE,INCLUDE,google_decisions,0.9571638469016527,0.04283615309834722
+https://lod.nal.usda.gov/nalt/196168,blister rust,True,True,INCLUDE,INCLUDE,google_decisions,0.9702898188641561,0.029710181135843797
+https://lod.nal.usda.gov/nalt/18240,blue-stain fungi,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/266495,Blueberry mosaic associated virus,False,True,INCLUDE,INCLUDE,google_decisions,0.801075249834558,0.19892475016544206
+https://lod.nal.usda.gov/nalt/266497,blueberry mosaic disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9935428247801321,0.006457175219867952
+https://lod.nal.usda.gov/nalt/18657,boring insects,False,True,EXCLUDE,EXCLUDE,google_decisions,0.11105126540184633,0.8889487345981537
+https://lod.nal.usda.gov/nalt/162,botany,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0005741804767734179,0.9994258195232266
+https://lod.nal.usda.gov/nalt/18851,Botrytis cinerea,False,True,EXCLUDE,EXCLUDE,google_decisions,0.02398349202145555,0.9760165079785446
+https://lod.nal.usda.gov/nalt/336998,boxwood blight,True,True,INCLUDE,INCLUDE,google_decisions,0.9923135528582963,0.007686447141703771
+https://lod.nal.usda.gov/nalt/300222,brain neoplasms,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/6585,Brassicaceae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.006445243124206922,0.993554756875793
+https://lod.nal.usda.gov/nalt/715,breast neoplasms,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/23905,Bretziella fagacearum,False,True,EXCLUDE,EXCLUDE,google_decisions,0.05231079505060702,0.9476892049493931
+https://lod.nal.usda.gov/nalt/316252,brown rot disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9689703240308164,0.031029675969183667
+https://lod.nal.usda.gov/nalt/20087,brown-rot fungi,False,True,EXCLUDE,EXCLUDE,google_decisions,0.11418300039606794,0.885816999603932
+https://lod.nal.usda.gov/nalt/300977,browse plants,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/20122,browsing,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/301007,browsing damage,True,True,EXCLUDE,EXCLUDE,google_decisions,0.49722817399454616,0.5027718260054539
+https://lod.nal.usda.gov/nalt/20170,bruising (plant),True,True,INCLUDE,INCLUDE,google_decisions,0.9633169070100627,0.036683092989937306
+https://lod.nal.usda.gov/nalt/226178,buckeye rot,True,True,INCLUDE,INCLUDE,google_decisions,0.9823055789000351,0.017694421099964854
+https://lod.nal.usda.gov/nalt/333384,bud galls,True,True,INCLUDE,INCLUDE,google_decisions,0.9717774957908307,0.028222504209169223
+https://lod.nal.usda.gov/nalt/222403,bud sport,False,True,EXCLUDE,EXCLUDE,google_decisions,0.026827123667656022,0.973172876332344
+https://lod.nal.usda.gov/nalt/220990,bull's eye rot,True,True,INCLUDE,INCLUDE,google_decisions,0.9888711642582256,0.011128835741774309
+https://lod.nal.usda.gov/nalt/314636,burl wood,False,True,EXCLUDE,EXCLUDE,google_decisions,0.062193387157951245,0.9378066128420488
+https://lod.nal.usda.gov/nalt/9282,burns (injuries),False,True,EXCLUDE,EXCLUDE,google_decisions,0.04082442245360081,0.9591755775463993
+https://lod.nal.usda.gov/nalt/305617,butt rot,True,True,INCLUDE,INCLUDE,google_decisions,0.9779160974969034,0.02208390250309642
+https://lod.nal.usda.gov/nalt/337056,butternut canker,True,True,INCLUDE,INCLUDE,google_decisions,0.9967800875311954,0.003219912468804451
+https://lod.nal.usda.gov/nalt/20670,Buxus,False,True,EXCLUDE,EXCLUDE,google_decisions,0.002975137413091272,0.9970248625869087
+https://lod.nal.usda.gov/nalt/19478,cabbage,False,True,EXCLUDE,EXCLUDE,google_decisions,0.003070841189640887,0.996929158810359
+https://lod.nal.usda.gov/nalt/336999,Calonectria henricotiae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04214728956354847,0.9578527104364516
+https://lod.nal.usda.gov/nalt/336987,Calonectria pseudonaviculata,False,True,EXCLUDE,EXCLUDE,google_decisions,0.049112524124833946,0.950887475875166
+https://lod.nal.usda.gov/nalt/316946,cancer vaccines,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/21812,Candidatus Liberibacter,False,True,EXCLUDE,EXCLUDE,google_decisions,0.015544818163570225,0.9844551818364298
+https://lod.nal.usda.gov/nalt/1290,Candidatus Phytoplasma mali,False,True,EXCLUDE,EXCLUDE,google_decisions,0.06227420437106277,0.9377257956289373
+https://lod.nal.usda.gov/nalt/943,cankers (plants),True,True,INCLUDE,INCLUDE,google_decisions,0.9834720889767313,0.016527911023268678
+https://lod.nal.usda.gov/nalt/22355,carcinogenesis,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/704,carcinoma,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/1260,Carludovica palmata leaf yellowing phytoplasma,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136654,caspase-1,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136675,caspase-10,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136677,caspase-11,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136679,caspase-12,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136660,caspase-2,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136662,caspase-3,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136664,caspase-4,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136666,caspase-5,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136669,caspase-6,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136667,caspase-7,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136671,caspase-8,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136674,caspase-9,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136653,caspases,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/22867,Castanea sativa,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0013973527107570282,0.9986026472892429
+https://lod.nal.usda.gov/nalt/342466,cedar apple rust,True,True,INCLUDE,INCLUDE,google_decisions,0.9552537852625844,0.044746214737415614
+https://lod.nal.usda.gov/nalt/232248,cell cycle checkpoints,False,True,EXCLUDE,EXCLUDE,google_decisions,0.004913484554479024,0.9950865154455208
+https://lod.nal.usda.gov/nalt/11245,cell death,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/23356,cell physiology,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/23357,cell proliferation,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/264819,cell senescence,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/3069,Cephalobidae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.018603414904830324,0.9813965850951697
+https://lod.nal.usda.gov/nalt/23908,Ceratocystis ulmi,False,True,EXCLUDE,EXCLUDE,google_decisions,0.050996270849095894,0.9490037291509043
+https://lod.nal.usda.gov/nalt/301230,ceratoulmin,False,True,EXCLUDE,EXCLUDE,google_decisions,0.09124726893319712,0.9087527310668029
+https://lod.nal.usda.gov/nalt/24011,Cercospora,False,True,EXCLUDE,EXCLUDE,google_decisions,0.018633038767689368,0.9813669612323107
+https://lod.nal.usda.gov/nalt/24019,Cercospora sojina,False,True,EXCLUDE,EXCLUDE,google_decisions,0.1201955486756078,0.8798044513243921
+https://lod.nal.usda.gov/nalt/24020,Cercospora zeae-maydis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04840736211921093,0.9515926378807891
+https://lod.nal.usda.gov/nalt/340145,cercosporiosis,True,True,INCLUDE,INCLUDE,google_decisions,0.9706971049742676,0.02930289502573238
+https://lod.nal.usda.gov/nalt/277933,charcoal rot,True,True,INCLUDE,INCLUDE,google_decisions,0.9910377246189952,0.008962275381004716
+https://lod.nal.usda.gov/nalt/173,chemical analysis,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/10478,chemical constituents of plants,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/24718,chemoprevention,False,True,EXCLUDE,EXCLUDE,google_decisions,0.01688585465177483,0.9831141453482252
+https://lod.nal.usda.gov/nalt/75612,chestnut blight,True,True,INCLUDE,INCLUDE,google_decisions,0.9948722353057213,0.005127764694278683
+https://lod.nal.usda.gov/nalt/24945,chilling injury,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/25275,chlamydospores,False,True,EXCLUDE,EXCLUDE,google_decisions,0.06777096967374395,0.9322290303262559
+https://lod.nal.usda.gov/nalt/944,chlorosis,True,True,INCLUDE,INCLUDE,google_decisions,0.8630635010704717,0.13693649892952833
+https://lod.nal.usda.gov/nalt/216696,chocolate spot disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9966419705395042,0.003358029460495708
+https://lod.nal.usda.gov/nalt/234078,Cicadulina bipunctata,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03222503647229721,0.9677749635277029
+https://lod.nal.usda.gov/nalt/278557,cisgenes,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/278562,cisgenic plants,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/4824,Citrus,False,True,EXCLUDE,EXCLUDE,google_decisions,0.003557700959314399,0.9964422990406855
+https://lod.nal.usda.gov/nalt/288429,citrus black spot,True,True,INCLUDE,INCLUDE,google_decisions,0.9899403395875228,0.010059660412477097
+https://lod.nal.usda.gov/nalt/326984,citrus canker,True,True,INCLUDE,INCLUDE,google_decisions,0.9928202760906234,0.0071797239093765435
+https://lod.nal.usda.gov/nalt/16721,citrus fruits,False,True,EXCLUDE,EXCLUDE,google_decisions,0.00317878732272027,0.9968212126772796
+https://lod.nal.usda.gov/nalt/15137,citrus variegated chlorosis,True,True,INCLUDE,INCLUDE,google_decisions,0.9646170740582375,0.03538292594176247
+https://lod.nal.usda.gov/nalt/15217,Clavibacter,False,True,EXCLUDE,EXCLUDE,google_decisions,0.004401184918688168,0.9955988150813118
+https://lod.nal.usda.gov/nalt/11130,Clavibacter michiganensis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.01711178773208358,0.9828882122679163
+https://lod.nal.usda.gov/nalt/26718,Claviceps purpurea,False,True,EXCLUDE,EXCLUDE,google_decisions,0.07168277956962088,0.9283172204303792
+https://lod.nal.usda.gov/nalt/235607,clubroot,True,True,INCLUDE,INCLUDE,google_decisions,0.9933606980950873,0.006639301904912728
+https://lod.nal.usda.gov/nalt/192970,cobweb disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9433837495109751,0.05661625048902473
+https://lod.nal.usda.gov/nalt/1261,Coconut lethal yellowing phytoplasma,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/27703,coffee beans,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0028555505094329785,0.9971444494905671
+https://lod.nal.usda.gov/nalt/263008,coffee berry disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9892520292356631,0.010747970764336926
+https://lod.nal.usda.gov/nalt/27767,cold,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/1139,cold injury,False,True,EXCLUDE,EXCLUDE,google_decisions,0.47796866238669133,0.5220313376133087
+https://lod.nal.usda.gov/nalt/277273,cold shock response,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/1730,cold stress,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136,cold tolerance,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/27940,Colletotrichum acutatum,False,True,EXCLUDE,EXCLUDE,google_decisions,0.028919719003219033,0.9710802809967809
+https://lod.nal.usda.gov/nalt/263009,Colletotrichum kahawae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.10650258183396648,0.8934974181660336
+https://lod.nal.usda.gov/nalt/28019,color,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/717,colorectal neoplasms,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/339101,comandra blister rust,True,True,INCLUDE,INCLUDE,google_decisions,0.9815323236032193,0.01846767639678079
+https://lod.nal.usda.gov/nalt/314238,cone and seed pests,True,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/26788,congenital abnormalities,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/278493,conidiomata,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/28535,conifer needles,False,True,EXCLUDE,EXCLUDE,google_decisions,0.08412493006618708,0.915875069933813
+https://lod.nal.usda.gov/nalt/28532,conifers,False,True,EXCLUDE,EXCLUDE,google_decisions,0.010617909386778491,0.9893820906132216
+https://lod.nal.usda.gov/nalt/316342,corn rust,True,True,INCLUDE,INCLUDE,google_decisions,0.9849821788601203,0.015017821139879607
+https://lod.nal.usda.gov/nalt/15218,Corynebacterium,False,True,EXCLUDE,EXCLUDE,google_decisions,0.00356894971631702,0.996431050283683
+https://lod.nal.usda.gov/nalt/21389,Criconematidae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.018369605294252654,0.9816303947057473
+https://lod.nal.usda.gov/nalt/30063,Cristulariella,False,True,EXCLUDE,EXCLUDE,google_decisions,0.057802574593473294,0.9421974254065268
+https://lod.nal.usda.gov/nalt/30097,Cronartium comandrae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.030869274377095697,0.9691307256229044
+https://lod.nal.usda.gov/nalt/30099,Cronartium fusiforme,False,True,EXCLUDE,EXCLUDE,google_decisions,0.23681981192315846,0.7631801880768416
+https://lod.nal.usda.gov/nalt/30101,Cronartium ribicola,False,True,EXCLUDE,EXCLUDE,google_decisions,0.05048547755607651,0.9495145224439234
+https://lod.nal.usda.gov/nalt/17518,crop biosecurity,False,True,EXCLUDE,EXCLUDE,google_decisions,0.1276558046798707,0.8723441953201292
+https://lod.nal.usda.gov/nalt/30113,crop damage,True,True,INCLUDE,INCLUDE,google_decisions,0.7131999309557602,0.2868000690442397
+https://lod.nal.usda.gov/nalt/30118,crop entomology,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/30125,crop insurance,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/30114,crop losses,False,True,EXCLUDE,EXCLUDE,google_decisions,0.46997777437990396,0.530022225620096
+https://lod.nal.usda.gov/nalt/16,crop production,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/7140,crops,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/30260,crown galls,True,True,INCLUDE,INCLUDE,google_decisions,0.984435676592064,0.015564323407935968
+https://lod.nal.usda.gov/nalt/30264,crown rot,True,True,INCLUDE,INCLUDE,google_decisions,0.9826791226340317,0.017320877365968428
+https://lod.nal.usda.gov/nalt/189057,crown rust,True,True,INCLUDE,INCLUDE,google_decisions,0.9769850890634691,0.02301491093653084
+https://lod.nal.usda.gov/nalt/24785,Cryphonectria parasitica,False,True,EXCLUDE,EXCLUDE,google_decisions,0.09971737036132733,0.9002826296386728
+https://lod.nal.usda.gov/nalt/30451,crystal proteins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/6737,Cynipidae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.08204310794846115,0.9179568920515389
+https://lod.nal.usda.gov/nalt/31320,cyst nematodes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.16813410369400758,0.8318658963059924
+https://lod.nal.usda.gov/nalt/31687,damping off,True,True,INCLUDE,INCLUDE,google_decisions,0.9795373030740998,0.020462696925900196
+https://lod.nal.usda.gov/nalt/264095,death domain receptors,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/302009,debarking,False,True,EXCLUDE,EXCLUDE,google_decisions,0.005629616910186414,0.9943703830898135
+https://lod.nal.usda.gov/nalt/20101,decay fungi,False,True,INCLUDE,INCLUDE,google_decisions,0.6832795672199937,0.3167204327800062
+https://lod.nal.usda.gov/nalt/302015,decay prevention,False,True,EXCLUDE,EXCLUDE,google_decisions,0.45381634842935803,0.546183651570642
+https://lod.nal.usda.gov/nalt/150,decay resistance,False,True,EXCLUDE,EXCLUDE,google_decisions,0.06821769574654729,0.9317823042534527
+https://lod.nal.usda.gov/nalt/31898,decayed wood,False,True,INCLUDE,INCLUDE,google_decisions,0.7227346134603384,0.27726538653966165
+https://lod.nal.usda.gov/nalt/4265,decision making,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/31919,decline,True,True,INCLUDE,INCLUDE,google_decisions,0.9168439956448339,0.08315600435516604
+https://lod.nal.usda.gov/nalt/17980,decolorization,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/218,defoliants,False,True,EXCLUDE,EXCLUDE,google_decisions,0.023054053310536587,0.9769459466894633
+https://lod.nal.usda.gov/nalt/314192,defoliating insects,False,True,EXCLUDE,EXCLUDE,google_decisions,0.15822083940271514,0.8417791605972849
+https://lod.nal.usda.gov/nalt/12578,defoliation,True,True,INCLUDE,INCLUDE,google_decisions,0.6112079400205385,0.38879205997946154
+https://lod.nal.usda.gov/nalt/302040,dendroecology,False,True,EXCLUDE,EXCLUDE,google_decisions,0.011448395408498806,0.9885516045915012
+https://lod.nal.usda.gov/nalt/32028,desiccation (plant physiology),False,True,EXCLUDE,EXCLUDE,google_decisions,0.0718931297904891,0.928106870209511
+https://lod.nal.usda.gov/nalt/68659,deworming,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0017847802130690092,0.998215219786931
+https://lod.nal.usda.gov/nalt/8478,Diagnosis and Recommendation Integrated System,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/12935,Diaphorina citri,False,True,EXCLUDE,EXCLUDE,google_decisions,0.004797304268314958,0.9952026957316851
+https://lod.nal.usda.gov/nalt/203547,Dickeya,False,True,EXCLUDE,EXCLUDE,google_decisions,0.046902240965989384,0.9530977590340105
+https://lod.nal.usda.gov/nalt/33319,die-off,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/945,dieback,True,True,INCLUDE,INCLUDE,google_decisions,0.9662341524421894,0.033765847557810605
+https://lod.nal.usda.gov/nalt/9330,diet-related diseases,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/286248,digestive system neoplasms,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/30128,disaster assistance,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/28021,discoloration,False,True,EXCLUDE,EXCLUDE,google_decisions,0.3049970151186212,0.6950029848813789
+https://lod.nal.usda.gov/nalt/290,disease control,False,True,INCLUDE,INCLUDE,google_decisions,0.5608996207412749,0.43910037925872525
+https://lod.nal.usda.gov/nalt/34018,disease control programs,False,True,EXCLUDE,EXCLUDE,google_decisions,0.42262331182648527,0.5773766881735147
+https://lod.nal.usda.gov/nalt/34033,disease incidence,False,True,INCLUDE,INCLUDE,google_decisions,0.9083854557239341,0.09161454427606583
+https://lod.nal.usda.gov/nalt/9121,disease models,False,True,EXCLUDE,EXCLUDE,google_decisions,0.34592564306262397,0.654074356937376
+https://lod.nal.usda.gov/nalt/137580,disease occurrence,False,True,INCLUDE,INCLUDE,google_decisions,0.6815388472981366,0.3184611527018634
+https://lod.nal.usda.gov/nalt/34041,disease prevalence,False,True,INCLUDE,INCLUDE,google_decisions,0.8549132657242063,0.1450867342757937
+https://lod.nal.usda.gov/nalt/34019,disease prevention,False,True,INCLUDE,INCLUDE,google_decisions,0.7784756884495507,0.22152431155044922
+https://lod.nal.usda.gov/nalt/17543,disease surveillance,False,True,INCLUDE,INCLUDE,google_decisions,0.8144073680372901,0.18559263196270992
+https://lod.nal.usda.gov/nalt/142441,disease surveys,False,True,INCLUDE,INCLUDE,google_decisions,0.9205623380396172,0.07943766196038295
+https://lod.nal.usda.gov/nalt/67893,disease-free plants,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0315983900258243,0.9684016099741758
+https://lod.nal.usda.gov/nalt/26854923,diseases and disorders (animal and human),False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/322,diseases and disorders (animals and humans),False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/34020,disinfection,False,True,EXCLUDE,EXCLUDE,google_decisions,0.20102445619360293,0.798975543806397
+https://lod.nal.usda.gov/nalt/302024,disturbed land,False,True,EXCLUDE,EXCLUDE,google_decisions,0.005162698392932011,0.994837301607068
+https://lod.nal.usda.gov/nalt/10095,disturbed soils,False,True,EXCLUDE,EXCLUDE,google_decisions,0.00833019924694887,0.9916698007530512
+https://lod.nal.usda.gov/nalt/11246,DNA fragmentation,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/8128,Dolichodoridae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.030903815159257164,0.9690961848407428
+https://lod.nal.usda.gov/nalt/34384,Dorylaimidae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.040574139531174856,0.9594258604688252
+https://lod.nal.usda.gov/nalt/34450,downy mildew,True,True,INCLUDE,INCLUDE,google_decisions,0.9765903036341137,0.023409696365886343
+https://lod.nal.usda.gov/nalt/33990,drought,False,True,EXCLUDE,EXCLUDE,google_decisions,0.01961612003795217,0.9803838799620479
+https://lod.nal.usda.gov/nalt/302120,drought injury,False,True,INCLUDE,INCLUDE,google_decisions,0.9582175714714725,0.041782428528527475
+https://lod.nal.usda.gov/nalt/137,drought tolerance,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03519183307721101,0.964808166922789
+https://lod.nal.usda.gov/nalt/78372,Dutch elm disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9769490384417037,0.023050961558296425
+https://lod.nal.usda.gov/nalt/30657,dwarf cultivars,False,True,EXCLUDE,EXCLUDE,google_decisions,0.017191916080004182,0.9828080839199957
+https://lod.nal.usda.gov/nalt/34954,dwarfing,False,True,INCLUDE,INCLUDE,google_decisions,0.6583244146427726,0.3416755853572275
+https://lod.nal.usda.gov/nalt/209762,ear blight,True,True,INCLUDE,INCLUDE,google_decisions,0.9907849555898752,0.009215044410124785
+https://lod.nal.usda.gov/nalt/35078,ear rot,True,True,INCLUDE,INCLUDE,google_decisions,0.9672056586496098,0.03279434135039018
+https://lod.nal.usda.gov/nalt/20571,economic analysis,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/5431,economic outlook and situation,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/30115,economic threshold,False,True,EXCLUDE,EXCLUDE,google_decisions,0.4039750603321927,0.5960249396678073
+https://lod.nal.usda.gov/nalt/35861,edible vaccines,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/210530,elicitors,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/248017,Elsinoe batatas,False,True,EXCLUDE,EXCLUDE,google_decisions,0.3683280257628505,0.6316719742371495
+https://lod.nal.usda.gov/nalt/36798,embolism,True,True,EXCLUDE,EXCLUDE,google_decisions,0.1514709782645445,0.8485290217354554
+https://lod.nal.usda.gov/nalt/283802,endemic diseases,False,True,EXCLUDE,EXCLUDE,google_decisions,0.043409970635103996,0.956590029364896
+https://lod.nal.usda.gov/nalt/37050,endomycorrhizae,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/37053,endoparasites,False,True,EXCLUDE,EXCLUDE,google_decisions,0.013851399100820602,0.9861486008991793
+https://lod.nal.usda.gov/nalt/37056,endophytes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.027907740049505463,0.9720922599504945
+https://lod.nal.usda.gov/nalt/37062,endoplasmic reticulum,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/298985,endoplasmic reticulum stress,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/15211,Enterobacter nimipressuralis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03643486506791694,0.9635651349320832
+https://lod.nal.usda.gov/nalt/2715,environmental degradation,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0016096249891360936,0.9983903750108638
+https://lod.nal.usda.gov/nalt/37565,epidemiological studies,False,True,EXCLUDE,EXCLUDE,google_decisions,0.12087430824400312,0.8791256917559969
+https://lod.nal.usda.gov/nalt/149,epidemiology,False,True,EXCLUDE,EXCLUDE,google_decisions,0.14781447711338938,0.8521855228866106
+https://lod.nal.usda.gov/nalt/946,epinasty,True,True,EXCLUDE,EXCLUDE,google_decisions,0.48860794798215273,0.5113920520178472
+https://lod.nal.usda.gov/nalt/26720,ergot,True,True,INCLUDE,INCLUDE,google_decisions,0.792763981461094,0.20723601853890602
+https://lod.nal.usda.gov/nalt/19967,ergot alkaloids,False,True,EXCLUDE,EXCLUDE,google_decisions,0.08416328408893375,0.9158367159110663
+https://lod.nal.usda.gov/nalt/15219,Erwinia,False,True,EXCLUDE,EXCLUDE,google_decisions,0.028025493459798115,0.9719745065402018
+https://lod.nal.usda.gov/nalt/14615,Erwinia amylovora,False,True,EXCLUDE,EXCLUDE,google_decisions,0.042688585520585326,0.9573114144794146
+https://lod.nal.usda.gov/nalt/136950,etiological agents,False,True,EXCLUDE,EXCLUDE,google_decisions,0.12263625584637011,0.8773637441536299
+https://lod.nal.usda.gov/nalt/137344,exposure characterization,False,True,EXCLUDE,EXCLUDE,google_decisions,0.027490328449284163,0.9725096715507159
+https://lod.nal.usda.gov/nalt/7537,Fagus grandifolia,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0026154783508890588,0.9973845216491108
+https://lod.nal.usda.gov/nalt/273869,false smut,True,True,INCLUDE,INCLUDE,google_decisions,0.9860806219051574,0.013919378094842633
+https://lod.nal.usda.gov/nalt/39451,famine,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0172607239153175,0.9827392760846826
+https://lod.nal.usda.gov/nalt/11357,fertilizer application,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/39933,fertilizer injury,True,True,INCLUDE,INCLUDE,google_decisions,0.8172385521315875,0.1827614478684126
+https://lod.nal.usda.gov/nalt/30138,fertilizer requirements,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/705,fibroma,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/341214,fig endosepsis,True,True,INCLUDE,INCLUDE,google_decisions,0.9816046869832371,0.018395313016763018
+https://lod.nal.usda.gov/nalt/40096,figs,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0011183449919944634,0.9988816550080055
+https://lod.nal.usda.gov/nalt/80434,fire blight,True,True,INCLUDE,INCLUDE,google_decisions,0.9930497005619973,0.006950299438002771
+https://lod.nal.usda.gov/nalt/40266,fire scars,True,True,EXCLUDE,EXCLUDE,google_decisions,0.4465394929382032,0.5534605070617967
+https://lod.nal.usda.gov/nalt/33321,fish kills,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/40586,flooded conditions,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/139,flooding tolerance,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/302253,foliage plants,False,True,EXCLUDE,EXCLUDE,google_decisions,0.05002075410196523,0.9499792458980348
+https://lod.nal.usda.gov/nalt/40782,foliar diseases,True,True,INCLUDE,INCLUDE,google_decisions,0.9886506266579331,0.011349373342066768
+https://lod.nal.usda.gov/nalt/17374,food spoilage,False,True,EXCLUDE,EXCLUDE,google_decisions,0.007253461168619067,0.9927465388313809
+https://lod.nal.usda.gov/nalt/23651,FoodNet (CDC),False,True,EXCLUDE,EXCLUDE,google_decisions,0.013864171513049799,0.9861358284869501
+https://lod.nal.usda.gov/nalt/41082,foot rot (plant),True,True,INCLUDE,INCLUDE,google_decisions,0.9916831666249645,0.008316833375035571
+https://lod.nal.usda.gov/nalt/41127,forest damage,True,True,INCLUDE,INCLUDE,google_decisions,0.544044951863296,0.45595504813670396
+https://lod.nal.usda.gov/nalt/31920,forest decline,True,True,INCLUDE,INCLUDE,google_decisions,0.8669805581621184,0.1330194418378817
+https://lod.nal.usda.gov/nalt/80851,forest diseases,True,True,INCLUDE,INCLUDE,google_decisions,0.9579351855805404,0.04206481441945957
+https://lod.nal.usda.gov/nalt/41128,forest health,True,True,INCLUDE,INCLUDE,google_decisions,0.570930443768666,0.4290695562313341
+https://lod.nal.usda.gov/nalt/41149,forest insects,False,True,EXCLUDE,EXCLUDE,google_decisions,0.011981197342438604,0.9880188026575614
+https://lod.nal.usda.gov/nalt/41137,forest pests,False,True,EXCLUDE,EXCLUDE,google_decisions,0.09284669674880972,0.9071533032511903
+https://lod.nal.usda.gov/nalt/138193,forest restoration,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0366801258893687,0.9633198741106314
+https://lod.nal.usda.gov/nalt/41131,forest trees,False,True,EXCLUDE,EXCLUDE,google_decisions,0.022730201600759982,0.97726979839924
+https://lod.nal.usda.gov/nalt/127300,"Forestry, Wildland Management",False,True,EXCLUDE,EXCLUDE,google_decisions,0.01591114016765694,0.984088859832343
+https://lod.nal.usda.gov/nalt/18644,forests,False,True,EXCLUDE,EXCLUDE,google_decisions,0.003805144848747507,0.9961948551512526
+https://lod.nal.usda.gov/nalt/41500,free-living nematodes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.09282565077242017,0.9071743492275798
+https://lod.nal.usda.gov/nalt/24025,frogeye leaf spot,True,True,INCLUDE,INCLUDE,google_decisions,0.9962781075242686,0.00372189247573143
+https://lod.nal.usda.gov/nalt/41620,frost,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/27771,frost injury,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/301428,frost protection,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/27790,frost resistance,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/9286,frostbite,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/290725,frosty pod rot,True,True,INCLUDE,INCLUDE,google_decisions,0.9945823551792989,0.0054176448207010255
+https://lod.nal.usda.gov/nalt/67851,fruit cracking,True,True,INCLUDE,INCLUDE,google_decisions,0.8963371813288861,0.10366281867111397
+https://lod.nal.usda.gov/nalt/41656,fruit crops,False,True,EXCLUDE,EXCLUDE,google_decisions,0.005999919247148027,0.994000080752852
+https://lod.nal.usda.gov/nalt/17678,fruit diseases,True,True,INCLUDE,INCLUDE,google_decisions,0.9911814672554183,0.008818532744581603
+https://lod.nal.usda.gov/nalt/26543,fruit peels,False,True,EXCLUDE,EXCLUDE,google_decisions,0.005547858183080705,0.9944521418169193
+https://lod.nal.usda.gov/nalt/218474,fungal brown spot,True,True,INCLUDE,INCLUDE,google_decisions,0.984051128255837,0.015948871744162985
+https://lod.nal.usda.gov/nalt/10053,fungal diseases of plants,True,True,INCLUDE,INCLUDE,google_decisions,0.9873141551965419,0.012685844803458232
+https://lod.nal.usda.gov/nalt/41791,fungal wilt,True,True,INCLUDE,INCLUDE,google_decisions,0.9323023838052736,0.06769761619472639
+https://lod.nal.usda.gov/nalt/495,fungi,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0010179337558458843,0.9989820662441541
+https://lod.nal.usda.gov/nalt/298654,fungicide use reduction,False,True,EXCLUDE,EXCLUDE,google_decisions,0.18137221404151266,0.8186277859584874
+https://lod.nal.usda.gov/nalt/32390,Fusarium,False,True,EXCLUDE,EXCLUDE,google_decisions,0.009461996061169192,0.9905380039388307
+https://lod.nal.usda.gov/nalt/81176,Fusarium head blight,True,True,INCLUDE,INCLUDE,google_decisions,0.989498094344678,0.010501905655322078
+https://lod.nal.usda.gov/nalt/259605,Fusarium mangiferae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.013833095334982639,0.9861669046650173
+https://lod.nal.usda.gov/nalt/41947,Fusarium oxysporum f. sp. cubense,False,True,EXCLUDE,EXCLUDE,google_decisions,0.13378899331549815,0.8662110066845018
+https://lod.nal.usda.gov/nalt/41813,Fusarium wilt,True,True,INCLUDE,INCLUDE,google_decisions,0.9970483012671125,0.0029516987328873927
+https://lod.nal.usda.gov/nalt/227578,Fusicladium caryigenum,False,True,EXCLUDE,EXCLUDE,google_decisions,0.05471709576099087,0.9452829042390092
+https://lod.nal.usda.gov/nalt/301610,fusiform rust,True,True,INCLUDE,INCLUDE,google_decisions,0.9823451206317001,0.017654879368299833
+https://lod.nal.usda.gov/nalt/42121,Gaeumannomyces graminis var. graminis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04665084396966141,0.9533491560303387
+https://lod.nal.usda.gov/nalt/23775,Gaeumannomyces graminis var. tritici,False,True,EXCLUDE,EXCLUDE,google_decisions,0.06864131415468627,0.9313586858453138
+https://lod.nal.usda.gov/nalt/276071,gall-inducing insects,False,True,INCLUDE,INCLUDE,google_decisions,0.7093814083338799,0.29061859166612014
+https://lod.nal.usda.gov/nalt/947,galls,True,True,INCLUDE,INCLUDE,google_decisions,0.8871608651410965,0.11283913485890343
+https://lod.nal.usda.gov/nalt/324041,gangrene,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/34051,gene-for-gene relationship,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/18968,genetic disorders,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/42644,genetic transformation,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/81474,genetically modified plants,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/146609,girdling,True,True,INCLUDE,INCLUDE,google_decisions,0.5591725105970595,0.4408274894029405
+https://lod.nal.usda.gov/nalt/317772,glioma,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/43085,Gloeocercospora sorghi,False,True,EXCLUDE,EXCLUDE,google_decisions,0.042474748038919555,0.9575252519610805
+https://lod.nal.usda.gov/nalt/34329,Glycine max,False,True,EXCLUDE,EXCLUDE,google_decisions,0.004753818734230533,0.9952461812657694
+https://lod.nal.usda.gov/nalt/40119,grain and figure,False,True,EXCLUDE,EXCLUDE,google_decisions,0.05053011772030721,0.9494698822796928
+https://lod.nal.usda.gov/nalt/81888,granivores,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/124234,Graphocephala atropunctata,False,True,EXCLUDE,EXCLUDE,google_decisions,0.13067667107056696,0.869323328929433
+https://lod.nal.usda.gov/nalt/228109,gray mold,True,True,INCLUDE,INCLUDE,google_decisions,0.9808583864879145,0.019141613512085605
+https://lod.nal.usda.gov/nalt/21818,greening disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9888552005133923,0.011144799486607728
+https://lod.nal.usda.gov/nalt/248052,grey leaf spot disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9955407522977097,0.004459247702290345
+https://lod.nal.usda.gov/nalt/6700,growth and development,False,True,EXCLUDE,EXCLUDE,google_decisions,0.010708175862503718,0.9892918241374964
+https://lod.nal.usda.gov/nalt/1762,growth disorders,False,True,EXCLUDE,EXCLUDE,google_decisions,0.47109682629695004,0.5289031737030498
+https://lod.nal.usda.gov/nalt/34962,growth retardation,False,True,INCLUDE,INCLUDE,google_decisions,0.5297081607761277,0.47029183922387224
+https://lod.nal.usda.gov/nalt/259065,Guignardia citricarpa,False,True,EXCLUDE,EXCLUDE,google_decisions,0.040662359054407356,0.9593376409455927
+https://lod.nal.usda.gov/nalt/44114,gummosis,True,True,INCLUDE,INCLUDE,google_decisions,0.974278568467606,0.025721431532394017
+https://lod.nal.usda.gov/nalt/315580,gummy stem blight,True,True,INCLUDE,INCLUDE,google_decisions,0.9982434101079863,0.0017565898920137016
+https://lod.nal.usda.gov/nalt/44138,Gymnosporangium juniperi-virginianae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.06174171429279073,0.9382582857072093
+https://lod.nal.usda.gov/nalt/44297,hail,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/253146,hail nets,False,True,EXCLUDE,EXCLUDE,google_decisions,0.11545466607602031,0.8845453339239796
+https://lod.nal.usda.gov/nalt/28789,hand washing,False,True,EXCLUDE,EXCLUDE,google_decisions,0.008360743114243174,0.9916392568857568
+https://lod.nal.usda.gov/nalt/273881,head and neck neoplasms,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/187953,head blight,True,True,INCLUDE,INCLUDE,google_decisions,0.9949737969309614,0.005026203069038508
+https://lod.nal.usda.gov/nalt/188614,head rot,True,True,INCLUDE,INCLUDE,google_decisions,0.9946004639742215,0.005399536025778557
+https://lod.nal.usda.gov/nalt/206431,heart rot,True,True,INCLUDE,INCLUDE,google_decisions,0.9881856246843551,0.011814375315644826
+https://lod.nal.usda.gov/nalt/1140,heat injury,False,True,INCLUDE,INCLUDE,google_decisions,0.9253469048317563,0.07465309516824374
+https://lod.nal.usda.gov/nalt/1731,heat stress,False,True,EXCLUDE,EXCLUDE,google_decisions,0.15638198969926956,0.8436180103007306
+https://lod.nal.usda.gov/nalt/140,heat tolerance,False,True,EXCLUDE,EXCLUDE,google_decisions,0.05340246636520426,0.9465975336347957
+https://lod.nal.usda.gov/nalt/45009,Helminthosporium solani,False,True,EXCLUDE,EXCLUDE,google_decisions,0.025377304085740536,0.9746226959142593
+https://lod.nal.usda.gov/nalt/706,hemangioma,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/31997,herbivores,False,True,EXCLUDE,EXCLUDE,google_decisions,0.039275153878969134,0.9607248461210309
+https://lod.nal.usda.gov/nalt/13555,Heteroderidae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.024994995607044077,0.9750050043929558
+https://lod.nal.usda.gov/nalt/9409,histopathology,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0973618927829415,0.9026381072170586
+https://lod.nal.usda.gov/nalt/226534,hollow heart,True,True,INCLUDE,INCLUDE,google_decisions,0.968505451881824,0.031494548118175925
+https://lod.nal.usda.gov/nalt/10685,Hoplolaimidae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.01193675467736764,0.9880632453226323
+https://lod.nal.usda.gov/nalt/15852,Hordeum vulgare,False,True,EXCLUDE,EXCLUDE,google_decisions,0.004447332435784022,0.9955526675642159
+https://lod.nal.usda.gov/nalt/46558,hyperhydricity,True,True,INCLUDE,INCLUDE,google_decisions,0.9545525197334435,0.045447480266556615
+https://lod.nal.usda.gov/nalt/11247,hypersensitive response,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/6555,hypersensitivity,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/26724,Hypomyces,False,True,EXCLUDE,EXCLUDE,google_decisions,0.014334171958720186,0.9856658280412799
+https://lod.nal.usda.gov/nalt/291549,hyponasty,True,True,EXCLUDE,EXCLUDE,google_decisions,0.44814369865387604,0.5518563013461241
+https://lod.nal.usda.gov/nalt/158,hypothermia,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/924,hypoxia,True,True,EXCLUDE,EXCLUDE,google_decisions,0.051171008660057464,0.9488289913399426
+https://lod.nal.usda.gov/nalt/46824,ice damage,True,True,INCLUDE,INCLUDE,google_decisions,0.8809618054488506,0.11903819455114933
+https://lod.nal.usda.gov/nalt/34034,incidence,False,True,EXCLUDE,EXCLUDE,google_decisions,0.06831536101778557,0.9316846389822144
+https://lod.nal.usda.gov/nalt/17456,induced resistance,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/47227,infarction,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/15154,infectious diseases,False,True,EXCLUDE,EXCLUDE,google_decisions,0.021655503291131487,0.9783444967088684
+https://lod.nal.usda.gov/nalt/341741,ink disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9872912498338268,0.012708750166173307
+https://lod.nal.usda.gov/nalt/11341,inoculation methods,False,True,EXCLUDE,EXCLUDE,google_decisions,0.34782304825617466,0.6521769517438254
+https://lod.nal.usda.gov/nalt/47422,insecticidal properties,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/880,insecticidal proteins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/823,insecticides,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/331445,internal browning,True,True,INCLUDE,INCLUDE,google_decisions,0.9546229728674429,0.045377027132557035
+https://lod.nal.usda.gov/nalt/278612,intragenic plants,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/9359,invertebrates,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0033931234534811533,0.9966068765465189
+https://lod.nal.usda.gov/nalt/47629,Ipomoea batatas,False,True,EXCLUDE,EXCLUDE,google_decisions,0.003337321847005836,0.996662678152994
+https://lod.nal.usda.gov/nalt/281119,Irish potato famine,False,True,INCLUDE,INCLUDE,google_decisions,0.8613754450118756,0.13862455498812445
+https://lod.nal.usda.gov/nalt/20642,Juglans cinerea,False,True,EXCLUDE,EXCLUDE,google_decisions,0.010212255419231623,0.9897877445807683
+https://lod.nal.usda.gov/nalt/330897,karnal bunt,True,True,INCLUDE,INCLUDE,google_decisions,0.9931345550085381,0.006865444991461901
+https://lod.nal.usda.gov/nalt/202739,kidney neoplasms,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/339082,laminated root rot,True,True,INCLUDE,INCLUDE,google_decisions,0.9523279489078569,0.0476720510921431
+https://lod.nal.usda.gov/nalt/243125,laryngeal neoplasms,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/3317,Lauraceae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0024286771655237806,0.9975713228344762
+https://lod.nal.usda.gov/nalt/306766,laurel wilt,True,True,INCLUDE,INCLUDE,google_decisions,0.9863490229389734,0.013650977061026496
+https://lod.nal.usda.gov/nalt/1823,leaf abscission,False,True,EXCLUDE,EXCLUDE,google_decisions,0.21207103284304815,0.7879289671569519
+https://lod.nal.usda.gov/nalt/302256,leaf analysis,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/31998,leaf area,False,True,EXCLUDE,EXCLUDE,google_decisions,0.015269110228005334,0.9847308897719946
+https://lod.nal.usda.gov/nalt/18026,leaf blight,True,True,INCLUDE,INCLUDE,google_decisions,0.9754143241773983,0.024585675822601738
+https://lod.nal.usda.gov/nalt/948,leaf blotch,True,True,INCLUDE,INCLUDE,google_decisions,0.9925695905818331,0.007430409418166765
+https://lod.nal.usda.gov/nalt/198220,leaf curling,True,True,INCLUDE,INCLUDE,google_decisions,0.9723561800907676,0.027643819909232276
+https://lod.nal.usda.gov/nalt/334025,leaf dry matter content,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/131694,leaf galls,True,True,INCLUDE,INCLUDE,google_decisions,0.945384427527506,0.05461557247249403
+https://lod.nal.usda.gov/nalt/334053,leaf nitrogen content,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/198218,leaf rolling,True,True,INCLUDE,INCLUDE,google_decisions,0.9652616969123956,0.034738303087604464
+https://lod.nal.usda.gov/nalt/189059,leaf rust,True,True,INCLUDE,INCLUDE,google_decisions,0.9693549782589946,0.030645021741005318
+https://lod.nal.usda.gov/nalt/284231,leaf wetness,False,True,EXCLUDE,EXCLUDE,google_decisions,0.15013004182724815,0.8498699581727518
+https://lod.nal.usda.gov/nalt/5621,leafminers,False,True,EXCLUDE,EXCLUDE,google_decisions,0.08903524240650294,0.9109647575934972
+https://lod.nal.usda.gov/nalt/47436,leafrollers,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0867720716428304,0.9132279283571697
+https://lod.nal.usda.gov/nalt/28537,leaves,False,True,EXCLUDE,EXCLUDE,google_decisions,0.01217494163678715,0.9878250583632129
+https://lod.nal.usda.gov/nalt/26713,Leifsonia xyli subsp. xyli,False,True,EXCLUDE,EXCLUDE,google_decisions,0.018605189435098875,0.9813948105649012
+https://lod.nal.usda.gov/nalt/949,lesions (plant),True,True,INCLUDE,INCLUDE,google_decisions,0.9783275954771613,0.021672404522838692
+https://lod.nal.usda.gov/nalt/34021,lethal dose,False,True,EXCLUDE,EXCLUDE,google_decisions,0.013403539728164535,0.9865964602718356
+https://lod.nal.usda.gov/nalt/27573,lethal yellowing,True,True,INCLUDE,INCLUDE,google_decisions,0.9867823068773108,0.013217693122689132
+https://lod.nal.usda.gov/nalt/707,leukemia,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/210116,lignotubers,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/708,lipoma,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/261791,lipotoxicity,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/720,liver neoplasms,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/50508,lodging,True,True,INCLUDE,INCLUDE,google_decisions,0.8238571241567983,0.17614287584320168
+https://lod.nal.usda.gov/nalt/141,lodging resistance,False,True,EXCLUDE,EXCLUDE,google_decisions,0.028463397833427134,0.9715366021665729
+https://lod.nal.usda.gov/nalt/50574,Longidoridae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.020165217989514633,0.9798347820104855
+https://lod.nal.usda.gov/nalt/50627,Lophodermium,False,True,EXCLUDE,EXCLUDE,google_decisions,0.027946261359192016,0.9720537386408079
+https://lod.nal.usda.gov/nalt/339098,Lophodermium needle cast,True,True,INCLUDE,INCLUDE,google_decisions,0.9410625333430274,0.058937466656972616
+https://lod.nal.usda.gov/nalt/721,lung neoplasms,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/709,lymphoma,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/51068,Macrophomina phaseolina,False,True,EXCLUDE,EXCLUDE,google_decisions,0.046207010747659816,0.9537929892523401
+https://lod.nal.usda.gov/nalt/17905,Magnaporthe grisea,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03147872984151019,0.9685212701584899
+https://lod.nal.usda.gov/nalt/200534,Magnaporthe oryzae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.035271380322422066,0.964728619677578
+https://lod.nal.usda.gov/nalt/278068,maize wallaby ear disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9785461860075476,0.021453813992452296
+https://lod.nal.usda.gov/nalt/722,mammary neoplasms (animal),False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/51389,Mangifera indica,False,True,EXCLUDE,EXCLUDE,google_decisions,0.004433765153367672,0.9955662348466323
+https://lod.nal.usda.gov/nalt/286567,mango malformation disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9940453770588418,0.0059546229411582535
+https://lod.nal.usda.gov/nalt/1141,mechanical damage,False,True,INCLUDE,INCLUDE,google_decisions,0.625037224295121,0.37496277570487896
+https://lod.nal.usda.gov/nalt/1734,mechanical stress,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03229017215655503,0.967709827843445
+https://lod.nal.usda.gov/nalt/710,melanoma,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/52045,Meloidogyne,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/52046,Meloidogynidae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03564300169561061,0.9643569983043894
+https://lod.nal.usda.gov/nalt/711,mesothelioma,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/2862,metabolic diseases,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/34027,metastasis,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/13658,meteorological parameters,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/34451,mildews,False,True,INCLUDE,INCLUDE,google_decisions,0.8722936301280714,0.12770636987192854
+https://lod.nal.usda.gov/nalt/19705,miniature breeds,False,True,EXCLUDE,EXCLUDE,google_decisions,0.005579643854923368,0.9944203561450766
+https://lod.nal.usda.gov/nalt/30660,miniature cultivars,False,True,EXCLUDE,EXCLUDE,google_decisions,0.011169188287613496,0.9888308117123866
+https://lod.nal.usda.gov/nalt/2069,mites,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/41816,molds (fungi),False,True,EXCLUDE,EXCLUDE,google_decisions,0.08333314124651058,0.9166668587534894
+https://lod.nal.usda.gov/nalt/17346,molecular farming,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/53264,mollusc control,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/825,molluscicides,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/126484,Moniliophthora perniciosa,False,True,EXCLUDE,EXCLUDE,google_decisions,0.020742370425022444,0.9792576295749774
+https://lod.nal.usda.gov/nalt/53334,Moniliophthora roreri,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04836661672643179,0.9516333832735683
+https://lod.nal.usda.gov/nalt/47621,Mononchidae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.019020482704396647,0.9809795172956034
+https://lod.nal.usda.gov/nalt/31862,mortality,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/309987,muck soils,False,True,EXCLUDE,EXCLUDE,google_decisions,0.003744878013146928,0.9962551219868531
+https://lod.nal.usda.gov/nalt/45182,mycoherbicides,False,True,EXCLUDE,EXCLUDE,google_decisions,0.10036888914843839,0.8996311108515616
+https://lod.nal.usda.gov/nalt/35802,mycorrhizae,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/17812,Mycosphaerella fijiensis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.028419546939941625,0.9715804530600584
+https://lod.nal.usda.gov/nalt/54135,Mycosphaerella musicola,False,True,EXCLUDE,EXCLUDE,google_decisions,0.01566417970277897,0.9843358202972209
+https://lod.nal.usda.gov/nalt/54365,nastic movement,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/307372,necroptosis,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/761,necrosis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.41537583984861287,0.5846241601513871
+https://lod.nal.usda.gov/nalt/54461,Nectria coccinea,False,True,EXCLUDE,EXCLUDE,google_decisions,0.007852744429605015,0.9921472555703951
+https://lod.nal.usda.gov/nalt/826,nematicides,False,True,EXCLUDE,EXCLUDE,google_decisions,0.022904177607856197,0.9770958223921438
+https://lod.nal.usda.gov/nalt/58,Nematoda,False,True,EXCLUDE,EXCLUDE,google_decisions,0.019324564111989406,0.9806754358880105
+https://lod.nal.usda.gov/nalt/9380,nematode control,False,True,INCLUDE,INCLUDE,google_decisions,0.6415153492690849,0.358484650730915
+https://lod.nal.usda.gov/nalt/1149,nematology,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/10363,neoplasm antigens,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/246543,neoplasm cells,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/702,neoplasms,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/32062,Neotylenchidae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.006572425829218088,0.993427574170782
+https://lod.nal.usda.gov/nalt/266327,net blotch,True,True,INCLUDE,INCLUDE,google_decisions,0.9806514214026262,0.01934857859737383
+https://lod.nal.usda.gov/nalt/330,noninfectious diseases,False,True,EXCLUDE,EXCLUDE,google_decisions,0.3120808370121236,0.6879191629878764
+https://lod.nal.usda.gov/nalt/34022,nontarget organisms,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03747060440842138,0.9625293955915787
+https://lod.nal.usda.gov/nalt/137447,notifiable disease,False,True,EXCLUDE,EXCLUDE,google_decisions,0.32193572222845884,0.6780642777715412
+https://lod.nal.usda.gov/nalt/314221,nursery pests,True,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/5414,nutrient management,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/55446,nutrient solutions,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/9324,nutrition,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/340356,oak wilt,True,True,INCLUDE,INCLUDE,google_decisions,0.9938039927666623,0.00619600723333762
+https://lod.nal.usda.gov/nalt/52232,obesity-related diseases,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/137582,occurrence,False,True,EXCLUDE,EXCLUDE,google_decisions,0.07788630329800333,0.9221136967019967
+https://lod.nal.usda.gov/nalt/211611,odontogenic neoplasms,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/332093,oleocellosis,True,True,INCLUDE,INCLUDE,google_decisions,0.9782854601470589,0.02171453985294116
+https://lod.nal.usda.gov/nalt/307841,olive knot disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9982691598505014,0.0017308401494986723
+https://lod.nal.usda.gov/nalt/288121,One Health initiative,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03604800383164875,0.9639519961683513
+https://lod.nal.usda.gov/nalt/55875,onion yellows,True,True,INCLUDE,INCLUDE,google_decisions,0.9660113451631416,0.033988654836858465
+https://lod.nal.usda.gov/nalt/228473,Ophiognomonia clavigignenti-juglandacearum,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0324996646531591,0.9675003353468408
+https://lod.nal.usda.gov/nalt/198745,Ophiosphaerella,False,True,EXCLUDE,EXCLUDE,google_decisions,0.018214068041783393,0.9817859319582165
+https://lod.nal.usda.gov/nalt/281632,Ophiostoma novo-ulmi,False,True,EXCLUDE,EXCLUDE,google_decisions,0.02360421646052253,0.9763957835394775
+https://lod.nal.usda.gov/nalt/26546,Ophiovirus,False,True,EXCLUDE,EXCLUDE,google_decisions,0.059331597184913654,0.9406684028150865
+https://lod.nal.usda.gov/nalt/198731,orange rust,True,True,INCLUDE,INCLUDE,google_decisions,0.9730713078164515,0.026928692183548587
+https://lod.nal.usda.gov/nalt/312568,orange rust of sugarcane,True,True,INCLUDE,INCLUDE,google_decisions,0.9942956571505052,0.005704342849494772
+https://lod.nal.usda.gov/nalt/4628,organisms,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/56277,Oryza sativa,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0015240373490029557,0.9984759626509969
+https://lod.nal.usda.gov/nalt/56337,osmotic pressure,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/206247,osmotic stress,False,True,EXCLUDE,EXCLUDE,google_decisions,0.09753955945313866,0.9024604405468613
+https://lod.nal.usda.gov/nalt/313483,osteonecrosis,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/723,ovarian neoplasms,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/54520,Panagrolaimidae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.009008401786759485,0.9909915982132405
+https://lod.nal.usda.gov/nalt/310250,Panama disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9943511962994998,0.005648803700500169
+https://lod.nal.usda.gov/nalt/198272,pancreatic neoplasms,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/712,papilloma,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/10499,parasitoses,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/277578,paratransgenesis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0790924407235936,0.9209075592764063
+https://lod.nal.usda.gov/nalt/43567,Paratylenchidae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.008409923799683545,0.9915900762003165
+https://lod.nal.usda.gov/nalt/137446,pathogen occurrence,False,True,INCLUDE,INCLUDE,google_decisions,0.5519393205350529,0.4480606794649471
+https://lod.nal.usda.gov/nalt/34023,pathogen survival,False,True,EXCLUDE,EXCLUDE,google_decisions,0.3331429431400872,0.6668570568599128
+https://lod.nal.usda.gov/nalt/46600,pathogenesis-related proteins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/838,pathogens,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03265294190186301,0.967347058098137
+https://lod.nal.usda.gov/nalt/319,pathological processes and conditions,False,True,EXCLUDE,EXCLUDE,google_decisions,0.058869271491914114,0.941130728508086
+https://lod.nal.usda.gov/nalt/9411,pathophysiology,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0659724555243293,0.9340275444756708
+https://lod.nal.usda.gov/nalt/88268,pecan scab,True,True,INCLUDE,INCLUDE,google_decisions,0.984737707434249,0.015262292565750957
+https://lod.nal.usda.gov/nalt/22739,pecans,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0015583645138627369,0.9984416354861373
+https://lod.nal.usda.gov/nalt/37258,Pectobacterium,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04254578898178547,0.9574542110182145
+https://lod.nal.usda.gov/nalt/6026,Peronosporales,False,True,EXCLUDE,EXCLUDE,google_decisions,0.020086376475130098,0.9799136235248699
+https://lod.nal.usda.gov/nalt/34011,pest management,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/839,pests,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/214741,Phaeocryptopus gaeumannii,False,True,EXCLUDE,EXCLUDE,google_decisions,0.023290554857278534,0.9767094451427215
+https://lod.nal.usda.gov/nalt/57662,Phakopsora pachyrhizi,False,True,EXCLUDE,EXCLUDE,google_decisions,0.012040453462151261,0.9879595465378488
+https://lod.nal.usda.gov/nalt/8255,Phlaeothripidae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.004856038961898065,0.995143961038102
+https://lod.nal.usda.gov/nalt/324042,Phoma leaf spot disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9937431778661933,0.006256822133806721
+https://lod.nal.usda.gov/nalt/324046,Phoma stem canker disease,True,True,INCLUDE,INCLUDE,google_decisions,0.997302162776197,0.0026978372238030887
+https://lod.nal.usda.gov/nalt/24679,photochemical reactions,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/50041,photostability,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/34000,photoyellowing,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/306883,phyllody,True,True,INCLUDE,INCLUDE,google_decisions,0.9771453690038351,0.022854630996164808
+https://lod.nal.usda.gov/nalt/233847,physical phenomena,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/45292,phytophagous insects,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/106009,phytophagous mites,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/57515,Phytophthora,False,True,EXCLUDE,EXCLUDE,google_decisions,0.02084190327860312,0.9791580967213969
+https://lod.nal.usda.gov/nalt/18857,Phytophthora infestans,False,True,INCLUDE,INCLUDE,google_decisions,0.8983593652999865,0.10164063470001337
+https://lod.nal.usda.gov/nalt/58153,Phytophthora nicotianae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0245876395711419,0.975412360428858
+https://lod.nal.usda.gov/nalt/58154,Phytophthora palmivora,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03167803902144115,0.9683219609785588
+https://lod.nal.usda.gov/nalt/58156,Phytophthora ramorum,False,True,EXCLUDE,EXCLUDE,google_decisions,0.030971119479029988,0.9690288805209701
+https://lod.nal.usda.gov/nalt/13232,phytoplasmal diseases,True,True,INCLUDE,INCLUDE,google_decisions,0.9837700827007919,0.0162299172992081
+https://lod.nal.usda.gov/nalt/15138,Pierce's disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9929042839052726,0.007095716094727318
+https://lod.nal.usda.gov/nalt/7610,Pinus elliottii,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0015737082717128604,0.9984262917282871
+https://lod.nal.usda.gov/nalt/50493,Pinus taeda,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0015444815350007903,0.9984555184649992
+https://lod.nal.usda.gov/nalt/302255,plant analysis,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/851,plant anatomy,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/5631,plant breeding,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/5404,plant care equipment,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/20,plant cultural practices,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/142470,plant disease control,False,True,INCLUDE,INCLUDE,google_decisions,0.8456645746585306,0.15433542534146938
+https://lod.nal.usda.gov/nalt/142532,plant disease resistance,False,True,EXCLUDE,EXCLUDE,google_decisions,0.21194262279723303,0.7880573772027669
+https://lod.nal.usda.gov/nalt/15134,plant diseases and disorders,True,True,INCLUDE,,seed,,
+https://lod.nal.usda.gov/nalt/20266,plant growth,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/34963,plant growth control,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03228438739213583,0.9677156126078642
+https://lod.nal.usda.gov/nalt/314552,plant nutrient resorption,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/17679,plant nutrition,False,True,EXCLUDE,EXCLUDE,google_decisions,0.009087084684300355,0.9909129153156997
+https://lod.nal.usda.gov/nalt/8933,plant parasitic nematodes,False,True,INCLUDE,INCLUDE,google_decisions,0.5713013932389852,0.4286986067610148
+https://lod.nal.usda.gov/nalt/15086,plant pathogenic bacteria,True,True,INCLUDE,INCLUDE,google_decisions,0.935402897759109,0.06459710224089094
+https://lod.nal.usda.gov/nalt/31899,plant pathogenic fungi,True,True,INCLUDE,INCLUDE,google_decisions,0.8414863034874284,0.15851369651257166
+https://lod.nal.usda.gov/nalt/57067,plant pathogens,True,True,INCLUDE,INCLUDE,google_decisions,0.7838162408814665,0.21618375911853344
+https://lod.nal.usda.gov/nalt/58596,plant pathology,True,True,INCLUDE,INCLUDE,google_decisions,0.886439606189917,0.11356039381008302
+https://lod.nal.usda.gov/nalt/127307,"Plant Production, Gardening",False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/30154,plant protection,True,True,INCLUDE,,seed,,
+https://lod.nal.usda.gov/nalt/30265,plant rots,True,True,INCLUDE,INCLUDE,google_decisions,0.9741460286583066,0.025853971341693323
+https://lod.nal.usda.gov/nalt/950,plant tumors,True,True,INCLUDE,INCLUDE,google_decisions,0.9200191938421397,0.07998080615786024
+https://lod.nal.usda.gov/nalt/68395,plant-incorporated protectants,False,True,EXCLUDE,EXCLUDE,google_decisions,0.11209945603109132,0.8879005439689086
+https://lod.nal.usda.gov/nalt/34627,plant-water relations,False,True,EXCLUDE,EXCLUDE,google_decisions,0.02841922714293791,0.9715807728570621
+https://lod.nal.usda.gov/nalt/58701,Plasmodiophora brassicae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.058295666136213606,0.9417043338637864
+https://lod.nal.usda.gov/nalt/234504,Plenodomus biglobosus,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03771114532299222,0.9622888546770079
+https://lod.nal.usda.gov/nalt/49776,Plenodomus lingam,False,True,EXCLUDE,EXCLUDE,google_decisions,0.021845639030912183,0.9781543609690878
+https://lod.nal.usda.gov/nalt/58800,Pleospora,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/58801,Pleospora betae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.23261846354849688,0.7673815364515031
+https://lod.nal.usda.gov/nalt/58850,Plum pox virus,False,True,INCLUDE,INCLUDE,google_decisions,0.8239368270466155,0.17606317295338442
+https://lod.nal.usda.gov/nalt/290721,pod rot,True,True,INCLUDE,INCLUDE,google_decisions,0.9870291271932097,0.012970872806790426
+https://lod.nal.usda.gov/nalt/312908,Podosphaera macularis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03633628680810576,0.9636637131918943
+https://lod.nal.usda.gov/nalt/41694,pods,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0008890330476779721,0.9991109669523219
+https://lod.nal.usda.gov/nalt/304866,pollen analysis,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/5845,pollution,False,True,EXCLUDE,EXCLUDE,google_decisions,0.010604296443613524,0.9893957035563865
+https://lod.nal.usda.gov/nalt/31900,postharvest diseases,True,True,INCLUDE,INCLUDE,google_decisions,0.9416293134187069,0.05837068658129301
+https://lod.nal.usda.gov/nalt/20174,postharvest injuries,True,True,INCLUDE,INCLUDE,google_decisions,0.7221413938960961,0.2778586061039039
+https://lod.nal.usda.gov/nalt/59358,postharvest losses,False,True,EXCLUDE,EXCLUDE,google_decisions,0.4505926291423044,0.5494073708576955
+https://lod.nal.usda.gov/nalt/58609,postharvest physiology,False,True,EXCLUDE,EXCLUDE,google_decisions,0.027487982356572675,0.9725120176434272
+https://lod.nal.usda.gov/nalt/323613,postharvest storage,False,True,EXCLUDE,EXCLUDE,google_decisions,0.011081017549217378,0.9889189824507827
+https://lod.nal.usda.gov/nalt/59360,postharvest systems,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03111903254071133,0.9688809674592885
+https://lod.nal.usda.gov/nalt/30828,postharvest treatment,False,True,EXCLUDE,EXCLUDE,google_decisions,0.055101233470089,0.9448987665299109
+https://lod.nal.usda.gov/nalt/343715,potato blight,True,True,INCLUDE,INCLUDE,google_decisions,0.988023155595199,0.011976844404800954
+https://lod.nal.usda.gov/nalt/59404,potatoes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.001350379682230316,0.9986496203177697
+https://lod.nal.usda.gov/nalt/12561,Potyvirus,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04882445731788526,0.9511755426821147
+https://lod.nal.usda.gov/nalt/41792,powdery mildew,True,True,INCLUDE,INCLUDE,google_decisions,0.980993070653457,0.019006929346543137
+https://lod.nal.usda.gov/nalt/45608,Pratylenchidae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.01931271084501687,0.9806872891549832
+https://lod.nal.usda.gov/nalt/59508,Pratylenchus,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/239502,Pratylenchus loosi,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/234477,predatory fungi,False,True,EXCLUDE,EXCLUDE,google_decisions,0.07637337354088698,0.9236266264591131
+https://lod.nal.usda.gov/nalt/34043,prevalence,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03477861700466379,0.9652213829953362
+https://lod.nal.usda.gov/nalt/261849,pro-apoptotic proteins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/4405,product quality,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0034862921614272537,0.9965137078385728
+https://lod.nal.usda.gov/nalt/89615,programmed cell death,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/724,prostatic neoplasms,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/17234,protective effect,False,True,EXCLUDE,EXCLUDE,google_decisions,0.29330365178819984,0.7066963482118003
+https://lod.nal.usda.gov/nalt/876,proteins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/38705,Prunus domestica,False,True,EXCLUDE,EXCLUDE,google_decisions,0.002675209236410161,0.9973247907635898
+https://lod.nal.usda.gov/nalt/15220,Pseudomonas,False,True,EXCLUDE,EXCLUDE,google_decisions,0.008133090427678034,0.9918669095723219
+https://lod.nal.usda.gov/nalt/60304,Pseudomonas syringae pv. savastanoi,False,True,EXCLUDE,EXCLUDE,google_decisions,0.14916329771954723,0.8508367022804527
+https://lod.nal.usda.gov/nalt/60202,Pseudomonas syringae pv. tabaci,False,True,EXCLUDE,EXCLUDE,google_decisions,0.14219140814483489,0.857808591855165
+https://lod.nal.usda.gov/nalt/60329,Pseudomonas syringae pv. tomato,False,True,EXCLUDE,EXCLUDE,google_decisions,0.10882531945179497,0.891174680548205
+https://lod.nal.usda.gov/nalt/337007,Pseudonectria buxi,False,True,EXCLUDE,EXCLUDE,google_decisions,0.06942557092449969,0.9305744290755003
+https://lod.nal.usda.gov/nalt/34433,Pseudotsuga menziesii,False,True,EXCLUDE,EXCLUDE,google_decisions,0.005694873778728747,0.9943051262212712
+https://lod.nal.usda.gov/nalt/60484,Puccinia,False,True,EXCLUDE,EXCLUDE,google_decisions,0.018354684110221287,0.9816453158897787
+https://lod.nal.usda.gov/nalt/60496,Puccinia polysora,False,True,EXCLUDE,EXCLUDE,google_decisions,0.018153425395551457,0.9818465746044486
+https://lod.nal.usda.gov/nalt/60498,Puccinia recondita,False,True,EXCLUDE,EXCLUDE,google_decisions,0.07182519938966497,0.928174800610335
+https://lod.nal.usda.gov/nalt/60500,Puccinia striiformis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.20525420761174898,0.794745792388251
+https://lod.nal.usda.gov/nalt/334656,Puccinia striiformis f. hordei,False,True,EXCLUDE,EXCLUDE,google_decisions,0.1836250745006553,0.8163749254993448
+https://lod.nal.usda.gov/nalt/212254,Puccinia striiformis f. tritici,False,True,EXCLUDE,EXCLUDE,google_decisions,0.15041571963436592,0.849584280365634
+https://lod.nal.usda.gov/nalt/4446,Pucciniales,False,True,EXCLUDE,EXCLUDE,google_decisions,0.012694250896837836,0.9873057491031623
+https://lod.nal.usda.gov/nalt/23541,pulp,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/41782,pycnidia,False,True,EXCLUDE,EXCLUDE,google_decisions,0.38848435563120587,0.6115156443687941
+https://lod.nal.usda.gov/nalt/60624,Pyrenophora teres,False,True,EXCLUDE,EXCLUDE,google_decisions,0.08994004523131183,0.9100599547686882
+https://lod.nal.usda.gov/nalt/327976,pyroptosis,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/39335,Quercus,False,True,EXCLUDE,EXCLUDE,google_decisions,0.004696599720253114,0.995303400279747
+https://lod.nal.usda.gov/nalt/1142,radiation injury,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04495538715655059,0.9550446128434493
+https://lod.nal.usda.gov/nalt/212514,Raffaelea,False,True,EXCLUDE,EXCLUDE,google_decisions,0.022196428127132014,0.977803571872868
+https://lod.nal.usda.gov/nalt/59536,rain,False,True,EXCLUDE,EXCLUDE,google_decisions,0.00684552399166253,0.9931544760083376
+https://lod.nal.usda.gov/nalt/305450,rain damage,False,True,INCLUDE,INCLUDE,google_decisions,0.8844036507396147,0.1155963492603854
+https://lod.nal.usda.gov/nalt/15139,ratoon stunting disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9899337290676825,0.010066270932317385
+https://lod.nal.usda.gov/nalt/42041,recombinant fusion proteins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/305525,regeneration surveys,False,True,EXCLUDE,EXCLUDE,google_decisions,0.09513744980168413,0.9048625501983157
+https://lod.nal.usda.gov/nalt/58565,replant disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9821138431678204,0.017886156832179746
+https://lod.nal.usda.gov/nalt/127308,"Research, Technology, Methods",False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/305566,residual forests,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0070822645627053584,0.9929177354372947
+https://lod.nal.usda.gov/nalt/10180,resistance mechanisms,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/20844,Rhabditidae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.022909683536226574,0.9770903164637734
+https://lod.nal.usda.gov/nalt/208418,rhizomania,True,True,INCLUDE,INCLUDE,google_decisions,0.9860544191477023,0.013945580852297744
+https://lod.nal.usda.gov/nalt/328473,rhizome rot,True,True,INCLUDE,INCLUDE,google_decisions,0.9821039844841903,0.017896015515809535
+https://lod.nal.usda.gov/nalt/61276,rhizomes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.003925980237828804,0.9960740197621712
+https://lod.nal.usda.gov/nalt/323686,rice false smut,True,True,INCLUDE,INCLUDE,google_decisions,0.9785528762267105,0.021447123773289466
+https://lod.nal.usda.gov/nalt/341161,rice grain yellowing,True,True,INCLUDE,INCLUDE,google_decisions,0.8994375242013799,0.10056247579862014
+https://lod.nal.usda.gov/nalt/52184,ring nematodes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.3862691188184019,0.613730881181598
+https://lod.nal.usda.gov/nalt/123241,root crown,False,True,EXCLUDE,EXCLUDE,google_decisions,0.05384422703910252,0.9461557729608974
+https://lod.nal.usda.gov/nalt/58566,root diseases,True,True,INCLUDE,INCLUDE,google_decisions,0.9928761165749441,0.007123883425055914
+https://lod.nal.usda.gov/nalt/42221,root galls,True,True,INCLUDE,INCLUDE,google_decisions,0.9419625267176257,0.0580374732823744
+https://lod.nal.usda.gov/nalt/49832,root lesion nematodes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.2394465920476586,0.7605534079523414
+https://lod.nal.usda.gov/nalt/58631,root rot,True,True,INCLUDE,INCLUDE,google_decisions,0.9950712358746011,0.004928764125398755
+https://lod.nal.usda.gov/nalt/52055,root-knot nematodes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.4679096381267984,0.5320903618732016
+https://lod.nal.usda.gov/nalt/4425,roots,False,True,EXCLUDE,EXCLUDE,google_decisions,0.011749282065088065,0.9882507179349119
+https://lod.nal.usda.gov/nalt/46060,Rosa,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0009708744721973568,0.9990291255278028
+https://lod.nal.usda.gov/nalt/58567,rose rosette disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9965017274375046,0.0034982725624953894
+https://lod.nal.usda.gov/nalt/41793,rust diseases,True,True,INCLUDE,INCLUDE,google_decisions,0.9448102151860558,0.05518978481394417
+https://lod.nal.usda.gov/nalt/24692,saline soils,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/58067,salinity,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/306719,salt injury,False,True,INCLUDE,INCLUDE,google_decisions,0.8435417472930752,0.1564582527069248
+https://lod.nal.usda.gov/nalt/1732,salt stress,True,True,EXCLUDE,EXCLUDE,google_decisions,0.10151965968189347,0.8984803403181064
+https://lod.nal.usda.gov/nalt/145,salt tolerance,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/11,salts,False,True,EXCLUDE,EXCLUDE,google_decisions,0.015089682077645111,0.984910317922355
+https://lod.nal.usda.gov/nalt/28733,sanitation,False,True,EXCLUDE,EXCLUDE,google_decisions,0.22532172147361507,0.7746782785263849
+https://lod.nal.usda.gov/nalt/306615,sanitation felling,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04229283128462628,0.9577071687153738
+https://lod.nal.usda.gov/nalt/41837,sapstain fungi,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/725,sarcoid,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/713,sarcoma,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/41933,scab diseases,True,True,INCLUDE,INCLUDE,google_decisions,0.9841818632473811,0.01581813675261902
+https://lod.nal.usda.gov/nalt/58568,scald diseases,True,True,INCLUDE,INCLUDE,google_decisions,0.9393975695311305,0.06060243046886944
+https://lod.nal.usda.gov/nalt/951,scorch,True,True,INCLUDE,INCLUDE,google_decisions,0.7824229493306917,0.2175770506693083
+https://lod.nal.usda.gov/nalt/24096,seed certification,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0236040416992722,0.9763959583007278
+https://lod.nal.usda.gov/nalt/306664,seed damage,True,True,INCLUDE,INCLUDE,google_decisions,0.8541305598797168,0.1458694401202832
+https://lod.nal.usda.gov/nalt/58608,seed pathology,True,True,INCLUDE,INCLUDE,google_decisions,0.7772605631719168,0.2227394368280832
+https://lod.nal.usda.gov/nalt/306694,seed pests,True,True,EXCLUDE,EXCLUDE,google_decisions,0.37513578727642316,0.6248642127235767
+https://lod.nal.usda.gov/nalt/316276,seed rot,True,True,INCLUDE,INCLUDE,google_decisions,0.9751182610685107,0.02488173893148917
+https://lod.nal.usda.gov/nalt/15089,seed-borne bacteria,False,True,INCLUDE,INCLUDE,google_decisions,0.6012533901090831,0.398746609890917
+https://lod.nal.usda.gov/nalt/58569,seed-borne diseases,True,True,INCLUDE,INCLUDE,google_decisions,0.9608087456377453,0.03919125436225474
+https://lod.nal.usda.gov/nalt/37057,seed-borne fungi,False,True,INCLUDE,INCLUDE,google_decisions,0.5341479038716838,0.46585209612831624
+https://lod.nal.usda.gov/nalt/306705,seed-borne organisms,False,True,EXCLUDE,EXCLUDE,google_decisions,0.4510539924716356,0.5489460075283645
+https://lod.nal.usda.gov/nalt/31688,seedling diseases,True,True,INCLUDE,INCLUDE,google_decisions,0.9734304562748088,0.02656954372519109
+https://lod.nal.usda.gov/nalt/20440,seeds,False,True,EXCLUDE,EXCLUDE,google_decisions,0.008129629029151531,0.9918703709708484
+https://lod.nal.usda.gov/nalt/127,senescence (aging),False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/142425,serological surveys,False,True,EXCLUDE,EXCLUDE,google_decisions,0.2130127591125074,0.7869872408874926
+https://lod.nal.usda.gov/nalt/10226,seroprevalence,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0020838427350203803,0.9979161572649795
+https://lod.nal.usda.gov/nalt/337417,sharka disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9876370523588717,0.012362947641128205
+https://lod.nal.usda.gov/nalt/940,signs and symptoms (plants),True,True,INCLUDE,INCLUDE,google_decisions,0.960058295345534,0.039941704654466094
+https://lod.nal.usda.gov/nalt/196205,silver scurf,True,True,INCLUDE,INCLUDE,google_decisions,0.9926083995354538,0.007391600464546217
+https://lod.nal.usda.gov/nalt/241657,skin neoplasms,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/53265,slugs,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/28171,smut diseases,True,True,INCLUDE,INCLUDE,google_decisions,0.9686353361327315,0.031364663867268654
+https://lod.nal.usda.gov/nalt/53266,snails,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/226165,snow blight,True,True,INCLUDE,INCLUDE,google_decisions,0.9708442014347816,0.02915579856521855
+https://lod.nal.usda.gov/nalt/69021,snow damage,True,True,INCLUDE,INCLUDE,google_decisions,0.7272469922402941,0.2727530077597059
+https://lod.nal.usda.gov/nalt/41794,snow molds,True,True,INCLUDE,INCLUDE,google_decisions,0.970916029124574,0.029083970875426097
+https://lod.nal.usda.gov/nalt/25331,sodium chloride,False,True,EXCLUDE,EXCLUDE,google_decisions,0.004977478244224669,0.9950225217557754
+https://lod.nal.usda.gov/nalt/31897,soft-rot fungi,False,True,INCLUDE,INCLUDE,google_decisions,0.7225174585540378,0.2774825414459621
+https://lod.nal.usda.gov/nalt/968,soil fertility,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/35133,soil invertebrates,False,True,EXCLUDE,EXCLUDE,google_decisions,0.02367447512283348,0.9763255248771665
+https://lod.nal.usda.gov/nalt/21,soil management,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/10689,soil nematodes,False,True,INCLUDE,INCLUDE,google_decisions,0.5302882831430662,0.4697117168569338
+https://lod.nal.usda.gov/nalt/58570,soil-borne diseases,True,True,INCLUDE,INCLUDE,google_decisions,0.939436549544289,0.06056345045571101
+https://lod.nal.usda.gov/nalt/35113,soil-plant interactions,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/59405,Solanum tuberosum,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0016394418879310852,0.9983605581120688
+https://lod.nal.usda.gov/nalt/41795,sooty molds,True,True,INCLUDE,INCLUDE,google_decisions,0.9160610783210736,0.08393892167892641
+https://lod.nal.usda.gov/nalt/316344,Southern corn rust,True,True,INCLUDE,INCLUDE,google_decisions,0.9931860824481996,0.0068139175518004075
+https://lod.nal.usda.gov/nalt/92833,soybean rust,True,True,INCLUDE,INCLUDE,google_decisions,0.9809660226966902,0.01903397730330967
+https://lod.nal.usda.gov/nalt/274127,soybean sudden death syndrome,True,True,INCLUDE,INCLUDE,google_decisions,0.9944155699701902,0.005584430029809898
+https://lod.nal.usda.gov/nalt/314630,spalting fungi,False,True,EXCLUDE,EXCLUDE,google_decisions,0.33012480903689806,0.669875190963102
+https://lod.nal.usda.gov/nalt/334024,specific leaf area,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/334036,specific leaf weight,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/243166,splenic neoplasms,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/198746,spring dead spot,True,True,INCLUDE,INCLUDE,google_decisions,0.9944005735105522,0.005599426489447826
+https://lod.nal.usda.gov/nalt/18245,stain fungi,False,True,EXCLUDE,EXCLUDE,google_decisions,0.39427155890129917,0.6057284410987008
+https://lod.nal.usda.gov/nalt/315576,stem blight,True,True,INCLUDE,INCLUDE,google_decisions,0.982714055974807,0.01728594402519307
+https://lod.nal.usda.gov/nalt/21882,stem cankers,True,True,INCLUDE,INCLUDE,google_decisions,0.9941144867304689,0.005885513269531128
+https://lod.nal.usda.gov/nalt/42222,stem galls,True,True,INCLUDE,INCLUDE,google_decisions,0.9819768658628846,0.018023134137115395
+https://lod.nal.usda.gov/nalt/58632,stem rot,True,True,INCLUDE,INCLUDE,google_decisions,0.9965808244041291,0.0034191755958709403
+https://lod.nal.usda.gov/nalt/189055,stem rust,True,True,INCLUDE,INCLUDE,google_decisions,0.9862250684930138,0.01377493150698624
+https://lod.nal.usda.gov/nalt/19257,stems,False,True,EXCLUDE,EXCLUDE,google_decisions,0.002263598564966401,0.9977364014350336
+https://lod.nal.usda.gov/nalt/32790,storage quality,False,True,EXCLUDE,EXCLUDE,google_decisions,0.057081245893906805,0.9429187541060933
+https://lod.nal.usda.gov/nalt/64225,storage temperature,False,True,EXCLUDE,EXCLUDE,google_decisions,0.008435967920328568,0.9915640320796716
+https://lod.nal.usda.gov/nalt/220318,storm damage,False,True,EXCLUDE,EXCLUDE,google_decisions,0.2981056906685837,0.7018943093314163
+https://lod.nal.usda.gov/nalt/13656,storms,False,True,EXCLUDE,EXCLUDE,google_decisions,0.010935745902243785,0.9890642540977562
+https://lod.nal.usda.gov/nalt/146600,stress response,False,True,EXCLUDE,EXCLUDE,google_decisions,0.05583058380125492,0.9441694161987452
+https://lod.nal.usda.gov/nalt/210908,stripe rust,True,True,INCLUDE,INCLUDE,google_decisions,0.9889963620961848,0.0110036379038153
+https://lod.nal.usda.gov/nalt/334649,stripe rust of barley,True,True,INCLUDE,INCLUDE,google_decisions,0.9912787752281798,0.008721224771820146
+https://lod.nal.usda.gov/nalt/334648,stripe rust of wheat,True,True,INCLUDE,INCLUDE,google_decisions,0.9967311578790431,0.003268842120956805
+https://lod.nal.usda.gov/nalt/58628,stumps,False,True,EXCLUDE,EXCLUDE,google_decisions,0.007457014908993444,0.9925429850910065
+https://lod.nal.usda.gov/nalt/308281,sudden oak death,True,True,INCLUDE,INCLUDE,google_decisions,0.9791539329018575,0.020846067098142594
+https://lod.nal.usda.gov/nalt/21832,sugarcane,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0005209150059704005,0.9994790849940296
+https://lod.nal.usda.gov/nalt/127706,sugarcane byproducts,False,True,EXCLUDE,EXCLUDE,google_decisions,0.002796104339261827,0.9972038956607382
+https://lod.nal.usda.gov/nalt/312566,sugarcane rust,True,True,INCLUDE,INCLUDE,google_decisions,0.9925921927106236,0.007407807289376348
+https://lod.nal.usda.gov/nalt/248038,sweet potato scab,True,True,INCLUDE,INCLUDE,google_decisions,0.9946594286226108,0.005340571377389118
+https://lod.nal.usda.gov/nalt/47647,sweet potatoes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0033186522663351007,0.9966813477336648
+https://lod.nal.usda.gov/nalt/214740,Swiss needle cast,True,True,INCLUDE,INCLUDE,google_decisions,0.9914824982983294,0.008517501701670612
+https://lod.nal.usda.gov/nalt/46601,systemic acquired resistance,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/41796,take-all disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9970060366673692,0.0029939633326307633
+https://lod.nal.usda.gov/nalt/26552,tangerines,False,True,EXCLUDE,EXCLUDE,google_decisions,0.001994745288165966,0.998005254711834
+https://lod.nal.usda.gov/nalt/301857,terminal crook disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9948066669714707,0.005193333028529424
+https://lod.nal.usda.gov/nalt/311283,Texas Phoenix palm decline,True,True,INCLUDE,INCLUDE,google_decisions,0.9837131029143228,0.016286897085677148
+https://lod.nal.usda.gov/nalt/27566,Theobroma cacao,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0012667125188344994,0.9987332874811654
+https://lod.nal.usda.gov/nalt/198222,thermal stress,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03763860574091919,0.9623613942590808
+https://lod.nal.usda.gov/nalt/24287,Thielaviopsis basicola,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0781710188159072,0.921828981184093
+https://lod.nal.usda.gov/nalt/726,thymoma,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/54612,Tilletia indica,False,True,EXCLUDE,EXCLUDE,google_decisions,0.11935620714927607,0.8806437928507239
+https://lod.nal.usda.gov/nalt/9560,tissue culture,False,True,EXCLUDE,EXCLUDE,google_decisions,0.011894964891576792,0.9881050351084232
+https://lod.nal.usda.gov/nalt/770,tissue degeneration,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/331426,tomato bacterial speck,True,True,INCLUDE,INCLUDE,google_decisions,0.9956508585845518,0.004349141415448289
+https://lod.nal.usda.gov/nalt/50832,tomatoes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.00809757798139877,0.9919024220186012
+https://lod.nal.usda.gov/nalt/31674,trampling damage,False,True,EXCLUDE,EXCLUDE,google_decisions,0.285704652088783,0.7142953479112171
+https://lod.nal.usda.gov/nalt/42607,transgenes,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/35864,transgenic plants,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/727,transmissible venereal tumors,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/41129,tree damage,True,True,INCLUDE,INCLUDE,google_decisions,0.6096430929137623,0.39035690708623766
+https://lod.nal.usda.gov/nalt/41132,tree diseases,True,True,INCLUDE,INCLUDE,google_decisions,0.9503769900206948,0.049623009979305174
+https://lod.nal.usda.gov/nalt/58597,tree mortality,True,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/58605,tree nutrition,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/53414,Trichodoridae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.018999214443888537,0.9810007855561115
+https://lod.nal.usda.gov/nalt/14074,tropisms,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/261837,tumor suppressor protein p53,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/40141,Tylenchidae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.007024580824484808,0.9929754191755151
+https://lod.nal.usda.gov/nalt/54523,Tylenchulidae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.010398082916794792,0.9896019170832051
+https://lod.nal.usda.gov/nalt/146596,unfolded protein response,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/68414,urban horticulture,False,True,EXCLUDE,EXCLUDE,google_decisions,0.014386469171735125,0.9856135308282649
+https://lod.nal.usda.gov/nalt/216769,urinary bladder neoplasms,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/66764,Uromyces,False,True,EXCLUDE,EXCLUDE,google_decisions,0.035345702974734695,0.9646542970252653
+https://lod.nal.usda.gov/nalt/212103,Ustilaginoidea virens,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03490863715422289,0.9650913628457771
+https://lod.nal.usda.gov/nalt/323679,ustiloxins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.22440016623828132,0.7755998337617186
+https://lod.nal.usda.gov/nalt/132404,uterine neoplasms,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/15216,vascular wilt,True,True,INCLUDE,INCLUDE,google_decisions,0.98870174704761,0.01129825295239001
+https://lod.nal.usda.gov/nalt/58803,Venturia (Pleosporales),False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/11295,Venturia inaequalis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04076188165364155,0.9592381183463585
+https://lod.nal.usda.gov/nalt/46703,Verticillium,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04731939805444419,0.9526806019455558
+https://lod.nal.usda.gov/nalt/41814,Verticillium wilt,True,True,INCLUDE,INCLUDE,google_decisions,0.9882808859674891,0.011719114032510913
+https://lod.nal.usda.gov/nalt/95877,viral diseases of plants,True,True,INCLUDE,INCLUDE,google_decisions,0.9927876812230861,0.007212318776913847
+https://lod.nal.usda.gov/nalt/9408,viroids,False,True,EXCLUDE,EXCLUDE,google_decisions,0.3796972872570281,0.6203027127429719
+https://lod.nal.usda.gov/nalt/58620,virus-free plants,False,True,EXCLUDE,EXCLUDE,google_decisions,0.1877587285066636,0.8122412714933365
+https://lod.nal.usda.gov/nalt/54592,warts,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/33355,water deprivation,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/1733,water stress,False,True,EXCLUDE,EXCLUDE,google_decisions,0.2883044570455117,0.7116955429544883
+https://lod.nal.usda.gov/nalt/46559,water uptake,False,True,EXCLUDE,EXCLUDE,google_decisions,0.004264870243341798,0.9957351297566582
+https://lod.nal.usda.gov/nalt/335198,weather fleck,True,True,INCLUDE,INCLUDE,google_decisions,0.9089857619919232,0.09101423800807683
+https://lod.nal.usda.gov/nalt/68066,wet deposition,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/15212,wetwood,False,True,INCLUDE,INCLUDE,google_decisions,0.9285886148283051,0.07141138517169496
+https://lod.nal.usda.gov/nalt/39377,wheat,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0009756924364538858,0.9990243075635461
+https://lod.nal.usda.gov/nalt/196169,white pine blister rust,True,True,INCLUDE,INCLUDE,google_decisions,0.9819832390942446,0.01801676090575551
+https://lod.nal.usda.gov/nalt/17320,white-rot fungi,False,True,EXCLUDE,EXCLUDE,google_decisions,0.2011911482389203,0.7988088517610796
+https://lod.nal.usda.gov/nalt/214273,wildfire disease,True,True,INCLUDE,INCLUDE,google_decisions,0.983256293460722,0.01674370653927799
+https://lod.nal.usda.gov/nalt/952,wilting,True,True,INCLUDE,INCLUDE,google_decisions,0.6432969205157862,0.35670307948421387
+https://lod.nal.usda.gov/nalt/57491,wilting point,False,True,EXCLUDE,EXCLUDE,google_decisions,0.06952842299232748,0.9304715770076726
+https://lod.nal.usda.gov/nalt/52292,wind,False,True,EXCLUDE,EXCLUDE,google_decisions,0.006389907959736948,0.9936100920402631
+https://lod.nal.usda.gov/nalt/220319,wind damage,False,True,INCLUDE,INCLUDE,google_decisions,0.7516922990019039,0.24830770099809593
+https://lod.nal.usda.gov/nalt/144670,windthrow,True,True,INCLUDE,INCLUDE,google_decisions,0.6377176266243304,0.3622823733756696
+https://lod.nal.usda.gov/nalt/62719,winter,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/193011,winterkill,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/953,witches' broom,True,True,INCLUDE,INCLUDE,google_decisions,0.9784753172997936,0.021524682700206358
+https://lod.nal.usda.gov/nalt/19272,wood,False,True,EXCLUDE,EXCLUDE,google_decisions,0.004213431325368869,0.9957865686746311
+https://lod.nal.usda.gov/nalt/189519,wood degradation,False,True,EXCLUDE,EXCLUDE,google_decisions,0.14489000419378514,0.8551099958062149
+https://lod.nal.usda.gov/nalt/305693,wood dust,False,True,EXCLUDE,EXCLUDE,google_decisions,0.015917621810302325,0.9840823781896976
+https://lod.nal.usda.gov/nalt/314628,wood spalting,False,True,INCLUDE,INCLUDE,google_decisions,0.539373722069199,0.4606262779308011
+https://lod.nal.usda.gov/nalt/306185,wood staining,False,True,EXCLUDE,EXCLUDE,google_decisions,0.4657315464132442,0.5342684535867557
+https://lod.nal.usda.gov/nalt/58571,woolliness,True,True,EXCLUDE,EXCLUDE,google_decisions,0.47750990253936115,0.5224900974606388
+https://lod.nal.usda.gov/nalt/728,wounds and injuries,False,True,INCLUDE,INCLUDE,google_decisions,0.7465459362587288,0.2534540637412711
+https://lod.nal.usda.gov/nalt/326991,Xanthomonas axonopodis pv. aurantifolii,False,True,EXCLUDE,EXCLUDE,google_decisions,0.038782992359999116,0.9612170076400008
+https://lod.nal.usda.gov/nalt/67485,Xanthomonas axonopodis pv. citri,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03598264185338397,0.9640173581466159
+https://lod.nal.usda.gov/nalt/329708,xenomonitoring,False,True,EXCLUDE,EXCLUDE,google_decisions,0.01494186135063578,0.9850581386493641
+https://lod.nal.usda.gov/nalt/26573,Xylella fastidiosa,False,True,EXCLUDE,EXCLUDE,google_decisions,0.10300980526913422,0.8969901947308658
+https://lod.nal.usda.gov/nalt/262795,yellow Sigatoka,True,True,INCLUDE,INCLUDE,google_decisions,0.9854819129542584,0.014518087045741679
+https://lod.nal.usda.gov/nalt/15140,yellow vine disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9881043200764225,0.011895679923577507
+https://lod.nal.usda.gov/nalt/1262,Yucatan coconut lethal decline phytoplasma,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/29137,Zea mays,False,True,EXCLUDE,EXCLUDE,google_decisions,0.005402794349741025,0.9945972056502589
+https://lod.nal.usda.gov/nalt/190065,zebra chip disease,True,True,INCLUDE,INCLUDE,google_decisions,0.9907455162064375,0.00925448379356258
+https://lod.nal.usda.gov/nalt/262793,zonate leaf spot,True,True,INCLUDE,INCLUDE,google_decisions,0.9938721826369157,0.006127817363084271

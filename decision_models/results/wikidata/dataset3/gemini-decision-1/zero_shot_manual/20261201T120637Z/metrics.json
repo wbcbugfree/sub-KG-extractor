@@ -1,0 +1,162 @@
+{
+  "full_common": {
+    "pooled": {
+      "total": 2014,
+      "unmatched": 0,
+      "tp": 551,
+      "fp": 110,
+      "fn": 315,
+      "tn": 1038,
+      "precision": 0.8335854765506808,
+      "recall": 0.6362586605080831,
+      "f1": 0.7216764898493778,
+      "accuracy": 0.7889771598808342
+    },
+    "fold_coverage": null,
+    "folds": null,
+    "weighted_fold": null
+  },
+  "aligned": {
+    "pooled": {
+      "total": 1384,
+      "unmatched": 0,
+      "tp": 321,
+      "fp": 92,
+      "fn": 209,
+      "tn": 762,
+      "precision": 0.7772397094430993,
+      "recall": 0.6056603773584905,
+      "f1": 0.6808059384941676,
+      "accuracy": 0.7825144508670521
+    },
+    "fold_coverage": {
+      "expected": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "present": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "missing": [],
+      "complete": true
+    },
+    "folds": [
+      {
+        "fold": 0,
+        "rows": 506,
+        "scored_rows": 506,
+        "unmatched_rows": 0,
+        "metrics": {
+          "total": 506,
+          "unmatched": 0,
+          "tp": 123,
+          "fp": 19,
+          "fn": 116,
+          "tn": 248,
+          "precision": 0.8661971830985915,
+          "recall": 0.5146443514644351,
+          "f1": 0.6456692913385826,
+          "accuracy": 0.733201581027668
+        }
+      },
+      {
+        "fold": 1,
+        "rows": 661,
+        "scored_rows": 661,
+        "unmatched_rows": 0,
+        "metrics": {
+          "total": 661,
+          "unmatched": 0,
+          "tp": 165,
+          "fp": 65,
+          "fn": 48,
+          "tn": 383,
+          "precision": 0.717391304347826,
+          "recall": 0.7746478873239436,
+          "f1": 0.7449209932279909,
+          "accuracy": 0.8290468986384266
+        }
+      },
+      {
+        "fold": 2,
+        "rows": 19,
+        "scored_rows": 19,
+        "unmatched_rows": 0,
+        "metrics": {
+          "total": 19,
+          "unmatched": 0,
+          "tp": 7,
+          "fp": 2,
+          "fn": 0,
+          "tn": 10,
+          "precision": 0.7777777777777778,
+          "recall": 1.0,
+          "f1": 0.8750000000000001,
+          "accuracy": 0.8947368421052632
+        }
+      },
+      {
+        "fold": 3,
+        "rows": 84,
+        "scored_rows": 84,
+        "unmatched_rows": 0,
+        "metrics": {
+          "total": 84,
+          "unmatched": 0,
+          "tp": 17,
+          "fp": 2,
+          "fn": 12,
+          "tn": 53,
+          "precision": 0.8947368421052632,
+          "recall": 0.5862068965517241,
+          "f1": 0.7083333333333333,
+          "accuracy": 0.8333333333333334
+        }
+      },
+      {
+        "fold": 4,
+        "rows": 114,
+        "scored_rows": 114,
+        "unmatched_rows": 0,
+        "metrics": {
+          "total": 114,
+          "unmatched": 0,
+          "tp": 9,
+          "fp": 4,
+          "fn": 33,
+          "tn": 68,
+          "precision": 0.6923076923076923,
+          "recall": 0.21428571428571427,
+          "f1": 0.32727272727272727,
+          "accuracy": 0.6754385964912281
+        }
+      }
+    ],
+    "weighted_fold": {
+      "weighting": "scored_decision_rows",
+      "fold_count": 5,
+      "total_weight": 1384,
+      "precision": 0.7813223816903881,
+      "std_precision": 0.07758421421039931,
+      "recall": 0.625088328107693,
+      "std_recall": 0.17625175481793734,
+      "f1": 0.6737973474350547,
+      "std_f1": 0.11499703620485853,
+      "accuracy": 0.7825144508670521,
+      "std_accuracy": 0.056544066304843967
+    }
+  },
+  "visited_scored_probability_metrics": {
+    "rows": 1561,
+    "excluded_unvisited_rows": 453,
+    "brier_score": 0.12957899940445458,
+    "log_loss": 0.40933241035643025
+  }
+}

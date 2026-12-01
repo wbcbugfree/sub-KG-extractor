@@ -1,0 +1,66 @@
+{
+  "status": "complete",
+  "exit_code": 0,
+  "started_at_utc": "2026-12-01T11:57:24.346146+00:00",
+  "finished_at_utc": "2026-12-01T12:08:29.528867+00:00",
+  "process_wall_seconds": 407.6059341000073,
+  "elapsed_wall_seconds_including_pauses": 665.182721,
+  "elapsed_to_last_live_process_finish_seconds": 547.089433,
+  "between_processes_wall_seconds": 257.5767868999927,
+  "timing_scope": "process_wall_seconds sums active invocations, including offline export. Calendar elapsed includes pauses between invocations.",
+  "run_dir": "decision_models/results/wikidata/dataset1/gemini-decision-1/zero_shot_manual/20261201T115724Z",
+  "segments": [
+    {
+      "role": "initial_live_bfs",
+      "command": [
+        "C:\\Users\\wang479\\miniconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\wang479\\Downloads\\sub-KG-extractor\\decision_models\\google_decisions_wikidata.py",
+        "--dataset",
+        "1",
+        "--output-dir",
+        "C:\\Users\\wang479\\Downloads\\sub-KG-extractor\\decision_models\\results\\wikidata\\dataset1\\gemini-decision-1\\zero_shot_manual\\20261201T115724Z"
+      ],
+      "started_at_utc": "2026-12-01T11:57:24.346146+00:00",
+      "finished_at_utc": "2026-12-01T12:04:02.232253+00:00",
+      "process_wall_seconds": 397.8857199000049,
+      "exit_code": 1,
+      "status": "failed",
+      "run_dir": "decision_models/results/wikidata/dataset1/gemini-decision-1/zero_shot_manual/20261201T115724Z"
+    },
+    {
+      "role": "quota_continuation",
+      "command": [
+        "C:\\Users\\wang479\\miniconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\wang479\\Downloads\\sub-KG-extractor\\tmp\\google-wikidata-pilot\\continue_wikidata.py",
+        "1",
+        "C:\\Users\\wang479\\Downloads\\sub-KG-extractor\\tmp\\google-wikidata-pilot\\continued-dataset1-20261201T115724Z\\20261201T120626Z"
+      ],
+      "started_at_utc": "2026-12-01T12:06:26.347747+00:00",
+      "finished_at_utc": "2026-12-01T12:06:31.435579+00:00",
+      "exit_code": 0,
+      "process_wall_seconds": 5.086011200008215,
+      "entry_sha256": "32bd7dca4e59991dcdccb66480b5ca026cee671fde23f08a73cf1f2ce1c69c6c"
+    },
+    {
+      "role": "offline_replay_and_export",
+      "command": [
+        "C:\\Users\\wang479\\miniconda3\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\wang479\\Downloads\\sub-KG-extractor\\tmp\\google-wikidata-pilot\\finish_wikidata.py",
+        "1",
+        "C:\\Users\\wang479\\Downloads\\sub-KG-extractor\\tmp\\google-wikidata-pilot\\continued-dataset1-20261201T115724Z\\export-l7b390ol"
+      ],
+      "started_at_utc": "2026-12-01T12:08:24.894651+00:00",
+      "finished_at_utc": "2026-12-01T12:08:29.528867+00:00",
+      "process_wall_seconds": 4.634202999994159,
+      "exit_code": 0,
+      "entry_sha256": "0d2ca8d258a5d22c6b030f6915191480884f2de14c32775c00539587d98accc5",
+      "http_attempts": 0
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "C:\\Users\\wang479\\miniconda3\\python.exe",
+    "-B",
+    "-u",
+    "C:\\Users\\wang479\\Downloads\\sub-KG-extractor\\decision_models\\google_decisions_wikidata.py",
+    "--dataset",
+    "2",
+    "--prompt-setting",
+    "few_shot_manual",
+    "--output-dir",
+    "C:\\Users\\wang479\\Downloads\\sub-KG-extractor\\decision_models\\results\\wikidata\\dataset2\\gemini-decision-1\\few_shot_manual\\20261201T123813Z"
+  ],
+  "started_at_utc": "2026-12-01T12:38:13.255303+00:00",
+  "finished_at_utc": "2026-12-01T12:39:35.239783+00:00",
+  "process_wall_seconds": 81.98408850000123,
+  "exit_code": 0,
+  "status": "complete",
+  "run_dir": "decision_models/results/wikidata/dataset2/gemini-decision-1/few_shot_manual/20261201T123813Z"
+}

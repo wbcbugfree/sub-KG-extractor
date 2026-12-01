@@ -1,0 +1,18 @@
+{
+  "command": [
+    "C:\\Users\\wang479\\miniconda3\\python.exe",
+    "-B",
+    "-u",
+    "C:\\Users\\wang479\\Downloads\\sub-KG-extractor\\decision_models\\google_decisions_nalt.py",
+    "--benchmark",
+    "cell_biology",
+    "--output-dir",
+    "C:\\Users\\wang479\\Downloads\\sub-KG-extractor\\decision_models\\results\\nalt\\cell_biology\\gemini-decision-1\\20261201T112535Z"
+  ],
+  "started_at_utc": "2026-12-01T11:25:35.437600+00:00",
+  "finished_at_utc": "2026-12-01T11:27:03.253278+00:00",
+  "process_wall_seconds": 87.81517239999084,
+  "exit_code": 0,
+  "status": "complete",
+  "run_dir": "decision_models/results/nalt/cell_biology/gemini-decision-1/20261201T112535Z"
+}

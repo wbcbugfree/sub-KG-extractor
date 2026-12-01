@@ -277,9 +277,13 @@ def probability(value) -> float:
     return float(value)
 
 
-def parse_response(payload: dict, batch: list[dict], iteration: int, batch_number: int) -> list[dict]:
+def parse_response(payload: dict, batch: list[dict], iteration: int, batch_number: int, *,
+                   decision_source: str = "jev", require_response_model: bool = True) -> list[dict]:
     """Fail on malformed answers; never convert a provider failure to EXCLUDE."""
-    if not isinstance(payload, dict) or not isinstance(payload.get("model"), str):
+    if not isinstance(payload, dict):
+        raise ValueError("Expected a decision response object")
+    response_model = payload.get("model")
+    if (require_response_model or response_model is not None) and not isinstance(response_model, str):
         raise ValueError("Missing response model")
     expected = {f"candidate_{number}" for number in range(1, len(batch) + 1)}
     answers = payload.get("answers")
@@ -307,11 +311,11 @@ def parse_response(payload: dict, batch: list[dict], iteration: int, batch_numbe
             "p_include": p_include,
             "p_exclude": p_exclude,
             "selected_probability": distribution[choice],
-            "decision_source": "jev",
+            "decision_source": decision_source,
             "iteration": iteration,
             "batch": batch_number,
             "candidate_number": number,
-            "response_model": payload["model"],
+            "response_model": response_model,
         })
     return rows
 
@@ -544,7 +548,8 @@ def audit_live_bfs(index, results, output_dir):
             "model_decisions": len(seen) - len(results["seed_uris"])}
 
 
-def export_results(index, results, output_dir, baselines, run_manifest, bfs_seconds):
+def export_results(index, results, output_dir, baselines, run_manifest, bfs_seconds, *,
+                   request_builder=build_request, usage_summarizer=summarize_usage):
     decisions = {row["uri"]: dict(row) for row in results["all_included"] + results["all_pruned"]}
     seeds, excluded, gold = map(set, (results["seed_uris"], results["exclude_evaluation_uris"], results["gold_uris"]))
     for uri in seeds:
@@ -591,14 +596,16 @@ def export_results(index, results, output_dir, baselines, run_manifest, bfs_seco
     }
     write_record(output_dir, "errors.json", {kind: [{"uri": uri, "label": index.pref_labels[nalt.URIRef(uri)],
                        "p_include": decisions.get(uri, {}).get("p_include")} for uri in uris] for kind, uris in errors.items()})
-    judged = [row for row in csv_rows if row["decision_source"] == "jev" and row["scored"]]
+    judged = [row for row in csv_rows if row["p_include"] is not None and row["scored"]]
     brier = statistics.mean((row["p_include"] - int(row["in_hierarchy_gold"])) ** 2 for row in judged) if judged else None
-    costs = summarize_usage(output_dir, bfs_seconds)
+    costs = usage_summarizer(output_dir, bfs_seconds)
     audit = audit_live_bfs(index, results, output_dir)
+    prompt = nalt.resolve_system_prompt(Path(run_manifest["prompt_path"]))
+    seed_topic = results["run_config"]["seed_topic"]
     audit["prompt_text_preserved"] = all(
-        question["instructions"]["system_prompt"] == nalt.resolve_system_prompt(Path(run_manifest["prompt_path"]))
+        record["request"] == request_builder(results["llm_model"], seed_topic,
+                                             [index.node_info(uri) for uri in record["candidate_uris"]], prompt)
         for _, record in records_in(output_dir, "requests", "*.request.json")
-        for question in record["request"]["questions"].values()
     )
     audit["baseline_files_unchanged"] = all(file_hash(ROOT / relative) == digest
                                              for baseline in baselines for relative, digest in baseline["hashes"].items())

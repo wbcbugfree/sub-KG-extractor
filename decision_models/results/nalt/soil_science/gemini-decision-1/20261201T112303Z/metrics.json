@@ -1,0 +1,101 @@
+{
+  "metrics": {
+    "true_positive": 917,
+    "false_positive": 90,
+    "false_negative": 115,
+    "true_negative": 430,
+    "precision": 0.9106256206554121,
+    "recall": 0.8885658914728682,
+    "f1": 0.8994605198626778,
+    "accuracy": 0.8679123711340206,
+    "evaluation_total": 1552,
+    "excluded_evaluation_count": 5,
+    "gold_positive_count": 1032,
+    "reachable_gold_positive_count": 1036,
+    "raw_gold_positive_count": 1036,
+    "unreachable_gold_positive_count": 0,
+    "included_count": 1007,
+    "raw_included_count": 1012,
+    "pruned_count": 485,
+    "raw_pruned_count": 485,
+    "visited_count": 1492,
+    "raw_visited_count": 1497,
+    "iterations": 10
+  },
+  "iterations": [
+    {
+      "iteration": 1,
+      "evaluated": 7,
+      "included": 5,
+      "pruned": 2
+    },
+    {
+      "iteration": 2,
+      "evaluated": 66,
+      "included": 57,
+      "pruned": 9
+    },
+    {
+      "iteration": 3,
+      "evaluated": 262,
+      "included": 230,
+      "pruned": 32
+    },
+    {
+      "iteration": 4,
+      "evaluated": 303,
+      "included": 159,
+      "pruned": 144
+    },
+    {
+      "iteration": 5,
+      "evaluated": 375,
+      "included": 218,
+      "pruned": 157
+    },
+    {
+      "iteration": 6,
+      "evaluated": 434,
+      "included": 330,
+      "pruned": 104
+    },
+    {
+      "iteration": 7,
+      "evaluated": 43,
+      "included": 10,
+      "pruned": 33
+    },
+    {
+      "iteration": 8,
+      "evaluated": 5,
+      "included": 1,
+      "pruned": 4
+    },
+    {
+      "iteration": 9,
+      "evaluated": 1,
+      "included": 1,
+      "pruned": 0
+    }
+  ],
+  "seed_uris": [
+    "https://lod.nal.usda.gov/nalt/63334"
+  ],
+  "gold_root_uri": "https://lod.nal.usda.gov/nalt/956",
+  "exclude_evaluation_uris": [
+    "https://lod.nal.usda.gov/nalt/10094",
+    "https://lod.nal.usda.gov/nalt/213546",
+    "https://lod.nal.usda.gov/nalt/21983",
+    "https://lod.nal.usda.gov/nalt/21985",
+    "https://lod.nal.usda.gov/nalt/26748",
+    "https://lod.nal.usda.gov/nalt/26939",
+    "https://lod.nal.usda.gov/nalt/5084",
+    "https://lod.nal.usda.gov/nalt/6691"
+  ],
+  "unreachable_gold_uris": [],
+  "visited_candidate_brier_score": 0.07138509988365109,
+  "visited_candidate_brier_count": 1491,
+  "false_negative_explicit_exclude_count": 55,
+  "false_negative_unreached_count": 60,
+  "complete_traversal": true
+}

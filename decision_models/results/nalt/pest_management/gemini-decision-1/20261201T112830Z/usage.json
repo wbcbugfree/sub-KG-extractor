@@ -1,0 +1,32 @@
+{
+  "input_tokens": 1840962,
+  "output_tokens": 0,
+  "total_tokens": 1840962,
+  "estimated_cost_usd": 0.18409620000000002,
+  "live_bfs_wall_seconds": 49.31871269999829,
+  "logical_requests": 80,
+  "request_attempts": 90,
+  "successful_requests": 80,
+  "failed_attempts": 10,
+  "retries": 10,
+  "rate_limited_attempts": 10,
+  "attempts_without_usage": 10,
+  "attempts_without_cost": 10,
+  "summed_retry_backoff_seconds": 182.0,
+  "summed_attempt_latency_seconds": 50.58907309998176,
+  "median_success_latency_seconds": 0.5768109499986167,
+  "p95_success_latency_seconds": 0.7283638999942923,
+  "response_models": [],
+  "price_checked_on": "2026-12-01",
+  "price_source": "https://aistudio.google.com/docs/pricing#gemini-decision",
+  "rates_usd_per_million": {
+    "input": 0.1,
+    "output": 0.0
+  },
+  "cost_note": "Standard paid-tier estimate using reported input tokens. Billing tier and invoiced charges are unknown.",
+  "total_run_wall_seconds": 122.08558870000707,
+  "preparation_wall_seconds": 72.32003860000987,
+  "graph_parse_and_index_seconds": 66.18421079999825,
+  "baseline_replay_seconds": 5.8460668999905465,
+  "postprocessing_wall_seconds": 0.4468373999989126
+}

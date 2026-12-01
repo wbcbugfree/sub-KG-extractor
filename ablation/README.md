@@ -1,7 +1,7 @@
 # Wikidata and NALT ablation studies
 
 This directory collects path-information, topic-prompt and demonstration-count
-experiments. The twelve additional full-setting runs are stored with their
+experiments. The eight additional full-setting runs are stored with their
 benchmark results. The five path/prompt ablations are stored here.
 
 ## Retained studies
@@ -25,8 +25,7 @@ dedicated runner.
 The D2/Soil study used live gated BFS with five workers and up to 20 candidates
 per request. The two new full-setting runs per model used the same modified
 detailed prompts as their corresponding ablations. Earlier results used their
-original prompts and execution settings. The new Gemini runs used Gemini 3.6
-Flash, whereas the earlier benchmark used Gemini 3.5 Flash.
+original prompts and execution settings.
 
 The D3 study classified the original 2,014 fixed candidate rows and applied
 BFS gating afterward. Its aligned evaluation contains 1,384 rows. The control
@@ -45,10 +44,8 @@ Each directory contains `20261028_r1/` and `20261028_r2/`.
 |---|---|---|
 | Wikidata D2 | GPT-5.4 mini | [Repeated runs](../meta-prompting/results/gpt-5.4-mini/dataset2/zero_shot_manual/repeats/) |
 | Wikidata D2 | DeepSeek V4 Pro | [Repeated runs](../meta-prompting/results/deepseek-v4-pro/dataset2/zero_shot_manual/repeats/) |
-| Wikidata D2 | Gemini 3.6 Flash | [Repeated runs](../meta-prompting/results/gemini-3.6-flash/dataset2/zero_shot_manual/repeats/) |
 | NALT Soil | GPT-5.4 mini | [Repeated runs](../usecase/results/gpt-5.4-mini/soil/zero_shot_manual/repeats/) |
 | NALT Soil | DeepSeek V4 Pro | [Repeated runs](../usecase/results/deepseek-v4-pro/soil/zero_shot_manual/repeats/) |
-| NALT Soil | Gemini 3.6 Flash | [Repeated runs](../usecase/results/gemini-3.6-flash/soil/zero_shot_manual/repeats/) |
 
 ## Artifact contents
 
@@ -68,7 +65,7 @@ Each directory contains `20261028_r1/` and `20261028_r2/`.
   process exit code was not retained. Its original timing fields in `result.json`
   and `status.json` remain unchanged. New runs identify their internal CLI timer
   in the `measurement` and `source` fields.
-- [experiments.json](experiments.json) maps all 17 runs to their locations,
+- [experiments.json](experiments.json) maps all 13 runs to their locations,
   prompts and protocols, and records file sizes and SHA-256 hashes.
 
 All five path/prompt ablations use [run_experiment.py](run_experiment.py), with

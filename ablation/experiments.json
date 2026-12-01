@@ -166,88 +166,6 @@
       ]
     },
     {
-      "id": "05_W_FULL_gemini_r1",
-      "kind": "repeat",
-      "benchmark": "wikidata_dataset2",
-      "provider": "gemini",
-      "model": "gemini-3.6-flash",
-      "condition": "FULL",
-      "repeat": 1,
-      "path": "meta-prompting/results/gemini-3.6-flash/dataset2/zero_shot_manual/repeats/20261028_r1",
-      "protocol": "live_bfs",
-      "prompt": "ablation/prompts/wikidata_d2_detailed.md",
-      "artifacts": [
-        {
-          "source": "tmp/rebuttal/campaign_20261028/runs/05_W_FULL_gemini_r1/result.json",
-          "path": "meta-prompting/results/gemini-3.6-flash/dataset2/zero_shot_manual/repeats/20261028_r1/result.json",
-          "sha256": "7988a91f92e8250b04ac958cf8872ed2c8d0d923f689eef1886809b119990d60",
-          "bytes": 1029875
-        },
-        {
-          "source": "tmp/rebuttal/campaign_20261028/runs/05_W_FULL_gemini_r1/status.json",
-          "path": "meta-prompting/results/gemini-3.6-flash/dataset2/zero_shot_manual/repeats/20261028_r1/status.json",
-          "sha256": "6d517a15cabdc8f685b9005bf68e36c4dfb73b45bed639cde4ef2ca5e1b371bd",
-          "bytes": 1814
-        },
-        {
-          "source": "tmp/rebuttal/campaign_20261028/runs/05_W_FULL_gemini_r1/attempts.jsonl",
-          "path": "meta-prompting/results/gemini-3.6-flash/dataset2/zero_shot_manual/repeats/20261028_r1/attempts.jsonl",
-          "sha256": "885c7c1485f982a6cefae515f9beaa7b3628bd742975d8e3654a91f660d44613",
-          "bytes": 180875
-        },
-        {
-          "source": "tmp/rebuttal/campaign_20261028/runs/05_W_FULL_gemini_r1/predictions.csv",
-          "path": "meta-prompting/results/gemini-3.6-flash/dataset2/zero_shot_manual/repeats/20261028_r1/predictions.csv",
-          "sha256": "15d17fcc48fea9a85f6a6888fef1f7ac23c641fab818c63f9b5559018269e165",
-          "bytes": 101601
-        },
-        {
-          "source": "tmp/rebuttal/campaign_20261028/process_times/05_W_FULL_gemini_r1.json",
-          "path": "meta-prompting/results/gemini-3.6-flash/dataset2/zero_shot_manual/repeats/20261028_r1/process_time.json",
-          "sha256": "4ebe34f8d31e18b86d232ba789e3e542c355b84e047ace1ac12c688315380159",
-          "bytes": 61
-        }
-      ]
-    },
-    {
-      "id": "06_N_FULL_gemini_r1",
-      "kind": "repeat",
-      "benchmark": "nalt_soil",
-      "provider": "gemini",
-      "model": "gemini-3.6-flash",
-      "condition": "FULL",
-      "repeat": 1,
-      "path": "usecase/results/gemini-3.6-flash/soil/zero_shot_manual/repeats/20261028_r1",
-      "protocol": "live_bfs",
-      "prompt": "ablation/prompts/nalt_soil_detailed.md",
-      "artifacts": [
-        {
-          "source": "tmp/rebuttal/campaign_20261028/runs/06_N_FULL_gemini_r1/result.json",
-          "path": "usecase/results/gemini-3.6-flash/soil/zero_shot_manual/repeats/20261028_r1/result.json",
-          "sha256": "7866fa74c915ebc6eaa5696498a92c5c2c7c83ee7ce6a13e78292b049ba9f912",
-          "bytes": 849572
-        },
-        {
-          "source": "tmp/rebuttal/campaign_20261028/runs/06_N_FULL_gemini_r1/status.json",
-          "path": "usecase/results/gemini-3.6-flash/soil/zero_shot_manual/repeats/20261028_r1/status.json",
-          "sha256": "689f0c6290ee89e7dcb9bfa793e1b98ae84504ba35d034955accb15981f8ebff",
-          "bytes": 2234
-        },
-        {
-          "source": "tmp/rebuttal/campaign_20261028/runs/06_N_FULL_gemini_r1/attempts.jsonl",
-          "path": "usecase/results/gemini-3.6-flash/soil/zero_shot_manual/repeats/20261028_r1/attempts.jsonl",
-          "sha256": "c031de506b8a519061b43b81c69110c7a9a7f8d30ec3bfcfe72a356b986684ab",
-          "bytes": 109601
-        },
-        {
-          "source": "tmp/rebuttal/campaign_20261028/process_times/06_N_FULL_gemini_r1.json",
-          "path": "usecase/results/gemini-3.6-flash/soil/zero_shot_manual/repeats/20261028_r1/process_time.json",
-          "sha256": "cf79fab43e933f8ab3f0439f0844ee0032353bf516baefd6462a34ea177b49e1",
-          "bytes": 59
-        }
-      ]
-    },
-    {
       "id": "07_W_NOPATH_openai_r1",
       "kind": "ablation",
       "benchmark": "wikidata_dataset2",
@@ -407,88 +325,6 @@
           "source": "tmp/rebuttal/campaign_20261028/process_times/10_N_GENERIC_openai_r1.json",
           "path": "ablation/nalt/soil/generic_prompt/gpt-5.4-mini/20261028/process_time.json",
           "sha256": "1ff98a241533aacd47e47978b2ddb19ee50ab220185682e26d6aa45c76a3e5db",
-          "bytes": 61
-        }
-      ]
-    },
-    {
-      "id": "11_N_FULL_gemini_r2",
-      "kind": "repeat",
-      "benchmark": "nalt_soil",
-      "provider": "gemini",
-      "model": "gemini-3.6-flash",
-      "condition": "FULL",
-      "repeat": 2,
-      "path": "usecase/results/gemini-3.6-flash/soil/zero_shot_manual/repeats/20261028_r2",
-      "protocol": "live_bfs",
-      "prompt": "ablation/prompts/nalt_soil_detailed.md",
-      "artifacts": [
-        {
-          "source": "tmp/rebuttal/campaign_20261028/runs/11_N_FULL_gemini_r2/result.json",
-          "path": "usecase/results/gemini-3.6-flash/soil/zero_shot_manual/repeats/20261028_r2/result.json",
-          "sha256": "d8f38179cc6824ced0fe164b541ddefc668d105f9d4ce5a01fbbef50bfda1b7f",
-          "bytes": 857205
-        },
-        {
-          "source": "tmp/rebuttal/campaign_20261028/runs/11_N_FULL_gemini_r2/status.json",
-          "path": "usecase/results/gemini-3.6-flash/soil/zero_shot_manual/repeats/20261028_r2/status.json",
-          "sha256": "8e0f59dd5b35479fc1c4013db572bac2bd0f5b08e26142ac24c3ee4c84b3bd26",
-          "bytes": 2235
-        },
-        {
-          "source": "tmp/rebuttal/campaign_20261028/runs/11_N_FULL_gemini_r2/attempts.jsonl",
-          "path": "usecase/results/gemini-3.6-flash/soil/zero_shot_manual/repeats/20261028_r2/attempts.jsonl",
-          "sha256": "9dd38914c918a41facd8944b595e2cbc96c2e4a570566082f42b26c917430dd3",
-          "bytes": 110140
-        },
-        {
-          "source": "tmp/rebuttal/campaign_20261028/process_times/11_N_FULL_gemini_r2.json",
-          "path": "usecase/results/gemini-3.6-flash/soil/zero_shot_manual/repeats/20261028_r2/process_time.json",
-          "sha256": "09f217a88a40208a3995114b32b0579936586f6622b36a98d6ff1c24292c718c",
-          "bytes": 60
-        }
-      ]
-    },
-    {
-      "id": "12_W_FULL_gemini_r2",
-      "kind": "repeat",
-      "benchmark": "wikidata_dataset2",
-      "provider": "gemini",
-      "model": "gemini-3.6-flash",
-      "condition": "FULL",
-      "repeat": 2,
-      "path": "meta-prompting/results/gemini-3.6-flash/dataset2/zero_shot_manual/repeats/20261028_r2",
-      "protocol": "live_bfs",
-      "prompt": "ablation/prompts/wikidata_d2_detailed.md",
-      "artifacts": [
-        {
-          "source": "tmp/rebuttal/campaign_20261028/runs/12_W_FULL_gemini_r2/result.json",
-          "path": "meta-prompting/results/gemini-3.6-flash/dataset2/zero_shot_manual/repeats/20261028_r2/result.json",
-          "sha256": "1587e4d2de93f3c17428e72d6f4faf6594b13da6f22c33ef89627246f82671e9",
-          "bytes": 1029178
-        },
-        {
-          "source": "tmp/rebuttal/campaign_20261028/runs/12_W_FULL_gemini_r2/status.json",
-          "path": "meta-prompting/results/gemini-3.6-flash/dataset2/zero_shot_manual/repeats/20261028_r2/status.json",
-          "sha256": "f83348d390b44f2fe5de288397433c5810a3ce1fd3553dffd5b81b81d6823ceb",
-          "bytes": 1811
-        },
-        {
-          "source": "tmp/rebuttal/campaign_20261028/runs/12_W_FULL_gemini_r2/attempts.jsonl",
-          "path": "meta-prompting/results/gemini-3.6-flash/dataset2/zero_shot_manual/repeats/20261028_r2/attempts.jsonl",
-          "sha256": "266c5605ddd000bf282adf717428e50c64c11913093fabfd74d611cd98143bf8",
-          "bytes": 179972
-        },
-        {
-          "source": "tmp/rebuttal/campaign_20261028/runs/12_W_FULL_gemini_r2/predictions.csv",
-          "path": "meta-prompting/results/gemini-3.6-flash/dataset2/zero_shot_manual/repeats/20261028_r2/predictions.csv",
-          "sha256": "6ec8d49d16c5091b250d6c9610f8bf26a5b07286ae1dd3ac9c8a841f0d8cdfef",
-          "bytes": 101605
-        },
-        {
-          "source": "tmp/rebuttal/campaign_20261028/process_times/12_W_FULL_gemini_r2.json",
-          "path": "meta-prompting/results/gemini-3.6-flash/dataset2/zero_shot_manual/repeats/20261028_r2/process_time.json",
-          "sha256": "cd13e24558f1ee1082348d8b7b2976e2d2f58c15d1b0fbf8e04c7557ba57bb94",
           "bytes": 61
         }
       ]
@@ -766,22 +602,6 @@
             "repeat": 1
           },
           {
-            "id": "05_W_FULL_gemini_r1",
-            "provider": "gemini",
-            "model": "gemini-3.6-flash",
-            "workload": "W",
-            "condition": "FULL",
-            "repeat": 1
-          },
-          {
-            "id": "06_N_FULL_gemini_r1",
-            "provider": "gemini",
-            "model": "gemini-3.6-flash",
-            "workload": "N",
-            "condition": "FULL",
-            "repeat": 1
-          },
-          {
             "id": "07_W_NOPATH_openai_r1",
             "provider": "openai",
             "model": "gpt-5.4-mini-2026-03-17",
@@ -812,22 +632,6 @@
             "workload": "N",
             "condition": "GENERIC",
             "repeat": 1
-          },
-          {
-            "id": "11_N_FULL_gemini_r2",
-            "provider": "gemini",
-            "model": "gemini-3.6-flash",
-            "workload": "N",
-            "condition": "FULL",
-            "repeat": 2
-          },
-          {
-            "id": "12_W_FULL_gemini_r2",
-            "provider": "gemini",
-            "model": "gemini-3.6-flash",
-            "workload": "W",
-            "condition": "FULL",
-            "repeat": 2
           },
           {
             "id": "13_N_FULL_deepseek_r2",
@@ -898,8 +702,7 @@
         "sampling_and_reasoning": "provider defaults; no overrides, matching existing live runners",
         "endpoints": {
           "openai": "/v1/responses",
-          "deepseek": "/beta/chat/completions",
-          "gemini": "v1beta generateContent"
+          "deepseek": "/beta/chat/completions"
         },
         "transport": "httpx synchronous HTTP, no hidden automatic retries; non-streaming",
         "spend_dispatch_limits_usd": {
@@ -910,19 +713,13 @@
         "budget_note": "Estimated-token dispatch limits; in-flight calls can finish and missing usage may hide charges.",
         "pricing_sources": [
           "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
-          "https://api-docs.deepseek.com/quick_start/pricing/",
-          "https://ai.google.dev/gemini-api/docs/pricing"
+          "https://api-docs.deepseek.com/quick_start/pricing/"
         ],
         "rates_per_million": {
           "openai": [
             0.75,
             0.075,
             4.5
-          ],
-          "gemini": [
-            0.75,
-            0.075,
-            3.75
           ],
           "deepseek_peak": [
             1.32,
@@ -941,7 +738,6 @@
           "output_including_reasoning"
         ],
         "pricing_checked": "2026-10-28",
-        "explicit_gemini_cache": false,
         "w_counts": {
           "score_rows": 935,
           "aligned_rows": 868,
@@ -955,7 +751,7 @@
           "root_mask": "https://lod.nal.usda.gov/nalt/956"
         },
         "path_rule": "Multi-source (one Soil seed) BFS on root-masked full graph; URI then predicate/direction ties; never uses gold membership",
-        "historical_comparability": "Fresh controls use shared conditional-input clarifications; old results remain separate. Gemini 3.6 is a replacement model.",
+        "historical_comparability": "Fresh controls use shared conditional-input clarifications; old results remain separate.",
         "python": "3.13.14 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:26:41) [MSC v.1942 64 bit (AMD64)]",
         "executable": "C:\\Users\\wang479\\miniconda3\\python.exe",
         "platform": "Windows-11-10.0.26200-SP0",
@@ -975,7 +771,8 @@
         },
         "experiment_parameters_changed": false,
         "extra_inference_calls": 0
-      }
+      },
+      "manifest_scope": "The manifest excerpt covers the retained runs. The source hash identifies the original campaign manifest."
     },
     "fixed_candidates": {
       "execution": "classify original candidate groups, then apply BFS gating",

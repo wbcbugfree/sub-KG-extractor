@@ -1,6 +1,6 @@
 {
   "scope": "Exactly one final run per branch per model, as selected by runs.json",
-  "selected_run_count": 10,
+  "selected_run_count": 15,
   "branches": [
     "soil_science",
     "pest_management",
@@ -9,6 +9,7 @@
     "plant_health"
   ],
   "models": [
+    "gemini-decision-1",
     "gpt-6-luna",
     "jev-1.14.0"
   ],
@@ -39,6 +40,20 @@
       "true_positive": 2366,
       "false_positive": 196,
       "false_negative": 391,
+      "refusal_override_count": 0
+    },
+    {
+      "model": "gemini-decision-1",
+      "branches": 5,
+      "macro_precision": 0.8027179585963204,
+      "macro_recall": 0.905847856363306,
+      "macro_f1": 0.8479761334622095,
+      "micro_precision": 0.828476821192053,
+      "micro_recall": 0.9075081610446137,
+      "micro_f1": 0.8661935260515838,
+      "true_positive": 2502,
+      "false_positive": 518,
+      "false_negative": 255,
       "refusal_override_count": 0
     },
     {
@@ -103,7 +118,11 @@
       "process_wall_seconds": 398.28575009998895,
       "candidate_decisions": 4600,
       "model_decisions": 4599,
-      "refusal_override_count": 1
+      "refusal_override_count": 1,
+      "logical_requests": 248,
+      "rate_limited_attempts": 0,
+      "attempts_without_usage": 0,
+      "attempts_without_cost": 0
     },
     {
       "model": "jev-1.14.0",
@@ -123,7 +142,35 @@
       "process_wall_seconds": null,
       "candidate_decisions": 4409,
       "model_decisions": 4409,
-      "refusal_override_count": 0
+      "refusal_override_count": 0,
+      "logical_requests": 239,
+      "rate_limited_attempts": 0,
+      "attempts_without_usage": 0,
+      "attempts_without_cost": 0
+    },
+    {
+      "model": "gemini-decision-1",
+      "runs": 5,
+      "api_calls": 303,
+      "successful_requests": 283,
+      "retries": 20,
+      "failed_attempts": 20,
+      "input_tokens": 5151677,
+      "output_tokens": 0,
+      "total_tokens": 5151677,
+      "cached_tokens": null,
+      "cache_write_tokens": null,
+      "estimated_cost_usd": 0.5151677,
+      "bfs_wall_seconds": 143.0678396999865,
+      "runner_wall_seconds": 531.1662798000034,
+      "process_wall_seconds": 561.8878362999967,
+      "candidate_decisions": 5262,
+      "model_decisions": 5262,
+      "refusal_override_count": 0,
+      "logical_requests": 283,
+      "rate_limited_attempts": 20,
+      "attempts_without_usage": 20,
+      "attempts_without_cost": 20
     }
   ],
   "openai_protocol_note": "Four strict branches and Soil with the user-authorized desalination refusal EXCLUDE override",
@@ -131,8 +178,14 @@
     "Costs use recorded dated tariffs and are estimates, not invoices.",
     "BFS times are sums across separate runs, not one continuous execution.",
     "Unknown metadata remains null; the Jev Plant pilot did not capture HTTP request IDs or full process timing.",
-    "Legacy LLM comparisons are retained results, not fresh inference."
+    "Legacy LLM comparisons are retained results, not fresh inference.",
+    "December comparisons pool the six models on the same scored URIs per branch. The fresh_inference column identifies Google calls from this study.",
+    "Google token and cost totals sum attempts with reported usage. HTTP 429 responses have unknown usage and cost.",
+    "Full process times include graph loading, offline baseline replay, live traversal and exports."
   ],
-  "index_sha256": "19474533b9859c22cd4e8ca1539fc26ec80bc7dcb2cb9a039c82032d7f34a294",
-  "analyzer_sha256": "335ff3225877a712ca8589dac8c307df675958a40b048a237a488de80cd96b90"
+  "index_sha256": "a9b0c773b4b6931c1e41410008b1effa5720a5f1f04931bcacc370f80e6ea4fd",
+  "october_provenance": {
+    "index_sha256": "19474533b9859c22cd4e8ca1539fc26ec80bc7dcb2cb9a039c82032d7f34a294",
+    "analyzer_sha256": "335ff3225877a712ca8589dac8c307df675958a40b048a237a488de80cd96b90"
+  }
 }

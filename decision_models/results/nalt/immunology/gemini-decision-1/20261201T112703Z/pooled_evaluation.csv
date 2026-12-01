@@ -1,0 +1,862 @@
+uri,prefLabel,gold_include,visited,final_classification,model_classification,decision_source,p_include,p_exclude
+https://lod.nal.usda.gov/nalt/260562,"4',6-diamidino-2-phenylindole",False,True,EXCLUDE,EXCLUDE,google_decisions,0.039392705950125735,0.9606072940498742
+https://lod.nal.usda.gov/nalt/1814,abscess,False,True,EXCLUDE,EXCLUDE,google_decisions,0.013743895664643771,0.9862561043353563
+https://lod.nal.usda.gov/nalt/3048,acriflavine,False,True,EXCLUDE,EXCLUDE,google_decisions,0.09234796349686039,0.9076520365031395
+https://lod.nal.usda.gov/nalt/70758,active immunity,True,True,INCLUDE,INCLUDE,google_decisions,0.9858065928084848,0.014193407191515144
+https://lod.nal.usda.gov/nalt/136634,acute dermal exposure,False,True,INCLUDE,INCLUDE,google_decisions,0.6230467787957651,0.376953221204235
+https://lod.nal.usda.gov/nalt/68509,acute dermal toxicity,False,True,EXCLUDE,EXCLUDE,google_decisions,0.4419218345302452,0.5580781654697548
+https://lod.nal.usda.gov/nalt/136622,acute exposure,False,True,EXCLUDE,EXCLUDE,google_decisions,0.09579494120412892,0.9042050587958711
+https://lod.nal.usda.gov/nalt/68515,acute toxic class method,False,True,EXCLUDE,EXCLUDE,google_decisions,0.14775730065709536,0.8522426993429046
+https://lod.nal.usda.gov/nalt/105992,adaptive immunity,True,True,INCLUDE,INCLUDE,google_decisions,0.9931796234259856,0.006820376574014484
+https://lod.nal.usda.gov/nalt/240180,adenoids,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/4180,adenylate cyclase,False,True,EXCLUDE,EXCLUDE,google_decisions,0.09663765980135018,0.9033623401986497
+https://lod.nal.usda.gov/nalt/4199,adhesion,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/295058,adhesion inhibition assay,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/4218,adipocytes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03643667243074214,0.9635633275692579
+https://lod.nal.usda.gov/nalt/223475,adipokine receptors,False,True,EXCLUDE,EXCLUDE,google_decisions,0.003960726993366673,0.9960392730066333
+https://lod.nal.usda.gov/nalt/132364,adipokines,False,True,INCLUDE,INCLUDE,google_decisions,0.8909317617596896,0.10906823824031028
+https://lod.nal.usda.gov/nalt/132363,adiponectin,False,True,INCLUDE,INCLUDE,google_decisions,0.6582437329930403,0.34175626700695977
+https://lod.nal.usda.gov/nalt/223477,adiponectin receptors,False,True,EXCLUDE,EXCLUDE,google_decisions,0.020089006869408666,0.9799109931305913
+https://lod.nal.usda.gov/nalt/215122,adult stem cells,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/5130,agglutination,True,True,INCLUDE,INCLUDE,google_decisions,0.9388666022962714,0.06113339770372856
+https://lod.nal.usda.gov/nalt/5133,agglutination tests,True,True,INCLUDE,INCLUDE,google_decisions,0.948705862960789,0.05129413703921111
+https://lod.nal.usda.gov/nalt/5137,agglutinins,True,True,INCLUDE,INCLUDE,google_decisions,0.9718007678485961,0.028199232151403797
+https://lod.nal.usda.gov/nalt/315299,air pouch model,False,True,EXCLUDE,EXCLUDE,google_decisions,0.44365738463827425,0.5563426153617257
+https://lod.nal.usda.gov/nalt/148783,alamethicin,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/6553,allergenicity,False,True,INCLUDE,INCLUDE,google_decisions,0.6283976027679409,0.371602397232059
+https://lod.nal.usda.gov/nalt/6554,allergens,True,True,INCLUDE,INCLUDE,google_decisions,0.9463821216043871,0.053617878395612814
+https://lod.nal.usda.gov/nalt/335656,allergoids,True,True,INCLUDE,INCLUDE,google_decisions,0.9294651677449196,0.07053483225508046
+https://lod.nal.usda.gov/nalt/236812,alpha chemokines,True,True,INCLUDE,INCLUDE,google_decisions,0.9703027383625016,0.029697261637498393
+https://lod.nal.usda.gov/nalt/192166,alpha-globulins,False,True,INCLUDE,INCLUDE,google_decisions,0.6987074112003528,0.30129258879964727
+https://lod.nal.usda.gov/nalt/7062,alternan,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/8468,analytical methods,False,True,EXCLUDE,EXCLUDE,google_decisions,0.06527274675163766,0.9347272532483624
+https://lod.nal.usda.gov/nalt/47,animal anatomy,False,True,EXCLUDE,EXCLUDE,google_decisions,0.033989838000474434,0.9660101619995256
+https://lod.nal.usda.gov/nalt/9196,animal fertility,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/8966,animal organs,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/3945,animal parasitic nematodes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.15981092891650017,0.8401890710834997
+https://lod.nal.usda.gov/nalt/887,animal proteins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.20488793201948932,0.7951120679805107
+https://lod.nal.usda.gov/nalt/199785,animal research,False,True,EXCLUDE,EXCLUDE,google_decisions,0.02727611122842572,0.9727238887715743
+https://lod.nal.usda.gov/nalt/68527,animal tests,False,True,INCLUDE,INCLUDE,google_decisions,0.6006610613744012,0.39933893862559877
+https://lod.nal.usda.gov/nalt/8967,animal tissues,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/7182,animal use alternatives,False,True,EXCLUDE,EXCLUDE,google_decisions,0.10038577643521995,0.89961422356478
+https://lod.nal.usda.gov/nalt/9551,animal use reduction,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03662133478562585,0.9633786652143741
+https://lod.nal.usda.gov/nalt/8445,animal use refinement,False,True,EXCLUDE,EXCLUDE,google_decisions,0.019232638171159378,0.9807673618288406
+https://lod.nal.usda.gov/nalt/84266496,animal-friendly affinity reagents,True,True,INCLUDE,INCLUDE,google_decisions,0.8311042278180863,0.16889577218191373
+https://lod.nal.usda.gov/nalt/8700,anthers,False,True,EXCLUDE,EXCLUDE,google_decisions,0.009533213416151069,0.990466786583849
+https://lod.nal.usda.gov/nalt/237276,anthrax toxin,True,True,INCLUDE,INCLUDE,google_decisions,0.9233615585842748,0.07663844141572528
+https://lod.nal.usda.gov/nalt/10143,anti-inflammatory activity,False,True,INCLUDE,INCLUDE,google_decisions,0.7205883550350718,0.2794116449649282
+https://lod.nal.usda.gov/nalt/10149,anti-inflammatory agents,False,True,EXCLUDE,EXCLUDE,google_decisions,0.2781035865679544,0.7218964134320456
+https://lod.nal.usda.gov/nalt/310008,antibiotic resistance genes,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/10218,antibodies,True,True,INCLUDE,INCLUDE,google_decisions,0.990519195768605,0.009480804231395069
+https://lod.nal.usda.gov/nalt/217636,antibody affinity,True,True,INCLUDE,INCLUDE,google_decisions,0.9560823684565621,0.043917631543437946
+https://lod.nal.usda.gov/nalt/261105,antibody binding sites,False,True,INCLUDE,INCLUDE,google_decisions,0.9357751835084782,0.06422481649152172
+https://lod.nal.usda.gov/nalt/10224,antibody detection,True,True,INCLUDE,INCLUDE,google_decisions,0.9471976213796277,0.05280237862037221
+https://lod.nal.usda.gov/nalt/217635,antibody diversity,True,True,INCLUDE,INCLUDE,google_decisions,0.9474937043220406,0.05250629567795945
+https://lod.nal.usda.gov/nalt/297821,antibody engineering,False,True,INCLUDE,INCLUDE,google_decisions,0.9321466835230606,0.06785331647693933
+https://lod.nal.usda.gov/nalt/10230,antibody formation,True,True,INCLUDE,INCLUDE,google_decisions,0.9837164278241749,0.01628357217582497
+https://lod.nal.usda.gov/nalt/205675,antibody microarrays,True,True,INCLUDE,INCLUDE,google_decisions,0.8840396834976816,0.11596031650231839
+https://lod.nal.usda.gov/nalt/217634,antibody specificity,True,True,INCLUDE,INCLUDE,google_decisions,0.9636968266403477,0.03630317335965236
+https://lod.nal.usda.gov/nalt/10293,antidotes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.12469935627443922,0.8753006437255607
+https://lod.nal.usda.gov/nalt/1781,antifertility effect,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/10338,antigen detection,True,True,INCLUDE,INCLUDE,google_decisions,0.9014936453243432,0.09850635467565687
+https://lod.nal.usda.gov/nalt/10340,antigen presentation,True,True,INCLUDE,INCLUDE,google_decisions,0.9940260609510411,0.005973939048958908
+https://lod.nal.usda.gov/nalt/10336,antigen-antibody complex,True,True,INCLUDE,INCLUDE,google_decisions,0.9896079809995354,0.010392019000464572
+https://lod.nal.usda.gov/nalt/5131,antigen-antibody reactions,True,True,INCLUDE,INCLUDE,google_decisions,0.9905065952210244,0.009493404778975697
+https://lod.nal.usda.gov/nalt/10350,antigenic variation,True,True,INCLUDE,INCLUDE,google_decisions,0.6355688550471471,0.3644311449528528
+https://lod.nal.usda.gov/nalt/6556,antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9846861953356499,0.015313804664350103
+https://lod.nal.usda.gov/nalt/10475,antinutritional factors,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04058282755912676,0.9594171724408733
+https://lod.nal.usda.gov/nalt/10225,antiserum,True,True,INCLUDE,INCLUDE,google_decisions,0.9887954481166403,0.011204551883359747
+https://lod.nal.usda.gov/nalt/287755,antistaling agents,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/313190,antithrombin III,False,True,INCLUDE,INCLUDE,google_decisions,0.5113839499912354,0.4886160500087646
+https://lod.nal.usda.gov/nalt/313185,antithrombin proteins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.28698504330223745,0.7130149566977626
+https://lod.nal.usda.gov/nalt/10294,antitoxins,True,True,INCLUDE,INCLUDE,google_decisions,0.9805440077215185,0.01945599227848138
+https://lod.nal.usda.gov/nalt/293154,aptasensors,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/11645,arabinans,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/11648,arabinoxylan,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/11849,arcelin,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/12336,arrestins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.051376151319244515,0.9486238486807553
+https://lod.nal.usda.gov/nalt/79,arthropods,False,True,EXCLUDE,EXCLUDE,google_decisions,0.010715206734927193,0.9892847932650728
+https://lod.nal.usda.gov/nalt/312748,artificial skin,False,True,EXCLUDE,EXCLUDE,google_decisions,0.10824619723400809,0.8917538027659919
+https://lod.nal.usda.gov/nalt/733,ascites,True,True,EXCLUDE,EXCLUDE,google_decisions,0.027387915095986957,0.972612084904013
+https://lod.nal.usda.gov/nalt/199170,ass milk,False,True,INCLUDE,INCLUDE,google_decisions,0.6046807260859703,0.3953192739140297
+https://lod.nal.usda.gov/nalt/12977,asses,False,True,EXCLUDE,EXCLUDE,google_decisions,0.010755720238833906,0.989244279761166
+https://lod.nal.usda.gov/nalt/136985,at-risk population,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/243644,atypical chemokine receptor 3,False,True,EXCLUDE,EXCLUDE,google_decisions,0.029672759743761812,0.9703272402562382
+https://lod.nal.usda.gov/nalt/10219,autoantibodies,True,True,INCLUDE,INCLUDE,google_decisions,0.9830667739517123,0.01693322604828781
+https://lod.nal.usda.gov/nalt/10355,autoantigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9533750225500999,0.04662497744990017
+https://lod.nal.usda.gov/nalt/315127,autogenous vaccines,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/13994,autoimmune diseases,False,True,EXCLUDE,EXCLUDE,google_decisions,0.10980437184027148,0.8901956281597285
+https://lod.nal.usda.gov/nalt/336342,autophagosomes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.08207859838070161,0.9179214016192984
+https://lod.nal.usda.gov/nalt/206099,autophagy,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/295040,B-cell lymphoma,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03339840568289787,0.9666015943171021
+https://lod.nal.usda.gov/nalt/14410,B-lymphocytes,False,True,INCLUDE,INCLUDE,google_decisions,0.9829301564077971,0.017069843592202788
+https://lod.nal.usda.gov/nalt/4195,bacterial adhesion,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/217759,bacterial antibodies,True,True,INCLUDE,INCLUDE,google_decisions,0.9887009601255625,0.011299039874437453
+https://lod.nal.usda.gov/nalt/10356,bacterial antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9869718825038314,0.01302811749616852
+https://lod.nal.usda.gov/nalt/336289,bacterial outer membranes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.30242004056199023,0.6975799594380098
+https://lod.nal.usda.gov/nalt/15201,bacterial toxins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.3925664918063434,0.6074335081936566
+https://lod.nal.usda.gov/nalt/217780,bacterial vaccines,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/15096,bacteriology,False,True,EXCLUDE,EXCLUDE,google_decisions,0.06203461110051059,0.9379653888994894
+https://lod.nal.usda.gov/nalt/10190,bambermycin,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/16035,basophils,False,True,INCLUDE,INCLUDE,google_decisions,0.9778698746216888,0.02213012537831112
+https://lod.nal.usda.gov/nalt/14478,BCG vaccine,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/291314,behavioral despair tests,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03708767788298147,0.9629123221170184
+https://lod.nal.usda.gov/nalt/295011,beta catenin,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/236670,beta chemokines,True,True,INCLUDE,INCLUDE,google_decisions,0.9913324343475896,0.008667565652410404
+https://lod.nal.usda.gov/nalt/222462,beta-globulins,False,True,INCLUDE,INCLUDE,google_decisions,0.733976175792536,0.266023824207464
+https://lod.nal.usda.gov/nalt/142357,beta-lactoglobulin,False,True,INCLUDE,INCLUDE,google_decisions,0.887660926675943,0.11233907332405706
+https://lod.nal.usda.gov/nalt/409,beverages,False,True,EXCLUDE,EXCLUDE,google_decisions,0.01759214269544156,0.9824078573045584
+https://lod.nal.usda.gov/nalt/17202,binding sites,False,True,EXCLUDE,EXCLUDE,google_decisions,0.11489893989662255,0.8851010601033775
+https://lod.nal.usda.gov/nalt/10240,bioactive properties,False,True,EXCLUDE,EXCLUDE,google_decisions,0.13418805265277522,0.8658119473472248
+https://lod.nal.usda.gov/nalt/316508,bioadhesion,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/293071,biocathodes,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/7812,biochemical compounds,False,True,EXCLUDE,EXCLUDE,google_decisions,0.046701007528399126,0.9532989924716009
+https://lod.nal.usda.gov/nalt/17274,biochemical mechanisms,False,True,EXCLUDE,EXCLUDE,google_decisions,0.05094414294862788,0.9490558570513722
+https://lod.nal.usda.gov/nalt/17227,biochemistry,False,True,EXCLUDE,EXCLUDE,google_decisions,0.017381759173342226,0.9826182408266578
+https://lod.nal.usda.gov/nalt/68518,biocompatibility,False,True,EXCLUDE,EXCLUDE,google_decisions,0.09038800163269001,0.90961199836731
+https://lod.nal.usda.gov/nalt/17402,bioinformatics,False,True,EXCLUDE,EXCLUDE,google_decisions,0.048820918279820325,0.9511790817201796
+https://lod.nal.usda.gov/nalt/114,biological resistance,False,True,EXCLUDE,EXCLUDE,google_decisions,0.022457807774033934,0.9775421922259661
+https://lod.nal.usda.gov/nalt/298013,biological specimen banks,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04523900577895073,0.9547609942210492
+https://lod.nal.usda.gov/nalt/17520,biosensors,False,True,EXCLUDE,EXCLUDE,google_decisions,0.19935244153363943,0.8006475584663606
+https://lod.nal.usda.gov/nalt/334618,birch pollen,False,True,INCLUDE,INCLUDE,google_decisions,0.7602531787686856,0.23974682123131444
+https://lod.nal.usda.gov/nalt/334102,bird pollination,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03044930015642106,0.969550699843579
+https://lod.nal.usda.gov/nalt/18059,blood,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/291434,blood banks,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04941231913262964,0.9505876808673703
+https://lod.nal.usda.gov/nalt/18073,blood cell counts,False,True,EXCLUDE,EXCLUDE,google_decisions,0.43793053968620205,0.562069460313798
+https://lod.nal.usda.gov/nalt/18061,blood cells,False,True,EXCLUDE,EXCLUDE,google_decisions,0.049040864921976735,0.9509591350780232
+https://lod.nal.usda.gov/nalt/10264,blood coagulation,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04624788135072364,0.9537521186492764
+https://lod.nal.usda.gov/nalt/10357,blood group antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9610898931521467,0.03891010684785341
+https://lod.nal.usda.gov/nalt/18063,blood groups,False,True,EXCLUDE,EXCLUDE,google_decisions,0.34028519698772636,0.6597148030122737
+https://lod.nal.usda.gov/nalt/18062,blood plasma,False,True,EXCLUDE,EXCLUDE,google_decisions,0.34296685008163136,0.6570331499183686
+https://lod.nal.usda.gov/nalt/3963,blood proteins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.3249169757078376,0.6750830242921623
+https://lod.nal.usda.gov/nalt/18139,blood serum,False,True,INCLUDE,INCLUDE,google_decisions,0.5411867325317923,0.4588132674682077
+https://lod.nal.usda.gov/nalt/48,bodily secretions and exudates,False,True,EXCLUDE,EXCLUDE,google_decisions,0.24535225258011126,0.7546477474198888
+https://lod.nal.usda.gov/nalt/49,body fluids,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/9528,bone marrow,False,True,EXCLUDE,EXCLUDE,google_decisions,0.425622015840264,0.574377984159736
+https://lod.nal.usda.gov/nalt/18522,bone marrow cells,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/18523,bone marrow transplant,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/18497,bones,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/1786,bovine brucellosis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.09428768478701684,0.9057123152129831
+https://lod.nal.usda.gov/nalt/18973,bovine mastitis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.13165044712872181,0.8683495528712782
+https://lod.nal.usda.gov/nalt/18990,bovine serum albumin,False,True,INCLUDE,INCLUDE,google_decisions,0.8526464742278125,0.1473535257721875
+https://lod.nal.usda.gov/nalt/19669,breast feeding,False,True,INCLUDE,INCLUDE,google_decisions,0.7215604592757541,0.2784395407242459
+https://lod.nal.usda.gov/nalt/19671,breast milk,False,True,INCLUDE,INCLUDE,google_decisions,0.8136841251641352,0.18631587483586476
+https://lod.nal.usda.gov/nalt/336296,broadly neutralizing antibodies,True,True,INCLUDE,INCLUDE,google_decisions,0.983675778086241,0.01632422191375898
+https://lod.nal.usda.gov/nalt/266344,bronchiolitis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.013748010610597423,0.9862519893894026
+https://lod.nal.usda.gov/nalt/20024,bronchitis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.014586034238274271,0.9854139657617258
+https://lod.nal.usda.gov/nalt/20300,buffalo milk,False,True,INCLUDE,INCLUDE,google_decisions,0.5645889917564634,0.4354110082435366
+https://lod.nal.usda.gov/nalt/12933,buffaloes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.015840962387826264,0.9841590376121738
+https://lod.nal.usda.gov/nalt/20540,bursa of Fabricius,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/10461,busulfan,True,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/20827,cadherins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/243947,California mastitis test,False,True,EXCLUDE,EXCLUDE,google_decisions,0.19445504443321254,0.8055449555667874
+https://lod.nal.usda.gov/nalt/21334,callose,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/21140,calnexin,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/21141,calreticulin,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/21519,camel milk,False,True,INCLUDE,INCLUDE,google_decisions,0.5927398108082512,0.4072601891917487
+https://lod.nal.usda.gov/nalt/15452,camels,False,True,EXCLUDE,EXCLUDE,google_decisions,0.005606665124465211,0.9943933348755347
+https://lod.nal.usda.gov/nalt/316946,cancer vaccines,False,True,INCLUDE,INCLUDE,google_decisions,0.676155644838892,0.32384435516110804
+https://lod.nal.usda.gov/nalt/252387,canned milk,False,True,EXCLUDE,EXCLUDE,google_decisions,0.027782532515461738,0.9722174674845383
+https://lod.nal.usda.gov/nalt/17263,carbohydrates,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/153521,cardiolipins,True,True,EXCLUDE,EXCLUDE,google_decisions,0.26669620990118126,0.7333037900988189
+https://lod.nal.usda.gov/nalt/136675,caspase-10,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136677,caspase-11,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136679,caspase-12,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136660,caspase-2,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136662,caspase-3,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136664,caspase-4,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136666,caspase-5,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136669,caspase-6,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136667,caspase-7,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136671,caspase-8,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136674,caspase-9,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136653,caspases,False,True,EXCLUDE,EXCLUDE,google_decisions,0.16113271662820702,0.8388672833717931
+https://lod.nal.usda.gov/nalt/22898,castration,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/243409,CCR1 receptor,False,True,EXCLUDE,EXCLUDE,google_decisions,0.02380439455461069,0.9761956054453893
+https://lod.nal.usda.gov/nalt/243525,CCR10 receptor,False,True,EXCLUDE,EXCLUDE,google_decisions,0.019503719136634366,0.9804962808633657
+https://lod.nal.usda.gov/nalt/243410,CCR2 receptor,False,True,EXCLUDE,EXCLUDE,google_decisions,0.008385639491056612,0.9916143605089434
+https://lod.nal.usda.gov/nalt/243435,CCR3 receptor,False,True,EXCLUDE,EXCLUDE,google_decisions,0.00976598684668485,0.990234013153315
+https://lod.nal.usda.gov/nalt/243444,CCR4 receptor,False,True,EXCLUDE,EXCLUDE,google_decisions,0.08906263738028317,0.9109373626197169
+https://lod.nal.usda.gov/nalt/243453,CCR5 receptor,False,True,EXCLUDE,EXCLUDE,google_decisions,0.006759942597633465,0.9932400574023664
+https://lod.nal.usda.gov/nalt/243463,CCR6 receptor,False,True,EXCLUDE,EXCLUDE,google_decisions,0.011365436530569714,0.9886345634694302
+https://lod.nal.usda.gov/nalt/243478,CCR7 receptor,False,True,EXCLUDE,EXCLUDE,google_decisions,0.030686468901812758,0.9693135310981872
+https://lod.nal.usda.gov/nalt/243493,CCR8 receptor,False,True,EXCLUDE,EXCLUDE,google_decisions,0.014834525584298758,0.9851654744157011
+https://lod.nal.usda.gov/nalt/243508,CCR9 receptor,False,True,EXCLUDE,EXCLUDE,google_decisions,0.013888727436040317,0.9861112725639596
+https://lod.nal.usda.gov/nalt/199659,CD antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9470523389921572,0.052947661007842754
+https://lod.nal.usda.gov/nalt/293046,CD146 antigen,True,True,EXCLUDE,EXCLUDE,google_decisions,0.21640231017612035,0.7835976898238797
+https://lod.nal.usda.gov/nalt/211284,CD18 antigen,True,True,INCLUDE,INCLUDE,google_decisions,0.6511044729952483,0.34889552700475174
+https://lod.nal.usda.gov/nalt/211289,CD29 antigen,True,True,EXCLUDE,EXCLUDE,google_decisions,0.32782337715180665,0.6721766228481934
+https://lod.nal.usda.gov/nalt/323735,CD4 lymphocyte count,False,True,INCLUDE,INCLUDE,google_decisions,0.8069064131228986,0.1930935868771015
+https://lod.nal.usda.gov/nalt/23191,CD4-positive T-lymphocytes,False,True,INCLUDE,INCLUDE,google_decisions,0.9223947356372223,0.07760526436277762
+https://lod.nal.usda.gov/nalt/23199,CD8-positive T-lymphocytes,False,True,INCLUDE,INCLUDE,google_decisions,0.9426711469812278,0.05732885301877212
+https://lod.nal.usda.gov/nalt/120,cell adhesion,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/293054,cell adhesion molecules,False,True,EXCLUDE,EXCLUDE,google_decisions,0.468419210130599,0.531580789869401
+https://lod.nal.usda.gov/nalt/17472,cell biology,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/232248,cell cycle checkpoints,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/3939,cell differentiation,False,True,EXCLUDE,EXCLUDE,google_decisions,0.014708590697072666,0.9852914093029274
+https://lod.nal.usda.gov/nalt/23379,cell lines,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04374352564433693,0.9562564743556632
+https://lod.nal.usda.gov/nalt/9529,cell membranes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.01762510414042681,0.9823748958595733
+https://lod.nal.usda.gov/nalt/15185,cell movement,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/23357,cell proliferation,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0023081143905697484,0.9976918856094302
+https://lod.nal.usda.gov/nalt/23423,cell respiration,False,True,EXCLUDE,EXCLUDE,google_decisions,0.005062580572391977,0.994937419427608
+https://lod.nal.usda.gov/nalt/264819,cell senescence,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/206983,cell viability,False,True,EXCLUDE,EXCLUDE,google_decisions,0.003062146865954724,0.9969378531340453
+https://lod.nal.usda.gov/nalt/294131,cell-matrix junctions,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/10341,cell-mediated immunity,True,True,INCLUDE,INCLUDE,google_decisions,0.9890069422567598,0.010993057743240218
+https://lod.nal.usda.gov/nalt/2895,cells,False,True,EXCLUDE,EXCLUDE,google_decisions,0.016915104808236353,0.9830848951917636
+https://lod.nal.usda.gov/nalt/23496,cellulitis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.02858511726893553,0.9714148827310646
+https://lod.nal.usda.gov/nalt/24711,chemiluminescence immunoassays,True,True,INCLUDE,INCLUDE,google_decisions,0.8933375808781072,0.1066624191218928
+https://lod.nal.usda.gov/nalt/123131,chemoattractants,False,True,INCLUDE,INCLUDE,google_decisions,0.5588598315730177,0.44114016842698234
+https://lod.nal.usda.gov/nalt/236677,chemokine CCL1,True,True,INCLUDE,INCLUDE,google_decisions,0.9631364535943533,0.036863546405646756
+https://lod.nal.usda.gov/nalt/236679,chemokine CCL11,True,True,INCLUDE,INCLUDE,google_decisions,0.9710198027417857,0.02898019725821429
+https://lod.nal.usda.gov/nalt/243281,chemokine CCL13,True,True,INCLUDE,INCLUDE,google_decisions,0.9654877777459933,0.03451222225400681
+https://lod.nal.usda.gov/nalt/243295,chemokine CCL14,True,True,INCLUDE,INCLUDE,google_decisions,0.9836298617261191,0.016370138273880827
+https://lod.nal.usda.gov/nalt/243308,chemokine CCL15,True,True,INCLUDE,INCLUDE,google_decisions,0.9886342642621017,0.011365735737898413
+https://lod.nal.usda.gov/nalt/243321,chemokine CCL16,True,True,INCLUDE,INCLUDE,google_decisions,0.984242140649705,0.015757859350294893
+https://lod.nal.usda.gov/nalt/236680,chemokine CCL17,True,True,INCLUDE,INCLUDE,google_decisions,0.9782371477175327,0.021762852282467375
+https://lod.nal.usda.gov/nalt/228806,chemokine CCL19,True,True,INCLUDE,INCLUDE,google_decisions,0.9843148116562724,0.015685188343727667
+https://lod.nal.usda.gov/nalt/236772,chemokine CCL2,True,True,INCLUDE,INCLUDE,google_decisions,0.9384577524493115,0.0615422475506885
+https://lod.nal.usda.gov/nalt/228807,chemokine CCL20,True,True,INCLUDE,INCLUDE,google_decisions,0.9863820874992506,0.013617912500749388
+https://lod.nal.usda.gov/nalt/236681,chemokine CCL21,True,True,INCLUDE,INCLUDE,google_decisions,0.9704403223700622,0.02955967762993784
+https://lod.nal.usda.gov/nalt/236682,chemokine CCL22,True,True,INCLUDE,INCLUDE,google_decisions,0.9723378173687539,0.027662182631246132
+https://lod.nal.usda.gov/nalt/243337,chemokine CCL23,True,True,INCLUDE,INCLUDE,google_decisions,0.9732727368536462,0.026727263146353826
+https://lod.nal.usda.gov/nalt/236683,chemokine CCL24,True,True,INCLUDE,INCLUDE,google_decisions,0.9573802632522652,0.042619736747734824
+https://lod.nal.usda.gov/nalt/243353,chemokine CCL25,True,True,INCLUDE,INCLUDE,google_decisions,0.9643554278924638,0.03564457210753623
+https://lod.nal.usda.gov/nalt/243365,chemokine CCL26,True,True,INCLUDE,INCLUDE,google_decisions,0.9734160495379194,0.02658395046208067
+https://lod.nal.usda.gov/nalt/236684,chemokine CCL27,True,True,INCLUDE,INCLUDE,google_decisions,0.9748871323906941,0.025112867609305894
+https://lod.nal.usda.gov/nalt/243378,chemokine CCL28,True,True,INCLUDE,INCLUDE,google_decisions,0.9703345971142884,0.029665402885711657
+https://lod.nal.usda.gov/nalt/228804,chemokine CCL3,True,True,INCLUDE,INCLUDE,google_decisions,0.9685637502560341,0.03143624974396589
+https://lod.nal.usda.gov/nalt/228805,chemokine CCL4,True,True,INCLUDE,INCLUDE,google_decisions,0.97093045768241,0.029069542317589958
+https://lod.nal.usda.gov/nalt/236678,chemokine CCL5,True,True,INCLUDE,INCLUDE,google_decisions,0.9275983196195501,0.07240168038044985
+https://lod.nal.usda.gov/nalt/236773,chemokine CCL7,True,True,INCLUDE,INCLUDE,google_decisions,0.9685554432252975,0.031444556774702453
+https://lod.nal.usda.gov/nalt/236774,chemokine CCL8,True,True,INCLUDE,INCLUDE,google_decisions,0.9638151483864151,0.036184851613584784
+https://lod.nal.usda.gov/nalt/236980,chemokine CX3CL1,True,True,INCLUDE,INCLUDE,google_decisions,0.9367645049330094,0.06323549506699062
+https://lod.nal.usda.gov/nalt/236817,chemokine CXCL1,True,True,INCLUDE,INCLUDE,google_decisions,0.9477255024031856,0.05227449759681444
+https://lod.nal.usda.gov/nalt/236823,chemokine CXCL10,True,True,INCLUDE,INCLUDE,google_decisions,0.973902277808829,0.026097722191170996
+https://lod.nal.usda.gov/nalt/236824,chemokine CXCL11,True,True,INCLUDE,INCLUDE,google_decisions,0.970019764828813,0.02998023517118708
+https://lod.nal.usda.gov/nalt/236825,chemokine CXCL12,True,True,INCLUDE,INCLUDE,google_decisions,0.9483296815367773,0.05167031846322271
+https://lod.nal.usda.gov/nalt/236826,chemokine CXCL13,True,True,INCLUDE,INCLUDE,google_decisions,0.9604685524831622,0.03953144751683772
+https://lod.nal.usda.gov/nalt/243643,chemokine CXCL16,True,True,INCLUDE,INCLUDE,google_decisions,0.9725574075557766,0.027442592444223424
+https://lod.nal.usda.gov/nalt/228808,chemokine CXCL2,True,True,INCLUDE,INCLUDE,google_decisions,0.9814953644174983,0.018504635582501674
+https://lod.nal.usda.gov/nalt/243387,chemokine CXCL3,True,True,INCLUDE,INCLUDE,google_decisions,0.9453547752584436,0.054645224741556434
+https://lod.nal.usda.gov/nalt/236818,chemokine CXCL4,True,True,INCLUDE,INCLUDE,google_decisions,0.9323836013669833,0.06761639863301666
+https://lod.nal.usda.gov/nalt/236819,chemokine CXCL5,True,True,INCLUDE,INCLUDE,google_decisions,0.8887467279263155,0.11125327207368453
+https://lod.nal.usda.gov/nalt/236820,chemokine CXCL6,True,True,INCLUDE,INCLUDE,google_decisions,0.7821770396532751,0.21782296034672496
+https://lod.nal.usda.gov/nalt/236821,chemokine CXCL7,True,True,INCLUDE,INCLUDE,google_decisions,0.8782602120654643,0.12173978793453574
+https://lod.nal.usda.gov/nalt/236822,chemokine CXCL9,True,True,INCLUDE,INCLUDE,google_decisions,0.9389485527708543,0.06105144722914574
+https://lod.nal.usda.gov/nalt/24725,chemotaxis,False,True,INCLUDE,INCLUDE,google_decisions,0.8333150538110117,0.16668494618898835
+https://lod.nal.usda.gov/nalt/19672,child nutrition,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04222381947225377,0.9577761805277463
+https://lod.nal.usda.gov/nalt/25209,chitin,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/192151,chitooligosaccharides,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/25211,chitosan,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/25212,chitosanase,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/336371,chromatin immunoprecipitation,True,True,EXCLUDE,EXCLUDE,google_decisions,0.4298691900457843,0.5701308099542156
+https://lod.nal.usda.gov/nalt/136637,chronic dermal exposure,False,True,EXCLUDE,EXCLUDE,google_decisions,0.21778559149431484,0.7822144085056852
+https://lod.nal.usda.gov/nalt/10358,circulating antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.951210430769232,0.048789569230768055
+https://lod.nal.usda.gov/nalt/8968,circulatory system,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/322529,coelomocytes,False,True,INCLUDE,INCLUDE,google_decisions,0.7990257894523344,0.2009742105476656
+https://lod.nal.usda.gov/nalt/28005,colony-stimulating factors,True,True,INCLUDE,INCLUDE,google_decisions,0.9061127342655879,0.09388726573441208
+https://lod.nal.usda.gov/nalt/28030,colostral immunity,True,True,INCLUDE,INCLUDE,google_decisions,0.934952647174285,0.06504735282571504
+https://lod.nal.usda.gov/nalt/18315,colostrum,False,True,INCLUDE,INCLUDE,google_decisions,0.892074649344418,0.10792535065558184
+https://lod.nal.usda.gov/nalt/28345,complement fixation tests,True,True,INCLUDE,INCLUDE,google_decisions,0.9593591349563463,0.04064086504365367
+https://lod.nal.usda.gov/nalt/69545,complementary feeding,False,True,EXCLUDE,EXCLUDE,google_decisions,0.07590378429028394,0.9240962157097161
+https://lod.nal.usda.gov/nalt/28443,concanavalin A,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/28532,conifers,False,True,EXCLUDE,EXCLUDE,google_decisions,0.010367706946350913,0.989632293053649
+https://lod.nal.usda.gov/nalt/192999,contraceptive vaccines,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/28946,copper,False,True,EXCLUDE,EXCLUDE,google_decisions,0.049988592305178346,0.9500114076948216
+https://lod.nal.usda.gov/nalt/10359,coproantigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9283406927343759,0.07165930726562408
+https://lod.nal.usda.gov/nalt/18937,cow colostrum,False,True,INCLUDE,INCLUDE,google_decisions,0.8625772239358501,0.13742277606414993
+https://lod.nal.usda.gov/nalt/16309,cows,False,True,EXCLUDE,EXCLUDE,google_decisions,0.01063989509936256,0.9893601049006375
+https://lod.nal.usda.gov/nalt/329081,CRISPR-associated endonuclease 9,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/318236,CRISPR-associated proteins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/329078,CRISPR-Cas systems,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04807309681750557,0.9519269031824945
+https://lod.nal.usda.gov/nalt/30199,cross immunity,True,True,INCLUDE,INCLUDE,google_decisions,0.9557194296536129,0.04428057034638715
+https://lod.nal.usda.gov/nalt/10346,cross reaction,True,True,INCLUDE,INCLUDE,google_decisions,0.8377055590317889,0.16229444096821108
+https://lod.nal.usda.gov/nalt/619,culture media,False,True,EXCLUDE,EXCLUDE,google_decisions,0.05514992271145757,0.9448500772885424
+https://lod.nal.usda.gov/nalt/30820,curdlan,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/243533,CXCR1 receptor,False,True,EXCLUDE,EXCLUDE,google_decisions,0.09712681658810668,0.9028731834118934
+https://lod.nal.usda.gov/nalt/243552,CXCR2 receptor,False,True,EXCLUDE,EXCLUDE,google_decisions,0.015516383242797815,0.9844836167572022
+https://lod.nal.usda.gov/nalt/243568,CXCR3 receptor,False,True,EXCLUDE,EXCLUDE,google_decisions,0.013798659189084402,0.9862013408109155
+https://lod.nal.usda.gov/nalt/243588,CXCR4 receptor,False,True,EXCLUDE,EXCLUDE,google_decisions,0.02574495714276116,0.9742550428572387
+https://lod.nal.usda.gov/nalt/243614,CXCR5 receptor,False,True,EXCLUDE,EXCLUDE,google_decisions,0.054801110870266165,0.9451988891297338
+https://lod.nal.usda.gov/nalt/243626,CXCR6 receptor,False,True,EXCLUDE,EXCLUDE,google_decisions,0.02919447785505485,0.9708055221449451
+https://lod.nal.usda.gov/nalt/10463,cyclophosphamide,True,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/148746,cyclosporine,True,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/10199,cyclosporins,True,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/19947,cysteine proteinases,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/23202,cytotoxic T-lymphocytes,False,True,INCLUDE,INCLUDE,google_decisions,0.9878413363843314,0.012158663615668664
+https://lod.nal.usda.gov/nalt/10473,cytotoxins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/31608,dairy animals,False,True,EXCLUDE,EXCLUDE,google_decisions,0.15395418859569085,0.8460458114043091
+https://lod.nal.usda.gov/nalt/29756,dairy cows,False,True,EXCLUDE,EXCLUDE,google_decisions,0.025870839774495,0.974129160225505
+https://lod.nal.usda.gov/nalt/142568,dairy goats,False,True,EXCLUDE,EXCLUDE,google_decisions,0.01738895257164235,0.9826110474283577
+https://lod.nal.usda.gov/nalt/9571,dairy products,False,True,EXCLUDE,EXCLUDE,google_decisions,0.26807903623992,0.7319209637600799
+https://lod.nal.usda.gov/nalt/196574,dairy sheep,False,True,EXCLUDE,EXCLUDE,google_decisions,0.012160497745969192,0.9878395022540307
+https://lod.nal.usda.gov/nalt/324130,dairy-free diet,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03525665257270922,0.9647433474272907
+https://lod.nal.usda.gov/nalt/264095,death domain receptors,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/236975,delta chemokines,True,True,INCLUDE,INCLUDE,google_decisions,0.8583922268105982,0.14160777318940188
+https://lod.nal.usda.gov/nalt/10347,dendritic cells,False,True,INCLUDE,INCLUDE,google_decisions,0.9720402619163053,0.027959738083694622
+https://lod.nal.usda.gov/nalt/740,dermal exposure,False,True,EXCLUDE,EXCLUDE,google_decisions,0.44583016649024526,0.5541698335097547
+https://lod.nal.usda.gov/nalt/77695,dermal toxicity,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04325626153257855,0.9567437384674214
+https://lod.nal.usda.gov/nalt/10479,detoxification (processing),False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/6735,diabetes mellitus,False,True,EXCLUDE,EXCLUDE,google_decisions,0.007210788769185347,0.9927892112308146
+https://lod.nal.usda.gov/nalt/199658,differentiation antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.8912943079319178,0.10870569206808223
+https://lod.nal.usda.gov/nalt/290,disease control,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/32788,disease diagnosis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.05704430603805831,0.9429556939619417
+https://lod.nal.usda.gov/nalt/34041,disease prevalence,False,True,EXCLUDE,EXCLUDE,google_decisions,0.024964990794656645,0.9750350092053434
+https://lod.nal.usda.gov/nalt/151,disease resistance,False,True,EXCLUDE,EXCLUDE,google_decisions,0.09698857006706474,0.9030114299329353
+https://lod.nal.usda.gov/nalt/17543,disease surveillance,False,True,EXCLUDE,EXCLUDE,google_decisions,0.02042907730340381,0.9795709226965963
+https://lod.nal.usda.gov/nalt/78062,disease susceptibility,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/1560,DNA,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/11246,DNA fragmentation,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/229478,DNA microarrays,False,True,EXCLUDE,EXCLUDE,google_decisions,0.05540610719125892,0.9445938928087411
+https://lod.nal.usda.gov/nalt/286,drugs,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0035200640434564718,0.9964799359565435
+https://lod.nal.usda.gov/nalt/223,dyes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.056173113598895784,0.9438268864011043
+https://lod.nal.usda.gov/nalt/920,edema,False,True,EXCLUDE,EXCLUDE,google_decisions,0.07814492452383758,0.9218550754761624
+https://lod.nal.usda.gov/nalt/229479,electronic chips,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/36227,electronic nose,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/198343,electronic tongue,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/291318,elevated plus-maze test,False,True,EXCLUDE,EXCLUDE,google_decisions,0.08884654262211976,0.9111534573778802
+https://lod.nal.usda.gov/nalt/210530,elicitors,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0289873407693959,0.971012659230604
+https://lod.nal.usda.gov/nalt/17933,embryo implantation,False,True,EXCLUDE,EXCLUDE,google_decisions,0.05184077388027986,0.9481592261197203
+https://lod.nal.usda.gov/nalt/36807,embryonic stem cells,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/4351,endocrine glands,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03191543687256305,0.968084563127437
+https://lod.nal.usda.gov/nalt/23424,endocytosis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03306462938351015,0.9669353706164898
+https://lod.nal.usda.gov/nalt/298985,endoplasmic reticulum stress,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/23459,endothelial cells,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/37485,enzyme immunoassays,True,True,INCLUDE,INCLUDE,google_decisions,0.9717366662490738,0.028263333750926177
+https://lod.nal.usda.gov/nalt/36291,enzyme-linked immunosorbent assay,True,True,INCLUDE,INCLUDE,google_decisions,0.9775290407042083,0.02247095929579173
+https://lod.nal.usda.gov/nalt/313684,eosin,False,True,EXCLUDE,EXCLUDE,google_decisions,0.11858510773694524,0.8814148922630547
+https://lod.nal.usda.gov/nalt/37512,eosinophils,False,True,INCLUDE,INCLUDE,google_decisions,0.9325589545592989,0.06744104544070115
+https://lod.nal.usda.gov/nalt/37565,epidemiological studies,False,True,EXCLUDE,EXCLUDE,google_decisions,0.023610066002703597,0.9763899339972965
+https://lod.nal.usda.gov/nalt/149,epidemiology,False,True,EXCLUDE,EXCLUDE,google_decisions,0.027420758908762406,0.9725792410912377
+https://lod.nal.usda.gov/nalt/293063,epithelial cell adhesion molecule,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/217757,epitope mapping,True,True,INCLUDE,INCLUDE,google_decisions,0.9536144550685972,0.046385544931402754
+https://lod.nal.usda.gov/nalt/10349,epitopes,True,True,INCLUDE,INCLUDE,google_decisions,0.9602423446245089,0.03975765537549121
+https://lod.nal.usda.gov/nalt/28017,erythropoietin,True,True,EXCLUDE,EXCLUDE,google_decisions,0.4358921399883848,0.5641078600116153
+https://lod.nal.usda.gov/nalt/68498,erythrosine,False,True,EXCLUDE,EXCLUDE,google_decisions,0.029364593979737622,0.9706354060202623
+https://lod.nal.usda.gov/nalt/213360,ethidium,False,True,EXCLUDE,EXCLUDE,google_decisions,0.042641689414516584,0.9573583105854834
+https://lod.nal.usda.gov/nalt/79962,ewe feeding,False,True,EXCLUDE,EXCLUDE,google_decisions,0.007358115971333661,0.9926418840286663
+https://lod.nal.usda.gov/nalt/38845,ewe milk,False,True,INCLUDE,INCLUDE,google_decisions,0.7035765093407047,0.2964234906592953
+https://lod.nal.usda.gov/nalt/38842,ewes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.009246112710601556,0.9907538872893984
+https://lod.nal.usda.gov/nalt/9369,excretory-secretory products,False,True,INCLUDE,INCLUDE,google_decisions,0.5501551936046288,0.4498448063953711
+https://lod.nal.usda.gov/nalt/146655,exine,False,True,EXCLUDE,EXCLUDE,google_decisions,0.24741129016192287,0.7525887098380771
+https://lod.nal.usda.gov/nalt/10360,exoantigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9087690214377286,0.09123097856227134
+https://lod.nal.usda.gov/nalt/200593,exoerythrocytic stage,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0726863138094344,0.9273136861905655
+https://lod.nal.usda.gov/nalt/185361,exopolysaccharides,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/68528,eye irritation tests,False,True,INCLUDE,INCLUDE,google_decisions,0.5259789912289189,0.4740210087710812
+https://lod.nal.usda.gov/nalt/4047,feeding methods,False,True,EXCLUDE,EXCLUDE,google_decisions,0.025045434850686183,0.9749545651493138
+https://lod.nal.usda.gov/nalt/191461,fetal bovine serum,False,True,INCLUDE,INCLUDE,google_decisions,0.7111089200256143,0.2888910799743857
+https://lod.nal.usda.gov/nalt/192164,fetuins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.4769917018755766,0.5230082981244235
+https://lod.nal.usda.gov/nalt/18158,fibrinogen,False,True,EXCLUDE,EXCLUDE,google_decisions,0.08483952705721517,0.9151604729427848
+https://lod.nal.usda.gov/nalt/40080,ficoll,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/296877,fish allergies,False,True,EXCLUDE,EXCLUDE,google_decisions,0.12143747640776921,0.8785625235922307
+https://lod.nal.usda.gov/nalt/276311,Fissurellidae,False,True,EXCLUDE,EXCLUDE,google_decisions,0.07375619270558308,0.9262438072944169
+https://lod.nal.usda.gov/nalt/68538,fixed dose procedure,False,True,EXCLUDE,EXCLUDE,google_decisions,0.05937131695880551,0.9406286830411945
+https://lod.nal.usda.gov/nalt/7687,florfenicol,True,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/8484,flow cytometry,False,True,INCLUDE,INCLUDE,google_decisions,0.814390653280244,0.18560934671975593
+https://lod.nal.usda.gov/nalt/138175,fluorescein,False,True,INCLUDE,INCLUDE,google_decisions,0.6391806786149399,0.36081932138506023
+https://lod.nal.usda.gov/nalt/295790,fluorescein diacetate,False,True,EXCLUDE,EXCLUDE,google_decisions,0.11493309322872963,0.8850669067712703
+https://lod.nal.usda.gov/nalt/303820,fluorescein-5-isothiocyanate,False,True,INCLUDE,INCLUDE,google_decisions,0.8558487883408777,0.14415121165912212
+https://lod.nal.usda.gov/nalt/40702,fluorescence,False,True,EXCLUDE,EXCLUDE,google_decisions,0.11666040139828138,0.8833395986017186
+https://lod.nal.usda.gov/nalt/262830,fluorescence recovery after photobleaching,False,True,EXCLUDE,EXCLUDE,google_decisions,0.08162793398959638,0.9183720660104037
+https://lod.nal.usda.gov/nalt/40705,fluorescent antibody technique,True,True,INCLUDE,INCLUDE,google_decisions,0.9768150331827177,0.023184966817282427
+https://lod.nal.usda.gov/nalt/3057,fluorescent dyes,False,True,INCLUDE,INCLUDE,google_decisions,0.6835531680584912,0.31644683194150874
+https://lod.nal.usda.gov/nalt/40707,fluorescent labeling,False,True,INCLUDE,INCLUDE,google_decisions,0.8936135135992365,0.10638648640076338
+https://lod.nal.usda.gov/nalt/238046,fluorescent proteins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.36226605526571637,0.6377339447342836
+https://lod.nal.usda.gov/nalt/308325,fluorescent substances,False,True,EXCLUDE,EXCLUDE,google_decisions,0.08604527143988722,0.9139547285601127
+https://lod.nal.usda.gov/nalt/277455,fly pollination,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03972882354167291,0.9602711764583272
+https://lod.nal.usda.gov/nalt/40759,foam cells,False,True,EXCLUDE,EXCLUDE,google_decisions,0.19657426047229948,0.8034257395277005
+https://lod.nal.usda.gov/nalt/294139,focal adhesions,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/217947,food allergens,True,True,INCLUDE,INCLUDE,google_decisions,0.5513312325672421,0.4486687674327578
+https://lod.nal.usda.gov/nalt/6560,food allergies,False,True,EXCLUDE,EXCLUDE,google_decisions,0.22381977408553386,0.7761802259144661
+https://lod.nal.usda.gov/nalt/33400,food intolerance,False,True,EXCLUDE,EXCLUDE,google_decisions,0.08554411843941899,0.914455881560581
+https://lod.nal.usda.gov/nalt/10482,food safety,False,True,EXCLUDE,EXCLUDE,google_decisions,0.01135009996161333,0.9886499000383866
+https://lod.nal.usda.gov/nalt/40829,food science,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03069083742244848,0.9693091625775514
+https://lod.nal.usda.gov/nalt/332261,food toxins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.07169559690460188,0.928304403095398
+https://lod.nal.usda.gov/nalt/334298,forensic palynology,False,True,EXCLUDE,EXCLUDE,google_decisions,0.11244676427594955,0.8875532357240503
+https://lod.nal.usda.gov/nalt/41637,fructans,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/303743,fructose 5-dehydrogenase,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/127444,fucoidan,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/6218,fucose,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/217760,fungal antibodies,True,True,INCLUDE,INCLUDE,google_decisions,0.9907004287910033,0.009299571208996686
+https://lod.nal.usda.gov/nalt/10361,fungal antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9663930950525905,0.03360690494740953
+https://lod.nal.usda.gov/nalt/217781,fungal vaccines,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/4973,galactans,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/42159,galacturonans,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/308443,galectins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/228897,gamma chemokines,True,True,INCLUDE,INCLUDE,google_decisions,0.9791415494652708,0.020858450534729164
+https://lod.nal.usda.gov/nalt/18159,gamma-globulins,True,True,INCLUDE,INCLUDE,google_decisions,0.9852291983413607,0.014770801658639369
+https://lod.nal.usda.gov/nalt/28576,gap junctions,False,True,EXCLUDE,EXCLUDE,google_decisions,0.009728888439702278,0.9902711115602978
+https://lod.nal.usda.gov/nalt/298032,gene editing,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/42571,gene silencing,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/34051,gene-for-gene relationship,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/6539,genes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.012471075360052769,0.9875289246399472
+https://lod.nal.usda.gov/nalt/17343,genetic engineering,False,True,EXCLUDE,EXCLUDE,google_decisions,0.008966156765351427,0.9910338432346486
+https://lod.nal.usda.gov/nalt/10351,genetic variation,False,True,EXCLUDE,EXCLUDE,google_decisions,0.024285136604456744,0.9757148633955431
+https://lod.nal.usda.gov/nalt/9222,genetics,False,True,EXCLUDE,EXCLUDE,google_decisions,0.029014036501378983,0.9709859634986211
+https://lod.nal.usda.gov/nalt/291471,genotoxicity tests,False,True,EXCLUDE,EXCLUDE,google_decisions,0.038377686187861644,0.9616223138121385
+https://lod.nal.usda.gov/nalt/20301,ghee,False,True,EXCLUDE,EXCLUDE,google_decisions,0.031094028294420154,0.9689059717055799
+https://lod.nal.usda.gov/nalt/323535,gliotoxins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/42271,globulins,False,True,INCLUDE,INCLUDE,google_decisions,0.5876394816001214,0.4123605183998787
+https://lod.nal.usda.gov/nalt/16831,glucans,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/299910,glycomics,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/12715,glycoproteins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.1532954914652449,0.8467045085347551
+https://lod.nal.usda.gov/nalt/25607,glycosaminoglycans,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/43355,goat milk,False,True,INCLUDE,INCLUDE,google_decisions,0.6776769592634513,0.3223230407365487
+https://lod.nal.usda.gov/nalt/28321,graft compatibility,False,True,EXCLUDE,EXCLUDE,google_decisions,0.10090820697603604,0.8990917930239639
+https://lod.nal.usda.gov/nalt/6679,graft rejection,True,True,INCLUDE,INCLUDE,google_decisions,0.912191875513518,0.08780812448648202
+https://lod.nal.usda.gov/nalt/23447,graft versus host reactions,True,True,INCLUDE,INCLUDE,google_decisions,0.7620389814750445,0.23796101852495558
+https://lod.nal.usda.gov/nalt/28012,granulocyte colony-stimulating factor,True,True,INCLUDE,INCLUDE,google_decisions,0.9802063702025775,0.019793629797422455
+https://lod.nal.usda.gov/nalt/28009,granulocyte-macrophage colony-stimulating factor,True,True,INCLUDE,INCLUDE,google_decisions,0.9646159743405551,0.03538402565944491
+https://lod.nal.usda.gov/nalt/16036,granulocytes,False,True,INCLUDE,INCLUDE,google_decisions,0.9151157390825986,0.08488426091740145
+https://lod.nal.usda.gov/nalt/748,granuloma,False,True,INCLUDE,INCLUDE,google_decisions,0.6951703236709151,0.30482967632908486
+https://lod.nal.usda.gov/nalt/40708,green fluorescent protein,False,True,EXCLUDE,EXCLUDE,google_decisions,0.06522051809314705,0.934779481906853
+https://lod.nal.usda.gov/nalt/3937,growth factors,False,True,EXCLUDE,EXCLUDE,google_decisions,0.12633649176825654,0.8736635082317434
+https://lod.nal.usda.gov/nalt/302394,guaiac,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/137479,Guillain-Barre Syndrome,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/44178,H-Y antigen,True,True,INCLUDE,INCLUDE,google_decisions,0.9681866440740635,0.03181335592593639
+https://lod.nal.usda.gov/nalt/37635,haptens,True,True,INCLUDE,INCLUDE,google_decisions,0.971863422002835,0.028136577997164857
+https://lod.nal.usda.gov/nalt/334296,harmomegathy,False,True,EXCLUDE,EXCLUDE,google_decisions,0.013385818369937174,0.986614181630063
+https://lod.nal.usda.gov/nalt/198903,hay fever,False,True,EXCLUDE,EXCLUDE,google_decisions,0.1757993517226562,0.8242006482773439
+https://lod.nal.usda.gov/nalt/217761,helminth antibodies,True,True,INCLUDE,INCLUDE,google_decisions,0.9946872197206177,0.005312780279382375
+https://lod.nal.usda.gov/nalt/228086,helminth antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9302131293947521,0.06978687060524784
+https://lod.nal.usda.gov/nalt/9354,helminths,False,True,EXCLUDE,EXCLUDE,google_decisions,0.11406613894385798,0.885933861056142
+https://lod.nal.usda.gov/nalt/5132,hemagglutination,True,True,INCLUDE,INCLUDE,google_decisions,0.9258742094577272,0.07412579054227289
+https://lod.nal.usda.gov/nalt/44200,hemagglutination inhibition test,True,True,INCLUDE,INCLUDE,google_decisions,0.9533528046780992,0.046647195321900724
+https://lod.nal.usda.gov/nalt/5135,hemagglutination tests,True,True,INCLUDE,INCLUDE,google_decisions,0.8990350178594768,0.10096498214052317
+https://lod.nal.usda.gov/nalt/5139,hemagglutinins,True,True,INCLUDE,INCLUDE,google_decisions,0.9464115357511842,0.05358846424881583
+https://lod.nal.usda.gov/nalt/17474,hematology,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/28016,hematopoietic cell growth factors,False,True,INCLUDE,INCLUDE,google_decisions,0.8974447124925992,0.10255528750740074
+https://lod.nal.usda.gov/nalt/264113,hematopoietic stem cells,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/300834,heme proteins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.060925400363669495,0.9390745996363304
+https://lod.nal.usda.gov/nalt/45073,hemicellulose,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/247658,hemocyanin,False,True,INCLUDE,INCLUDE,google_decisions,0.5458947742466709,0.4541052257533291
+https://lod.nal.usda.gov/nalt/26359,hemolymph,False,True,EXCLUDE,EXCLUDE,google_decisions,0.15043497052704954,0.8495650294729505
+https://lod.nal.usda.gov/nalt/45100,hemolysins,True,True,INCLUDE,INCLUDE,google_decisions,0.8703129281521943,0.1296870718478057
+https://lod.nal.usda.gov/nalt/216653,hepatitis A antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9749943539099181,0.02500564609008194
+https://lod.nal.usda.gov/nalt/216654,hepatitis B antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9864806025727062,0.013519397427293868
+https://lod.nal.usda.gov/nalt/45135,Hepatitis B virus,False,True,EXCLUDE,EXCLUDE,google_decisions,0.05945679863707388,0.9405432013629261
+https://lod.nal.usda.gov/nalt/216655,hepatitis C antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9579494758669479,0.04205052413305215
+https://lod.nal.usda.gov/nalt/45122,Hepatitis C virus,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04011547756357904,0.9598845224364209
+https://lod.nal.usda.gov/nalt/4813,hepatotoxins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/40960,Hepatovirus A,False,True,EXCLUDE,EXCLUDE,google_decisions,0.042514407392486415,0.9574855926075135
+https://lod.nal.usda.gov/nalt/263906,herd immunity,True,True,INCLUDE,INCLUDE,google_decisions,0.705816724478695,0.2941832755213049
+https://lod.nal.usda.gov/nalt/43663,heterophils,False,True,INCLUDE,INCLUDE,google_decisions,0.5833540297764301,0.41664597022356986
+https://lod.nal.usda.gov/nalt/45636,histiocytes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.3860977548789218,0.6139022451210783
+https://lod.nal.usda.gov/nalt/45637,histiocytosis,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/45640,histochemistry,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/44179,histocompatibility antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9488739803374487,0.05112601966255136
+https://lod.nal.usda.gov/nalt/245702,HLA antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9547879256739621,0.045212074326037924
+https://lod.nal.usda.gov/nalt/254967,honokiol,False,True,EXCLUDE,EXCLUDE,google_decisions,0.1444425379627524,0.8555574620372477
+https://lod.nal.usda.gov/nalt/517,hormones,False,True,EXCLUDE,EXCLUDE,google_decisions,0.037257660135686176,0.9627423398643138
+https://lod.nal.usda.gov/nalt/19673,human colostrum,False,True,INCLUDE,INCLUDE,google_decisions,0.8675330036548383,0.13246699634516163
+https://lod.nal.usda.gov/nalt/19674,human lactation,False,True,EXCLUDE,EXCLUDE,google_decisions,0.26691448859677336,0.7330855114032266
+https://lod.nal.usda.gov/nalt/19679,human milk fat,False,True,INCLUDE,INCLUDE,google_decisions,0.611586781498086,0.38841321850191407
+https://lod.nal.usda.gov/nalt/19680,human milk proteins,False,True,INCLUDE,INCLUDE,google_decisions,0.8936331032889614,0.1063668967110386
+https://lod.nal.usda.gov/nalt/10233,humoral immunity,True,True,INCLUDE,INCLUDE,google_decisions,0.9833102491902396,0.016689750809760477
+https://lod.nal.usda.gov/nalt/23404,hybridomas,True,True,INCLUDE,INCLUDE,google_decisions,0.8088531539464592,0.19114684605354085
+https://lod.nal.usda.gov/nalt/11247,hypersensitive response,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/10345,immune complex diseases,False,True,EXCLUDE,EXCLUDE,google_decisions,0.3808610394235626,0.6191389605764375
+https://lod.nal.usda.gov/nalt/31973,immune evasion,False,True,EXCLUDE,EXCLUDE,google_decisions,0.1712633204629807,0.8287366795370192
+https://lod.nal.usda.gov/nalt/2996,immunity,True,True,INCLUDE,,seed,,
+https://lod.nal.usda.gov/nalt/3926,immunization,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/13162,immunoassays,True,True,INCLUDE,INCLUDE,google_decisions,0.8875119035289762,0.11248809647102372
+https://lod.nal.usda.gov/nalt/46983,immunoblotting,True,True,INCLUDE,INCLUDE,google_decisions,0.8431377960295283,0.15686220397047165
+https://lod.nal.usda.gov/nalt/290558,immunocastration,True,True,EXCLUDE,EXCLUDE,google_decisions,0.37285124161185745,0.6271487583881427
+https://lod.nal.usda.gov/nalt/46984,immunochemistry,True,True,EXCLUDE,EXCLUDE,google_decisions,0.4637558713239187,0.5362441286760813
+https://lod.nal.usda.gov/nalt/28327,immunocompetence,True,True,INCLUDE,INCLUDE,google_decisions,0.9244045387205032,0.07559546127949665
+https://lod.nal.usda.gov/nalt/136991,immunocompromised population,False,True,EXCLUDE,EXCLUDE,google_decisions,0.3192250019402928,0.6807749980597072
+https://lod.nal.usda.gov/nalt/46988,immunocytes,False,True,INCLUDE,INCLUDE,google_decisions,0.9267989296565927,0.07320107034340723
+https://lod.nal.usda.gov/nalt/46985,immunocytochemistry,True,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/46993,immunodiffusion tests,True,True,INCLUDE,INCLUDE,google_decisions,0.9303634129465815,0.0696365870534184
+https://lod.nal.usda.gov/nalt/237362,immunodominant epitopes,True,True,INCLUDE,INCLUDE,google_decisions,0.9684914813384548,0.0315085186615454
+https://lod.nal.usda.gov/nalt/10352,immunogenetics,True,True,INCLUDE,INCLUDE,google_decisions,0.6756592845618345,0.3243407154381655
+https://lod.nal.usda.gov/nalt/146502,immunogenicity,True,True,INCLUDE,INCLUDE,google_decisions,0.9354411412910112,0.06455885870898888
+https://lod.nal.usda.gov/nalt/46873,immunoglobulin A,True,True,INCLUDE,INCLUDE,google_decisions,0.9946290282002799,0.005370971799720174
+https://lod.nal.usda.gov/nalt/313767,immunoglobulin class switching,True,True,INCLUDE,INCLUDE,google_decisions,0.9826569031555318,0.01734309684446824
+https://lod.nal.usda.gov/nalt/46875,immunoglobulin E,True,True,INCLUDE,INCLUDE,google_decisions,0.9871753602790537,0.012824639720946203
+https://lod.nal.usda.gov/nalt/46883,immunoglobulin G,True,True,INCLUDE,INCLUDE,google_decisions,0.9975461567366808,0.002453843263319104
+https://lod.nal.usda.gov/nalt/42596,immunoglobulin genes,True,True,INCLUDE,INCLUDE,google_decisions,0.9328524953878248,0.06714750461217524
+https://lod.nal.usda.gov/nalt/189203,immunoglobulin heavy chains,True,True,INCLUDE,INCLUDE,google_decisions,0.9639542495386222,0.03604575046137774
+https://lod.nal.usda.gov/nalt/189198,immunoglobulin light chains,True,True,INCLUDE,INCLUDE,google_decisions,0.9665276854382218,0.03347231456177832
+https://lod.nal.usda.gov/nalt/46885,immunoglobulin M,True,True,INCLUDE,INCLUDE,google_decisions,0.9895956150920573,0.01040438490794272
+https://lod.nal.usda.gov/nalt/246573,immunoglobulin T,True,True,INCLUDE,INCLUDE,google_decisions,0.9785631601052431,0.021436839894756993
+https://lod.nal.usda.gov/nalt/144668,immunoglobulin Y,True,True,INCLUDE,INCLUDE,google_decisions,0.9898628528701153,0.010137147129884595
+https://lod.nal.usda.gov/nalt/18162,immunoglobulins,True,True,INCLUDE,INCLUDE,google_decisions,0.9916293522236433,0.008370647776356625
+https://lod.nal.usda.gov/nalt/266183,immunoinformatics,True,True,INCLUDE,INCLUDE,google_decisions,0.8963116678728014,0.10368833212719865
+https://lod.nal.usda.gov/nalt/39752,immunologic deficiency syndromes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.12314219027795294,0.876857809722047
+https://lod.nal.usda.gov/nalt/340,immunologic diseases,False,True,EXCLUDE,EXCLUDE,google_decisions,0.08559276359952007,0.9144072364004799
+https://lod.nal.usda.gov/nalt/5138,immunologic factors,True,True,INCLUDE,INCLUDE,google_decisions,0.8333577015526984,0.16664229844730158
+https://lod.nal.usda.gov/nalt/217793,immunologic memory,True,True,INCLUDE,INCLUDE,google_decisions,0.9674907383195782,0.03250926168042174
+https://lod.nal.usda.gov/nalt/237175,immunologic receptors,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/246169,immunological synapse,False,True,INCLUDE,INCLUDE,google_decisions,0.938393612412838,0.061606387587161957
+https://lod.nal.usda.gov/nalt/47004,immunomagnetic separation,True,True,INCLUDE,INCLUDE,google_decisions,0.891913701483053,0.10808629851694683
+https://lod.nal.usda.gov/nalt/203529,immunomodulation,True,True,INCLUDE,INCLUDE,google_decisions,0.965583106955841,0.0344168930441589
+https://lod.nal.usda.gov/nalt/34674,immunomodulators,True,True,INCLUDE,INCLUDE,google_decisions,0.9117184914274888,0.08828150857251114
+https://lod.nal.usda.gov/nalt/325943,immunoperoxidase monolayer assay,True,True,INCLUDE,INCLUDE,google_decisions,0.9760558149503665,0.023944185049633474
+https://lod.nal.usda.gov/nalt/329494,immunophenotype,True,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/329417,immunophenotyping,True,True,INCLUDE,INCLUDE,google_decisions,0.9226284214835506,0.07737157851644953
+https://lod.nal.usda.gov/nalt/217013,immunosensors,False,True,INCLUDE,INCLUDE,google_decisions,0.6865539637686238,0.31344603623137623
+https://lod.nal.usda.gov/nalt/47012,immunostimulants,True,True,INCLUDE,INCLUDE,google_decisions,0.9075040495136318,0.09249595048636818
+https://lod.nal.usda.gov/nalt/83308,immunostimulation (physiological),True,True,INCLUDE,INCLUDE,google_decisions,0.8801531491295008,0.11984685087049912
+https://lod.nal.usda.gov/nalt/46965,immunosuppression,True,True,INCLUDE,INCLUDE,google_decisions,0.8852152677423692,0.11478473225763067
+https://lod.nal.usda.gov/nalt/20596,immunosuppressive agents,True,True,EXCLUDE,EXCLUDE,google_decisions,0.3850444570916945,0.6149555429083056
+https://lod.nal.usda.gov/nalt/10543,immunotherapy,False,True,EXCLUDE,EXCLUDE,google_decisions,0.10230908101598965,0.8976909189840103
+https://lod.nal.usda.gov/nalt/47070,inactivated vaccines,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/18862,infant feeding,False,True,EXCLUDE,EXCLUDE,google_decisions,0.08139488884227213,0.9186051111577278
+https://lod.nal.usda.gov/nalt/19675,infant nutrition,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04404225671539056,0.9559577432846094
+https://lod.nal.usda.gov/nalt/301133,inflammasomes,False,True,INCLUDE,INCLUDE,google_decisions,0.9397304030319772,0.06026959696802282
+https://lod.nal.usda.gov/nalt/758,inflammation,False,True,INCLUDE,INCLUDE,google_decisions,0.6150074722188719,0.3849925277811282
+https://lod.nal.usda.gov/nalt/105991,innate immunity,True,True,INCLUDE,INCLUDE,google_decisions,0.9891682132844574,0.010831786715542574
+https://lod.nal.usda.gov/nalt/37357,insect biology,False,True,EXCLUDE,EXCLUDE,google_decisions,0.006884146662087022,0.993115853337913
+https://lod.nal.usda.gov/nalt/46974,insect immunity,True,True,INCLUDE,INCLUDE,google_decisions,0.8073737474554088,0.19262625254459118
+https://lod.nal.usda.gov/nalt/47468,integrins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.15102022469684534,0.8489797753031546
+https://lod.nal.usda.gov/nalt/293119,intercellular adhesion molecule-1,False,True,EXCLUDE,EXCLUDE,google_decisions,0.336758194472244,0.663241805527756
+https://lod.nal.usda.gov/nalt/23362,intercellular junctions,False,True,EXCLUDE,EXCLUDE,google_decisions,0.05638888593594169,0.9436111140640583
+https://lod.nal.usda.gov/nalt/215226,interferon regulatory factor-1,False,True,INCLUDE,INCLUDE,google_decisions,0.883024751499397,0.11697524850060304
+https://lod.nal.usda.gov/nalt/215227,interferon regulatory factor-2,False,True,INCLUDE,INCLUDE,google_decisions,0.8741139560254202,0.12588604397457975
+https://lod.nal.usda.gov/nalt/215228,interferon regulatory factor-3,False,True,INCLUDE,INCLUDE,google_decisions,0.8150603318106722,0.18493966818932772
+https://lod.nal.usda.gov/nalt/215229,interferon regulatory factor-4,False,True,INCLUDE,INCLUDE,google_decisions,0.8651219493897928,0.1348780506102071
+https://lod.nal.usda.gov/nalt/215230,interferon regulatory factor-5,False,True,INCLUDE,INCLUDE,google_decisions,0.8461985339854169,0.153801466014583
+https://lod.nal.usda.gov/nalt/215231,interferon regulatory factor-6,False,True,INCLUDE,INCLUDE,google_decisions,0.6421419298414158,0.3578580701585841
+https://lod.nal.usda.gov/nalt/215232,interferon regulatory factor-7,False,True,INCLUDE,INCLUDE,google_decisions,0.8638714210415591,0.13612857895844085
+https://lod.nal.usda.gov/nalt/237160,interferon regulatory factor-8,False,True,INCLUDE,INCLUDE,google_decisions,0.9276908825963132,0.0723091174036868
+https://lod.nal.usda.gov/nalt/215223,interferon regulatory factors,False,True,INCLUDE,INCLUDE,google_decisions,0.893361394647437,0.10663860535256292
+https://lod.nal.usda.gov/nalt/143748,interferon-alpha,True,True,INCLUDE,INCLUDE,google_decisions,0.9770484354046675,0.022951564595332576
+https://lod.nal.usda.gov/nalt/207872,interferon-beta,True,True,INCLUDE,INCLUDE,google_decisions,0.9871803802963616,0.012819619703638402
+https://lod.nal.usda.gov/nalt/143747,interferon-gamma,True,True,INCLUDE,INCLUDE,google_decisions,0.9929964988243006,0.0070035011756993115
+https://lod.nal.usda.gov/nalt/46998,interferons,True,True,INCLUDE,INCLUDE,google_decisions,0.9727309756340833,0.027269024365916827
+https://lod.nal.usda.gov/nalt/47496,interleukin-1,True,True,INCLUDE,INCLUDE,google_decisions,0.9727645959706303,0.027235404029369772
+https://lod.nal.usda.gov/nalt/47498,interleukin-10,True,True,INCLUDE,INCLUDE,google_decisions,0.9864578168631705,0.01354218313682961
+https://lod.nal.usda.gov/nalt/47500,interleukin-11,True,True,INCLUDE,INCLUDE,google_decisions,0.9368218846102705,0.06317811538972955
+https://lod.nal.usda.gov/nalt/47502,interleukin-12,True,True,INCLUDE,INCLUDE,google_decisions,0.9919335073798408,0.008066492620159163
+https://lod.nal.usda.gov/nalt/222512,interleukin-13,True,True,INCLUDE,INCLUDE,google_decisions,0.9604964230374555,0.039503576962544425
+https://lod.nal.usda.gov/nalt/237133,interleukin-15,True,True,INCLUDE,INCLUDE,google_decisions,0.9654786242819859,0.03452137571801404
+https://lod.nal.usda.gov/nalt/237134,interleukin-17,True,True,INCLUDE,INCLUDE,google_decisions,0.9751838009222636,0.024816199077736422
+https://lod.nal.usda.gov/nalt/207600,interleukin-18,True,True,INCLUDE,INCLUDE,google_decisions,0.9863284629084037,0.013671537091596212
+https://lod.nal.usda.gov/nalt/211272,interleukin-1alpha,True,True,INCLUDE,INCLUDE,google_decisions,0.983363694933236,0.016636305066763793
+https://lod.nal.usda.gov/nalt/211278,interleukin-1beta,True,True,INCLUDE,INCLUDE,google_decisions,0.9772547973943052,0.02274520260569479
+https://lod.nal.usda.gov/nalt/47504,interleukin-2,True,True,INCLUDE,INCLUDE,google_decisions,0.9778818038393021,0.022118196160697826
+https://lod.nal.usda.gov/nalt/259780,interleukin-21,True,True,INCLUDE,INCLUDE,google_decisions,0.9825405726365496,0.01745942736345042
+https://lod.nal.usda.gov/nalt/237135,interleukin-23,True,True,INCLUDE,INCLUDE,google_decisions,0.9690738966271804,0.030926103372819706
+https://lod.nal.usda.gov/nalt/47506,interleukin-3,True,True,INCLUDE,INCLUDE,google_decisions,0.9683380469207234,0.03166195307927662
+https://lod.nal.usda.gov/nalt/47508,interleukin-4,True,True,INCLUDE,INCLUDE,google_decisions,0.9873833704130577,0.012616629586942409
+https://lod.nal.usda.gov/nalt/47510,interleukin-5,True,True,INCLUDE,INCLUDE,google_decisions,0.9884069242859824,0.011593075714017543
+https://lod.nal.usda.gov/nalt/47512,interleukin-6,True,True,INCLUDE,INCLUDE,google_decisions,0.9768370960189824,0.023162903981017578
+https://lod.nal.usda.gov/nalt/47514,interleukin-7,True,True,INCLUDE,INCLUDE,google_decisions,0.9713590088898588,0.028640991110141168
+https://lod.nal.usda.gov/nalt/47516,interleukin-8,True,True,INCLUDE,INCLUDE,google_decisions,0.9877398926580694,0.012260107341930717
+https://lod.nal.usda.gov/nalt/47518,interleukin-9,True,True,INCLUDE,INCLUDE,google_decisions,0.9812203341598832,0.018779665840116734
+https://lod.nal.usda.gov/nalt/43993,interleukins,True,True,INCLUDE,INCLUDE,google_decisions,0.989191100132638,0.010808899867361974
+https://lod.nal.usda.gov/nalt/6863,islets of Langerhans,False,True,EXCLUDE,EXCLUDE,google_decisions,0.07045109309455447,0.9295489069054457
+https://lod.nal.usda.gov/nalt/6757,isothiocyanates,False,True,EXCLUDE,EXCLUDE,google_decisions,0.11936642114482286,0.8806335788551771
+https://lod.nal.usda.gov/nalt/35497,kallikreins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/276316,keyhole limpet hemocyanin,True,True,INCLUDE,INCLUDE,google_decisions,0.9586654230092698,0.041334576990730176
+https://lod.nal.usda.gov/nalt/48601,Kupffer cells,False,True,INCLUDE,INCLUDE,google_decisions,0.8207364802596124,0.17926351974038754
+https://lod.nal.usda.gov/nalt/34969,labeling techniques,False,True,EXCLUDE,EXCLUDE,google_decisions,0.15328014105667953,0.8467198589433205
+https://lod.nal.usda.gov/nalt/58918954,laboratory animal procedures,False,True,EXCLUDE,EXCLUDE,google_decisions,0.02013794897393237,0.9798620510260676
+https://lod.nal.usda.gov/nalt/9550,laboratory techniques,False,True,EXCLUDE,EXCLUDE,google_decisions,0.02064211467274541,0.9793578853272545
+https://lod.nal.usda.gov/nalt/48737,lactating women,False,True,EXCLUDE,EXCLUDE,google_decisions,0.12851681573443344,0.8714831842655666
+https://lod.nal.usda.gov/nalt/48946,lactoglobulins,False,True,INCLUDE,INCLUDE,google_decisions,0.6562079045859653,0.3437920954140346
+https://lod.nal.usda.gov/nalt/33970,lactose,False,True,EXCLUDE,EXCLUDE,google_decisions,0.12325078906496693,0.876749210935033
+https://lod.nal.usda.gov/nalt/32273,Langerhans cells,False,True,INCLUDE,INCLUDE,google_decisions,0.9312875739011915,0.06871242609880854
+https://lod.nal.usda.gov/nalt/5136,latex agglutination test,True,True,INCLUDE,INCLUDE,google_decisions,0.8574340806286489,0.1425659193713511
+https://lod.nal.usda.gov/nalt/5140,lectins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.2564582913939427,0.7435417086060573
+https://lod.nal.usda.gov/nalt/49697,leptin,False,True,EXCLUDE,EXCLUDE,google_decisions,0.23260893569601127,0.7673910643039886
+https://lod.nal.usda.gov/nalt/223480,leptin receptors,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/235919,leptin replacement therapy,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/68545,lethal concentration 50,False,True,EXCLUDE,EXCLUDE,google_decisions,0.010703789539416576,0.9892962104605834
+https://lod.nal.usda.gov/nalt/231910,leukemia inhibitory factor,True,True,INCLUDE,INCLUDE,google_decisions,0.8568885622291044,0.14311143777089558
+https://lod.nal.usda.gov/nalt/18079,leukocyte count,False,True,INCLUDE,INCLUDE,google_decisions,0.7212165801234066,0.27878341987659333
+https://lod.nal.usda.gov/nalt/39763,leukopenia,False,True,EXCLUDE,EXCLUDE,google_decisions,0.4181608208461138,0.5818391791538862
+https://lod.nal.usda.gov/nalt/261978,ligands,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/23529,lignocellulose,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/209104,lipid A,False,True,INCLUDE,INCLUDE,google_decisions,0.8358172630689088,0.16418273693109117
+https://lod.nal.usda.gov/nalt/281496,lipid transfer proteins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.13788124667453389,0.8621187533254662
+https://lod.nal.usda.gov/nalt/3990,lipids,False,True,EXCLUDE,EXCLUDE,google_decisions,0.055440152952722296,0.9445598470472778
+https://lod.nal.usda.gov/nalt/317540,lipopolysaccharide receptors,False,True,EXCLUDE,EXCLUDE,google_decisions,0.2217823010678767,0.7782176989321234
+https://lod.nal.usda.gov/nalt/50287,lipopolysaccharides,False,True,INCLUDE,INCLUDE,google_decisions,0.7455091146733845,0.2544908853266154
+https://lod.nal.usda.gov/nalt/261791,lipotoxicity,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/13770,live vaccines,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/9344,liver,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04007715850504885,0.9599228414949512
+https://lod.nal.usda.gov/nalt/68546,local lymph node assay,True,True,INCLUDE,INCLUDE,google_decisions,0.8555053664391846,0.14449463356081532
+https://lod.nal.usda.gov/nalt/632,low fat milk,False,True,EXCLUDE,EXCLUDE,google_decisions,0.046043614719146864,0.9539563852808531
+https://lod.nal.usda.gov/nalt/14011,lupus erythematosus,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/18343,lymph,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/26362,lymph flow,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/50915,lymph nodes,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/342,lymphatic diseases,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/20541,lymphatic system,False,True,EXCLUDE,EXCLUDE,google_decisions,0.4425249772117128,0.5574750227882872
+https://lod.nal.usda.gov/nalt/10362,lymphocyte antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.943608367271605,0.05639163272839498
+https://lod.nal.usda.gov/nalt/23192,lymphocyte count,False,True,INCLUDE,INCLUDE,google_decisions,0.7178922773094534,0.2821077226905467
+https://lod.nal.usda.gov/nalt/211305,lymphocyte function-associated antigen-1,True,True,INCLUDE,INCLUDE,google_decisions,0.7442499437100648,0.25575005628993513
+https://lod.nal.usda.gov/nalt/23448,lymphocyte proliferation,True,True,INCLUDE,INCLUDE,google_decisions,0.5518794149335741,0.44812058506642594
+https://lod.nal.usda.gov/nalt/14420,lymphocytes,False,True,INCLUDE,INCLUDE,google_decisions,0.9708497113310814,0.029150288668918577
+https://lod.nal.usda.gov/nalt/31444,lymphokines,True,True,INCLUDE,INCLUDE,google_decisions,0.981946655936707,0.018053344063293026
+https://lod.nal.usda.gov/nalt/50933,lymphotoxin,True,True,INCLUDE,INCLUDE,google_decisions,0.9832975373048974,0.01670246269510248
+https://lod.nal.usda.gov/nalt/46969,macrophage activation,True,True,INCLUDE,INCLUDE,google_decisions,0.9703742115141144,0.02962578848588556
+https://lod.nal.usda.gov/nalt/28007,macrophage colony-stimulating factor,True,True,INCLUDE,INCLUDE,google_decisions,0.9734069648115664,0.026593035188433523
+https://lod.nal.usda.gov/nalt/228801,macrophage inflammatory proteins,True,True,INCLUDE,INCLUDE,google_decisions,0.9477729228522582,0.05222707714774187
+https://lod.nal.usda.gov/nalt/213311,macrophage migration inhibitory factors,True,True,INCLUDE,INCLUDE,google_decisions,0.9716931524998897,0.028306847500110168
+https://lod.nal.usda.gov/nalt/40760,macrophages,False,True,INCLUDE,INCLUDE,google_decisions,0.8872026834783725,0.11279731652162751
+https://lod.nal.usda.gov/nalt/47011,magnetic separation,False,True,EXCLUDE,EXCLUDE,google_decisions,0.06884131549259849,0.9311586845074015
+https://lod.nal.usda.gov/nalt/42599,major histocompatibility complex,True,True,INCLUDE,INCLUDE,google_decisions,0.883355526186422,0.11664447381357804
+https://lod.nal.usda.gov/nalt/14167,malaria,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/271171,malaria vaccines,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/51463,mare milk,False,True,INCLUDE,INCLUDE,google_decisions,0.6443225809406415,0.35567741905935857
+https://lod.nal.usda.gov/nalt/39802,mares,False,True,EXCLUDE,EXCLUDE,google_decisions,0.01141268536670152,0.9885873146332984
+https://lod.nal.usda.gov/nalt/46848,marine toxins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/306976,mark release recapture,True,True,EXCLUDE,EXCLUDE,google_decisions,0.007699276556578889,0.9923007234434212
+https://lod.nal.usda.gov/nalt/23474,mast cells,False,True,INCLUDE,INCLUDE,google_decisions,0.9309769035614964,0.06902309643850364
+https://lod.nal.usda.gov/nalt/28032,maternal immunity,True,True,INCLUDE,INCLUDE,google_decisions,0.962377209623794,0.03762279037620593
+https://lod.nal.usda.gov/nalt/9316,maternal milk,False,True,INCLUDE,INCLUDE,google_decisions,0.7835219917291546,0.21647800827084543
+https://lod.nal.usda.gov/nalt/8450,medicinal properties,False,True,EXCLUDE,EXCLUDE,google_decisions,0.055769885866142746,0.9442301141338572
+https://lod.nal.usda.gov/nalt/276312,Megathura,False,True,INCLUDE,INCLUDE,google_decisions,0.8932339304073327,0.10676606959266743
+https://lod.nal.usda.gov/nalt/276313,Megathura crenulata,False,True,INCLUDE,INCLUDE,google_decisions,0.8583446841065846,0.14165531589341543
+https://lod.nal.usda.gov/nalt/293039,melanoma-specific antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9618310375311444,0.03816896246885556
+https://lod.nal.usda.gov/nalt/334299,melissopalynology,False,True,EXCLUDE,EXCLUDE,google_decisions,0.05709141281053822,0.9429085871894617
+https://lod.nal.usda.gov/nalt/45101,melittin,True,True,INCLUDE,INCLUDE,google_decisions,0.6405871255943085,0.3594128744056914
+https://lod.nal.usda.gov/nalt/1601,membrane glycoproteins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.22478283069910215,0.7752171693008978
+https://lod.nal.usda.gov/nalt/10484,metabolic detoxification,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/17412,metabolomics,False,True,EXCLUDE,EXCLUDE,google_decisions,0.017480870186282825,0.9825191298137171
+https://lod.nal.usda.gov/nalt/28559,metalloproteins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.060845238640176776,0.9391547613598232
+https://lod.nal.usda.gov/nalt/5079,methodology,False,True,EXCLUDE,EXCLUDE,google_decisions,0.018610206419095405,0.9813897935809045
+https://lod.nal.usda.gov/nalt/42658,microarray technology,False,True,EXCLUDE,EXCLUDE,google_decisions,0.08572915566831878,0.9142708443316813
+https://lod.nal.usda.gov/nalt/323561,microbial toxins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/200164,microfilament proteins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.07273029595456121,0.9272697040454387
+https://lod.nal.usda.gov/nalt/631,milk,False,True,INCLUDE,INCLUDE,google_decisions,0.6108321309392761,0.3891678690607238
+https://lod.nal.usda.gov/nalt/245036,milk banks,False,True,INCLUDE,INCLUDE,google_decisions,0.7039852681146198,0.2960147318853802
+https://lod.nal.usda.gov/nalt/201026,milk consumption,False,True,EXCLUDE,EXCLUDE,google_decisions,0.026342530930349373,0.9736574690696507
+https://lod.nal.usda.gov/nalt/245856,milk fatty acids,False,True,EXCLUDE,EXCLUDE,google_decisions,0.059051506221950954,0.940948493778049
+https://lod.nal.usda.gov/nalt/31626,milk industry,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0016942293286772245,0.9983057706713229
+https://lod.nal.usda.gov/nalt/52956,milk prices,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0027348942807109066,0.9972651057192891
+https://lod.nal.usda.gov/nalt/223170,milk protein concentrate,False,True,EXCLUDE,EXCLUDE,google_decisions,0.18358562017323599,0.816414379826764
+https://lod.nal.usda.gov/nalt/9453,milk proteins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.2041450417206573,0.7958549582793426
+https://lod.nal.usda.gov/nalt/31644,milk quality,False,True,EXCLUDE,EXCLUDE,google_decisions,0.02514314870312808,0.9748568512968719
+https://lod.nal.usda.gov/nalt/67797,milk ring tests,True,True,INCLUDE,INCLUDE,google_decisions,0.817584719266817,0.18241528073318306
+https://lod.nal.usda.gov/nalt/26948,molecular cloning,False,True,EXCLUDE,EXCLUDE,google_decisions,0.01131968740379159,0.9886803125962084
+https://lod.nal.usda.gov/nalt/218086,molecular rotors,False,True,EXCLUDE,EXCLUDE,google_decisions,0.01692626773307553,0.9830737322669245
+https://lod.nal.usda.gov/nalt/639,molluscs,False,True,EXCLUDE,EXCLUDE,google_decisions,0.035035449234100416,0.9649645507658996
+https://lod.nal.usda.gov/nalt/236769,monocyte chemoattractant proteins,True,True,INCLUDE,INCLUDE,google_decisions,0.9671117578968629,0.03288824210313719
+https://lod.nal.usda.gov/nalt/49956,monocytes,False,True,INCLUDE,INCLUDE,google_decisions,0.7885968471927735,0.21140315280722655
+https://lod.nal.usda.gov/nalt/146660,mononuclear leukocytes,False,True,INCLUDE,INCLUDE,google_decisions,0.8654332395225481,0.13456676047745175
+https://lod.nal.usda.gov/nalt/325418,monosulcate pollen,False,True,EXCLUDE,EXCLUDE,google_decisions,0.10324195018427218,0.8967580498157278
+https://lod.nal.usda.gov/nalt/53574,mucilages,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/46975,mucosal immunity,True,True,INCLUDE,INCLUDE,google_decisions,0.9729031154583608,0.02709688454163926
+https://lod.nal.usda.gov/nalt/146585,multiprotein complexes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.08880330477010681,0.9111966952298932
+https://lod.nal.usda.gov/nalt/18357,muscle protein,False,True,EXCLUDE,EXCLUDE,google_decisions,0.024008503205565614,0.9759914967944344
+https://lod.nal.usda.gov/nalt/301163,myasthenia gravis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.05931020649802104,0.9406897935019789
+https://lod.nal.usda.gov/nalt/200148,myoblasts,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/43080,myoglobin,False,True,EXCLUDE,EXCLUDE,google_decisions,0.040939223271737796,0.9590607767282622
+https://lod.nal.usda.gov/nalt/39803,nannygoats,False,True,EXCLUDE,EXCLUDE,google_decisions,0.02090462141857096,0.9790953785814291
+https://lod.nal.usda.gov/nalt/137895,nanoparticles,False,True,EXCLUDE,EXCLUDE,google_decisions,0.044479880410189535,0.9555201195898104
+https://lod.nal.usda.gov/nalt/54320,nanotechnology,False,True,EXCLUDE,EXCLUDE,google_decisions,0.017204195092870866,0.9827958049071291
+https://lod.nal.usda.gov/nalt/229298,nasopharyngitis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04109295092749927,0.9589070490725008
+https://lod.nal.usda.gov/nalt/54355,nasopharynx,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/48404,natural killer cells,False,True,INCLUDE,INCLUDE,google_decisions,0.9789265329985835,0.02107346700141655
+https://lod.nal.usda.gov/nalt/307372,necroptosis,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/308313,nematotoxins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/10363,neoplasm antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9312070852934893,0.06879291470651074
+https://lod.nal.usda.gov/nalt/246543,neoplasm cells,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/702,neoplasms,False,True,EXCLUDE,EXCLUDE,google_decisions,0.014602929094819143,0.9853970709051809
+https://lod.nal.usda.gov/nalt/48385,nephrotoxins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/317858,neural stem cells,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/205276,neuromuscular disorders,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/18876,neurotoxins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/47005,neutralization tests,True,True,INCLUDE,INCLUDE,google_decisions,0.9419749333587092,0.05802506664129082
+https://lod.nal.usda.gov/nalt/206471,neutralizing antibodies,True,True,INCLUDE,INCLUDE,google_decisions,0.9910263490056509,0.008973650994349163
+https://lod.nal.usda.gov/nalt/43664,neutrophils,False,True,INCLUDE,INCLUDE,google_decisions,0.8913338460691304,0.10866615393086969
+https://lod.nal.usda.gov/nalt/10364,nuclear antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.955610498119799,0.04438950188020104
+https://lod.nal.usda.gov/nalt/196599,nuclear proteins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03132591766510234,0.9686740823348977
+https://lod.nal.usda.gov/nalt/293157,nucleotide aptamers,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/312451,O-antigens,False,True,INCLUDE,INCLUDE,google_decisions,0.970881215703723,0.02911878429627698
+https://lod.nal.usda.gov/nalt/33967,oligosaccharides,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/10221,opsonins,True,True,INCLUDE,INCLUDE,google_decisions,0.9680166041141031,0.03198339588589698
+https://lod.nal.usda.gov/nalt/234524,oropharynx,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/241511,otitis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.02831718171861176,0.9716828182813882
+https://lod.nal.usda.gov/nalt/287225,pain tests,False,True,EXCLUDE,EXCLUDE,google_decisions,0.14589961178655098,0.8541003882134491
+https://lod.nal.usda.gov/nalt/26789,palate,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/18792,palynology,False,True,EXCLUDE,EXCLUDE,google_decisions,0.08531000269164161,0.9146899973083584
+https://lod.nal.usda.gov/nalt/31335,pancreatic diseases,False,True,EXCLUDE,EXCLUDE,google_decisions,0.008044469394751431,0.9919555306052487
+https://lod.nal.usda.gov/nalt/228021,pancreatic insulitis,False,True,INCLUDE,INCLUDE,google_decisions,0.5447403768914445,0.4552596231085555
+https://lod.nal.usda.gov/nalt/4326,passive immunity,True,True,INCLUDE,INCLUDE,google_decisions,0.9200249529413741,0.07997504705862597
+https://lod.nal.usda.gov/nalt/68549,patch test,True,True,INCLUDE,INCLUDE,google_decisions,0.9022113302827999,0.0977886697172001
+https://lod.nal.usda.gov/nalt/296037,pathogen-associated molecular patterns,False,True,INCLUDE,INCLUDE,google_decisions,0.8232801104730743,0.17671988952692574
+https://lod.nal.usda.gov/nalt/319,pathological processes and conditions,False,True,EXCLUDE,EXCLUDE,google_decisions,0.022729354071404514,0.9772706459285955
+https://lod.nal.usda.gov/nalt/57150,pectins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/14012,pemphigus (skin disease),False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/57341,pentosans,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/4226,peptide hormones,False,True,EXCLUDE,EXCLUDE,google_decisions,0.22862305297551275,0.7713769470244872
+https://lod.nal.usda.gov/nalt/198777,peptide mapping,False,True,EXCLUDE,EXCLUDE,google_decisions,0.11273719408259401,0.8872628059174059
+https://lod.nal.usda.gov/nalt/323595,peptide microarrays,False,True,INCLUDE,INCLUDE,google_decisions,0.9225068969072178,0.07749310309278212
+https://lod.nal.usda.gov/nalt/7813,peptides,False,True,EXCLUDE,EXCLUDE,google_decisions,0.15358041302012257,0.8464195869798774
+https://lod.nal.usda.gov/nalt/206107,peptidoglycans,False,True,EXCLUDE,EXCLUDE,google_decisions,0.097385031747509,0.902614968252491
+https://lod.nal.usda.gov/nalt/244088,periodontitis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.02733096816867567,0.9726690318313242
+https://lod.nal.usda.gov/nalt/50921,Peyer's patches,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/23479,phagocytes,False,True,INCLUDE,INCLUDE,google_decisions,0.9320208731692466,0.06797912683075341
+https://lod.nal.usda.gov/nalt/37025,phagocytosis,True,True,INCLUDE,INCLUDE,google_decisions,0.9684973611309172,0.03150263886908269
+https://lod.nal.usda.gov/nalt/229296,pharyngitis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.035273587308537815,0.9647264126914621
+https://lod.nal.usda.gov/nalt/33561,pharynx,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/6003,phenotype,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/57884,phosphatidylglycerols,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/240795,photosensitivity,False,True,EXCLUDE,EXCLUDE,google_decisions,0.030818876620783937,0.9691811233792161
+https://lod.nal.usda.gov/nalt/57970,phototoxins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/57971,phytotoxins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/17171,pigments,False,True,EXCLUDE,EXCLUDE,google_decisions,0.030881321524322932,0.969118678475677
+https://lod.nal.usda.gov/nalt/334607,pine pollen,False,True,INCLUDE,INCLUDE,google_decisions,0.7128767739897418,0.28712322601025814
+https://lod.nal.usda.gov/nalt/142532,plant disease resistance,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/4063,plant gums,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/889,plant proteins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.11177484859515846,0.8882251514048415
+https://lod.nal.usda.gov/nalt/68395,plant-incorporated protectants,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/217764,plantibodies,True,True,INCLUDE,INCLUDE,google_decisions,0.9800163784840635,0.01998362151593649
+https://lod.nal.usda.gov/nalt/23480,plasma cells,False,True,INCLUDE,INCLUDE,google_decisions,0.9662055703055107,0.033794429694489266
+https://lod.nal.usda.gov/nalt/53239,pleiotropy,False,True,EXCLUDE,EXCLUDE,google_decisions,0.051787464527609406,0.9482125354723906
+https://lod.nal.usda.gov/nalt/89119,pleuropneumonia,False,True,EXCLUDE,EXCLUDE,google_decisions,0.046725299449343574,0.9532747005506563
+https://lod.nal.usda.gov/nalt/89166,pododermatitis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.032305909539842456,0.9676940904601575
+https://lod.nal.usda.gov/nalt/8701,pollen,False,True,INCLUDE,INCLUDE,google_decisions,0.7550913967285734,0.24490860327142666
+https://lod.nal.usda.gov/nalt/304866,pollen analysis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.19663299811094978,0.8033670018890502
+https://lod.nal.usda.gov/nalt/334205,pollen color,False,True,EXCLUDE,EXCLUDE,google_decisions,0.2020748163530895,0.7979251836469105
+https://lod.nal.usda.gov/nalt/304868,pollen competition,False,True,EXCLUDE,EXCLUDE,google_decisions,0.08601332633873347,0.9139866736612666
+https://lod.nal.usda.gov/nalt/42879,pollen germination,False,True,EXCLUDE,EXCLUDE,google_decisions,0.06750898064581656,0.9324910193541834
+https://lod.nal.usda.gov/nalt/307006,pollen loads,False,True,EXCLUDE,EXCLUDE,google_decisions,0.129661455768463,0.870338544231537
+https://lod.nal.usda.gov/nalt/334198,pollen morphology,False,True,EXCLUDE,EXCLUDE,google_decisions,0.09073973094779998,0.9092602690522
+https://lod.nal.usda.gov/nalt/334252,pollen productivity,False,True,EXCLUDE,EXCLUDE,google_decisions,0.05552731910661098,0.9444726808933891
+https://lod.nal.usda.gov/nalt/278567,pollen proteins,False,True,INCLUDE,INCLUDE,google_decisions,0.8884610673080964,0.11153893269190371
+https://lod.nal.usda.gov/nalt/266238,pollen rain,False,True,EXCLUDE,EXCLUDE,google_decisions,0.10764506727448661,0.8923549327255134
+https://lod.nal.usda.gov/nalt/334302,pollen sampling,False,True,EXCLUDE,EXCLUDE,google_decisions,0.23765608473780314,0.7623439152621969
+https://lod.nal.usda.gov/nalt/334269,pollen tetrad,False,True,EXCLUDE,EXCLUDE,google_decisions,0.408288740071519,0.591711259928481
+https://lod.nal.usda.gov/nalt/304872,pollen trapping,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0696336266926355,0.9303663733073646
+https://lod.nal.usda.gov/nalt/59057,pollen tubes,False,True,EXCLUDE,EXCLUDE,google_decisions,0.1170290440316506,0.8829709559683493
+https://lod.nal.usda.gov/nalt/334176,pollen viability,False,True,EXCLUDE,EXCLUDE,google_decisions,0.18830356417381397,0.811696435826186
+https://lod.nal.usda.gov/nalt/334348,pollenkitt,False,True,EXCLUDE,EXCLUDE,google_decisions,0.24669138630635365,0.7533086136936463
+https://lod.nal.usda.gov/nalt/8702,pollinia (pollen),False,True,EXCLUDE,EXCLUDE,google_decisions,0.3103407401454801,0.68965925985452
+https://lod.nal.usda.gov/nalt/10222,polyclonal antibodies,True,True,INCLUDE,INCLUDE,google_decisions,0.9911257271120636,0.008874272887936466
+https://lod.nal.usda.gov/nalt/574,polymers,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/6365,polysaccharides,False,True,EXCLUDE,EXCLUDE,google_decisions,0.15623686186576133,0.8437631381342388
+https://lod.nal.usda.gov/nalt/6366,polyuronides,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/136981,population,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/47006,precipitin tests,True,True,INCLUDE,INCLUDE,google_decisions,0.973323347048633,0.026676652951367074
+https://lod.nal.usda.gov/nalt/34043,prevalence,False,True,EXCLUDE,EXCLUDE,google_decisions,0.004118035801947445,0.9958819641980524
+https://lod.nal.usda.gov/nalt/261849,pro-apoptotic proteins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/286136,profilins,False,True,INCLUDE,INCLUDE,google_decisions,0.7436431698245768,0.2563568301754232
+https://lod.nal.usda.gov/nalt/89615,programmed cell death,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/23384,proliferating cell nuclear antigen,True,True,EXCLUDE,EXCLUDE,google_decisions,0.09282918062055999,0.90717081937944
+https://lod.nal.usda.gov/nalt/213361,propidium,False,True,EXCLUDE,EXCLUDE,google_decisions,0.07350729955700666,0.9264927004429934
+https://lod.nal.usda.gov/nalt/148923,prostate-specific antigen,False,True,EXCLUDE,EXCLUDE,google_decisions,0.42176299039450227,0.5782370096054977
+https://lod.nal.usda.gov/nalt/17200,protein binding,False,True,EXCLUDE,EXCLUDE,google_decisions,0.10091652631334418,0.8990834736866559
+https://lod.nal.usda.gov/nalt/270538,protein denaturation,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03736865176787177,0.9626313482321281
+https://lod.nal.usda.gov/nalt/7779,protein engineering,False,True,EXCLUDE,EXCLUDE,google_decisions,0.021569838354622874,0.9784301616453772
+https://lod.nal.usda.gov/nalt/323575,protein microarrays,False,True,INCLUDE,INCLUDE,google_decisions,0.8435354519709105,0.15646454802908943
+https://lod.nal.usda.gov/nalt/37498,protein subunits,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0528310091961547,0.9471689908038453
+https://lod.nal.usda.gov/nalt/261826,protein tagging,False,True,INCLUDE,INCLUDE,google_decisions,0.8222727746051358,0.1777272253948642
+https://lod.nal.usda.gov/nalt/24642,protein-protein interactions,False,True,EXCLUDE,EXCLUDE,google_decisions,0.08648140568040961,0.9135185943195904
+https://lod.nal.usda.gov/nalt/876,proteins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.28520821998328955,0.7147917800167105
+https://lod.nal.usda.gov/nalt/59177,proteoglycans,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/17414,proteomics,False,True,EXCLUDE,EXCLUDE,google_decisions,0.049518150701770465,0.9504818492982297
+https://lod.nal.usda.gov/nalt/18113,prothrombin,False,True,EXCLUDE,EXCLUDE,google_decisions,0.20450476492003283,0.7954952350799672
+https://lod.nal.usda.gov/nalt/217762,protozoan antibodies,True,True,INCLUDE,INCLUDE,google_decisions,0.9470418132217586,0.05295818677824128
+https://lod.nal.usda.gov/nalt/228083,protozoan antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9413418280185638,0.05865817198143628
+https://lod.nal.usda.gov/nalt/217782,protozoan vaccines,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/327976,pyroptosis,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/46982,radioimmunoassays,True,True,INCLUDE,INCLUDE,google_decisions,0.9693279973320889,0.030672002667911067
+https://lod.nal.usda.gov/nalt/291300,rapamycin,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/4370,receptors,False,True,EXCLUDE,EXCLUDE,google_decisions,0.008975140377630416,0.9910248596223696
+https://lod.nal.usda.gov/nalt/10223,recombinant antibodies,True,True,INCLUDE,INCLUDE,google_decisions,0.9748343098213791,0.025165690178620893
+https://lod.nal.usda.gov/nalt/10365,recombinant antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9721212205680404,0.027878779431959547
+https://lod.nal.usda.gov/nalt/26952,recombinant DNA,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03325842148457285,0.9667415785154271
+https://lod.nal.usda.gov/nalt/42041,recombinant fusion proteins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/42605,reporter genes,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/132367,resistin,False,True,INCLUDE,INCLUDE,google_decisions,0.6590276489479314,0.3409723510520685
+https://lod.nal.usda.gov/nalt/223485,resistin receptors,False,True,EXCLUDE,EXCLUDE,google_decisions,0.007848853176853828,0.9921511468231463
+https://lod.nal.usda.gov/nalt/298136,respiratory burst,False,True,INCLUDE,INCLUDE,google_decisions,0.6784576321399479,0.321542367860052
+https://lod.nal.usda.gov/nalt/347,respiratory tract diseases,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/46970,reticuloendothelial system,False,True,INCLUDE,INCLUDE,google_decisions,0.8836478484216002,0.11635215157839984
+https://lod.nal.usda.gov/nalt/12460,rheumatoid arthritis,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/312868,rhodamines,False,True,EXCLUDE,EXCLUDE,google_decisions,0.052766906035527784,0.9472330939644723
+https://lod.nal.usda.gov/nalt/263926,rhoptry,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/49480,ricin,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/47007,ring tests,True,True,INCLUDE,INCLUDE,google_decisions,0.8441562457025285,0.15584375429747152
+https://lod.nal.usda.gov/nalt/24538,Roquefort cheese,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03554472484001512,0.9644552751599847
+https://lod.nal.usda.gov/nalt/273857,rose bengal,False,True,INCLUDE,INCLUDE,google_decisions,0.5557314549999868,0.4442685450000133
+https://lod.nal.usda.gov/nalt/59179,schizophyllan,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/29317,scleroglucan,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/266333,secondary infection,False,True,EXCLUDE,EXCLUDE,google_decisions,0.029230880717680575,0.9707691192823193
+https://lod.nal.usda.gov/nalt/17521,sensors (equipment),False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/34032,serodiagnosis,False,True,INCLUDE,INCLUDE,google_decisions,0.9674900820476122,0.03250991795238782
+https://lod.nal.usda.gov/nalt/142425,serological surveys,False,True,INCLUDE,INCLUDE,google_decisions,0.7598743624518253,0.24012563754817473
+https://lod.nal.usda.gov/nalt/10226,seroprevalence,False,True,INCLUDE,INCLUDE,google_decisions,0.8690181678488266,0.13098183215117346
+https://lod.nal.usda.gov/nalt/10353,serotypes,False,True,INCLUDE,INCLUDE,google_decisions,0.5348521610798689,0.4651478389201311
+https://lod.nal.usda.gov/nalt/6033,serum albumin,False,True,EXCLUDE,EXCLUDE,google_decisions,0.2051627414306058,0.7948372585693942
+https://lod.nal.usda.gov/nalt/238115,sex hormone-binding globulin,False,True,EXCLUDE,EXCLUDE,google_decisions,0.10345777123556212,0.8965422287644378
+https://lod.nal.usda.gov/nalt/334289,sexine,False,True,EXCLUDE,EXCLUDE,google_decisions,0.08853744161255803,0.911462558387442
+https://lod.nal.usda.gov/nalt/291266,sheep cheese,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03498099840623567,0.9650190015937642
+https://lod.nal.usda.gov/nalt/6032,simple proteins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.025944292571762017,0.9740557074282379
+https://lod.nal.usda.gov/nalt/35050,skeletal muscle,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/633,skim milk,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03962155742705311,0.960378442572947
+https://lod.nal.usda.gov/nalt/311643,skin prick tests,True,True,INCLUDE,INCLUDE,google_decisions,0.9343578545382987,0.06564214546170143
+https://lod.nal.usda.gov/nalt/32456,skin tests,True,True,INCLUDE,INCLUDE,google_decisions,0.9156724949642496,0.08432750503575052
+https://lod.nal.usda.gov/nalt/10366,somatic antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9643383139721019,0.03566168602789818
+https://lod.nal.usda.gov/nalt/51651,sow milk,False,True,INCLUDE,INCLUDE,google_decisions,0.6187237413522394,0.38127625864776055
+https://lod.nal.usda.gov/nalt/39804,sows,False,True,EXCLUDE,EXCLUDE,google_decisions,0.019043345229928683,0.9809566547700713
+https://lod.nal.usda.gov/nalt/9348,spleen,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/23483,splenocytes,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/233513,spore traps,False,True,EXCLUDE,EXCLUDE,google_decisions,0.14860450643896955,0.8513954935610305
+https://lod.nal.usda.gov/nalt/252751,sporopollenin,False,True,EXCLUDE,EXCLUDE,google_decisions,0.2600788197399273,0.7399211802600728
+https://lod.nal.usda.gov/nalt/45058,stem cell factor,False,True,INCLUDE,INCLUDE,google_decisions,0.8009357008254362,0.19906429917456372
+https://lod.nal.usda.gov/nalt/23484,stem cells,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/262790,sterilizing immunity,True,True,INCLUDE,INCLUDE,google_decisions,0.9498380325037147,0.050161967496285216
+https://lod.nal.usda.gov/nalt/39571,strains,False,True,EXCLUDE,EXCLUDE,google_decisions,0.04303624906635711,0.9569637509336428
+https://lod.nal.usda.gov/nalt/295854,subgenotype,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03361824579349473,0.9663817542065054
+https://lod.nal.usda.gov/nalt/57373,subunit vaccines,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/10367,superantigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9330628214886463,0.06693717851135372
+https://lod.nal.usda.gov/nalt/65243,suppressor cells,False,True,INCLUDE,INCLUDE,google_decisions,0.928688206800119,0.0713117931998811
+https://lod.nal.usda.gov/nalt/10368,surface antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9552670728733438,0.04473292712665615
+https://lod.nal.usda.gov/nalt/327224,surfactant proteins,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/6683,surgical transplantation,False,True,EXCLUDE,EXCLUDE,google_decisions,0.041972531557066706,0.9580274684429334
+https://lod.nal.usda.gov/nalt/56065,sweetbreads,False,True,EXCLUDE,EXCLUDE,google_decisions,0.13648065484090152,0.8635193451590985
+https://lod.nal.usda.gov/nalt/54683,synapse,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/54717,synaptic transmission,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/198202,synthetic vaccines,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/295041,T-cell lymphoma,False,True,EXCLUDE,EXCLUDE,google_decisions,0.03175002053580945,0.9682499794641906
+https://lod.nal.usda.gov/nalt/23197,T-lymphocytes,False,True,INCLUDE,INCLUDE,google_decisions,0.9857632385181945,0.014236761481805488
+https://lod.nal.usda.gov/nalt/131695,tacrolimus,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/24726,taxis (physiology),False,True,EXCLUDE,EXCLUDE,google_decisions,0.049266141794283055,0.950733858205717
+https://lod.nal.usda.gov/nalt/65524,teats,False,True,EXCLUDE,EXCLUDE,google_decisions,0.08737612977261434,0.9126238702273856
+https://lod.nal.usda.gov/nalt/43422,testes,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/9116,testicular development,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/1019,therapeutics,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/50922,thoracic duct,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/18114,thrombin,False,True,EXCLUDE,EXCLUDE,google_decisions,0.19669416467536274,0.8033058353246372
+https://lod.nal.usda.gov/nalt/216221,thrombopoietin,True,True,INCLUDE,INCLUDE,google_decisions,0.8351608142466569,0.16483918575334303
+https://lod.nal.usda.gov/nalt/50929,thymocytes,False,True,INCLUDE,INCLUDE,google_decisions,0.7684794543220553,0.23152054567794467
+https://lod.nal.usda.gov/nalt/65981,thymosin,False,True,INCLUDE,INCLUDE,google_decisions,0.9723854364939665,0.027614563506033498
+https://lod.nal.usda.gov/nalt/37012,thymus gland,False,True,INCLUDE,INCLUDE,google_decisions,0.9349664576907052,0.06503354230929494
+https://lod.nal.usda.gov/nalt/223582,thymus hormone receptors,False,True,EXCLUDE,EXCLUDE,google_decisions,0.1446378138228658,0.8553621861771342
+https://lod.nal.usda.gov/nalt/45926,thymus hormones,False,True,INCLUDE,INCLUDE,google_decisions,0.8440370156795678,0.15596298432043215
+https://lod.nal.usda.gov/nalt/9351,tonsils,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/1780,toxic substances,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/3967,toxicity,False,True,EXCLUDE,EXCLUDE,google_decisions,0.041717798280136956,0.9582822017198631
+https://lod.nal.usda.gov/nalt/55215,toxigenesis,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/10551,toxins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.403329062583475,0.5966709374165249
+https://lod.nal.usda.gov/nalt/34679,toxoids,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/34250,transcription factors,False,True,EXCLUDE,EXCLUDE,google_decisions,0.0694290295017011,0.930570970498299
+https://lod.nal.usda.gov/nalt/11346,transdermal application,False,True,EXCLUDE,EXCLUDE,google_decisions,0.01657709086906063,0.9834229091309394
+https://lod.nal.usda.gov/nalt/17197,transport proteins,False,True,EXCLUDE,EXCLUDE,google_decisions,0.11845758530514872,0.8815424146948513
+https://lod.nal.usda.gov/nalt/334267,tricolporate pollen,False,True,EXCLUDE,EXCLUDE,google_decisions,0.1684282824945037,0.8315717175054963
+https://lod.nal.usda.gov/nalt/34050,trypanotolerance,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/15118,tuberculin,True,True,INCLUDE,INCLUDE,google_decisions,0.9088006421204328,0.09119935787956727
+https://lod.nal.usda.gov/nalt/14191,tuberculosis,False,True,EXCLUDE,EXCLUDE,google_decisions,0.012405126023926294,0.9875948739760737
+https://lod.nal.usda.gov/nalt/66077,tumor necrosis factor-alpha,True,True,INCLUDE,INCLUDE,google_decisions,0.9940129542482063,0.00598704575179378
+https://lod.nal.usda.gov/nalt/20756,tumor necrosis factors,True,True,INCLUDE,INCLUDE,google_decisions,0.9793005506569104,0.02069944934308951
+https://lod.nal.usda.gov/nalt/261837,tumor suppressor protein p53,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/331936,US Food Allergen Labeling and Consumer Protection Act,False,True,EXCLUDE,EXCLUDE,google_decisions,0.05284370014981123,0.9471562998501887
+https://lod.nal.usda.gov/nalt/9239,vaccination,False,True,EXCLUDE,EXCLUDE,google_decisions,0.15221798150905094,0.8477820184909491
+https://lod.nal.usda.gov/nalt/4236,vaccine adjuvants,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/42647,varietal resistance,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/312885,vascular cell adhesion molecules,False,True,INCLUDE,INCLUDE,google_decisions,0.8355951896285494,0.16440481037145047
+https://lod.nal.usda.gov/nalt/217763,viral antibodies,True,True,INCLUDE,INCLUDE,google_decisions,0.9899594705660792,0.0100405294339208
+https://lod.nal.usda.gov/nalt/10369,viral antigens,True,True,INCLUDE,INCLUDE,google_decisions,0.9814724870150546,0.01852751298494538
+https://lod.nal.usda.gov/nalt/217783,viral vaccines,False,False,EXCLUDE,,unreached,,
+https://lod.nal.usda.gov/nalt/1138,viruses,False,True,EXCLUDE,EXCLUDE,google_decisions,0.02262574198158682,0.9773742580184132
+https://lod.nal.usda.gov/nalt/18198,Western blotting,True,True,INCLUDE,INCLUDE,google_decisions,0.887343081564076,0.11265691843592406
+https://lod.nal.usda.gov/nalt/634,whole milk,False,True,EXCLUDE,EXCLUDE,google_decisions,0.019618431028882905,0.9803815689711171
+https://lod.nal.usda.gov/nalt/230707,yellow fluorescent protein,False,True,EXCLUDE,EXCLUDE,google_decisions,0.07008575179205846,0.9299142482079414

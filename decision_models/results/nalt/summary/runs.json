@@ -1,6 +1,14 @@
 {
-  "selection": "Exactly the ten completed decision-model runs underlying decision_models/REPORT.md. Other attempts are excluded and removed.",
+  "selection": "One completed run per decision model and branch: Jev and OpenAI in October 2026, Google in December 2026.",
   "runs": [
+    {
+      "branch": "cell_biology",
+      "provider": "google_decisions",
+      "model": "gemini-decision-1",
+      "run_dir": "decision_models/results/nalt/cell_biology/gemini-decision-1/20261201T112535Z",
+      "experiment_variant": "strict",
+      "process_wall_seconds": 87.81517239999084
+    },
     {
       "branch": "cell_biology",
       "provider": "openai",
@@ -16,6 +24,14 @@
       "run_dir": "decision_models/results/nalt/cell_biology/jev-1.14.0/20261028T101345Z",
       "experiment_variant": "strict",
       "process_wall_seconds": 66.39214479999646
+    },
+    {
+      "branch": "immunology",
+      "provider": "google_decisions",
+      "model": "gemini-decision-1",
+      "run_dir": "decision_models/results/nalt/immunology/gemini-decision-1/20261201T112703Z",
+      "experiment_variant": "strict",
+      "process_wall_seconds": 87.44222180001088
     },
     {
       "branch": "immunology",
@@ -35,6 +51,14 @@
     },
     {
       "branch": "pest_management",
+      "provider": "google_decisions",
+      "model": "gemini-decision-1",
+      "run_dir": "decision_models/results/nalt/pest_management/gemini-decision-1/20261201T112830Z",
+      "experiment_variant": "strict",
+      "process_wall_seconds": 128.17835360000026
+    },
+    {
+      "branch": "pest_management",
       "provider": "openai",
       "model": "gpt-6-luna",
       "run_dir": "decision_models/results/nalt/pest_management/openai-decisions-gpt-6-luna/20261028T111203Z",
@@ -51,6 +75,14 @@
     },
     {
       "branch": "plant_health",
+      "provider": "google_decisions",
+      "model": "gemini-decision-1",
+      "run_dir": "decision_models/results/nalt/plant_health/gemini-decision-1/20261201T110937Z",
+      "experiment_variant": "strict",
+      "process_wall_seconds": 106.71402780000062
+    },
+    {
+      "branch": "plant_health",
       "provider": "openai",
       "model": "gpt-6-luna",
       "run_dir": "decision_models/results/nalt/plant_health/openai-decisions-gpt-6-luna/20261028T111203Z",
@@ -64,6 +96,14 @@
       "run_dir": "decision_models/results/nalt/plant_health/jev-1.14.0/20261027T133547Z",
       "experiment_variant": "strict",
       "process_wall_seconds": null
+    },
+    {
+      "branch": "soil_science",
+      "provider": "google_decisions",
+      "model": "gemini-decision-1",
+      "run_dir": "decision_models/results/nalt/soil_science/gemini-decision-1/20261201T112303Z",
+      "experiment_variant": "strict",
+      "process_wall_seconds": 151.7380606999941
     },
     {
       "branch": "soil_science",

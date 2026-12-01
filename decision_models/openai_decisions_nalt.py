@@ -154,6 +154,12 @@ def attach_usage(record: dict) -> None:
 
 
 class DecisionsClassifier:
+    endpoint = ENDPOINT
+    price_date = PRICE_DATE
+    rates = RATES
+    max_retry_wait = 30
+    record_usage = staticmethod(attach_usage)
+
     def __init__(self, api_key: str, output_dir: Path, exclude_desalination_on_refusal: bool = False,
                  request_builder=None, record_prefix: str = ""):
         if not api_key or any(char in api_key for char in "\r\n"):
@@ -163,14 +169,31 @@ class DecisionsClassifier:
         self.request_builder = request_builder or build_request
         self.record_prefix = record_prefix
 
+    def request_headers(self, client_id: str, credential: str) -> dict:
+        return {"Authorization": f"Bearer {credential}" if credential != "[REDACTED]" else credential,
+                "Content-Type": "application/json", "Accept": "application/json", "X-Client-Request-Id": client_id}
+
+    def parse_answers(self, record, batch, iteration, number):
+        rows = parse_response(record.get("response"), batch, iteration, number, self.exclude_desalination_on_refusal)
+        record["refusal_overrides"] = [{key: row[key] for key in
+            ("uri", "classification", "candidate_number", "decision_source", "override_reason")}
+            for row in rows if row["decision_source"] == "user_refusal_override"]
+        return rows
+
+    def retry_delay(self, record: dict, default: float) -> float:
+        delay = shared.response_headers(record["http_metadata"]).get("retry-after", "")
+        try:
+            return max(default, float(delay))
+        except ValueError:
+            return default
+
     def post(self, body: bytes, client_request_id: str, metadata: dict) -> tuple[int, bytes]:
-        headers = (f"Authorization: Bearer {self.api_key}\nContent-Type: application/json\nAccept: application/json\n"
-                   f"X-Client-Request-Id: {client_request_id}\n")
+        headers = "".join(f"{name}: {value}\n" for name, value in self.request_headers(client_request_id, self.api_key).items())
         with shared.request_body_file(body) as body_path:
             completed = subprocess.run(
                 ["curl.exe" if sys.platform == "win32" else "curl", "--silent", "--show-error", "--connect-timeout", "10",
                  "--max-time", "60", "--request", "POST", "--header", "@-", "--data-binary", f"@{body_path}",
-                 "--dump-header", "-", "--write-out", shared.CURL_METADATA_MARKER.decode() + "%{json}", ENDPOINT],
+                 "--dump-header", "-", "--write-out", shared.CURL_METADATA_MARKER.decode() + "%{json}", self.endpoint],
                 input=headers.encode("utf-8"), capture_output=True, timeout=70,
                 creationflags=subprocess.CREATE_NO_WINDOW if sys.platform == "win32" else 0)
         body = b""
@@ -192,11 +215,11 @@ class DecisionsClassifier:
         for attempt in range(1, 4):
             client_id = str(uuid.uuid4())
             record = {"started_at_utc": utc_now(), "iteration": iteration, "batch": number, "attempt": attempt,
-                      "candidate_count": len(batch), "endpoint": ENDPOINT, "method": "POST", "transport": "curl",
+                      "candidate_count": len(batch), "endpoint": self.endpoint, "method": "POST", "transport": "curl",
                       "requested_model": model, "client_request_id": client_id,
-                      "request_headers": {"Authorization": "[REDACTED]", "Content-Type": "application/json", "Accept": "application/json", "X-Client-Request-Id": client_id},
+                      "request_headers": self.request_headers(client_id, "[REDACTED]"),
                       "request_body_bytes": len(body), "request_sha256": hashlib.sha256(body).hexdigest(),
-                      "http_metadata": {}, "price_checked_on": PRICE_DATE, "rates_usd_per_million": RATES}
+                      "http_metadata": {}, "price_checked_on": self.price_date, "rates_usd_per_million": self.rates}
             started, retry_after, retryable = time.perf_counter(), 2 ** attempt, False
             try:
                 status, raw = self.post(body, client_id, record["http_metadata"])
@@ -209,21 +232,12 @@ class DecisionsClassifier:
                 except ValueError:
                     record["response_text"] = sanitized.decode("utf-8", errors="replace")
                 if status == 200:
-                    rows = parse_response(record.get("response"), batch, iteration, number,
-                                          self.exclude_desalination_on_refusal)
-                    record["refusal_overrides"] = [{key: row[key] for key in
-                        ("uri", "classification", "candidate_number", "decision_source", "override_reason")}
-                        for row in rows if row["decision_source"] == "user_refusal_override"]
+                    rows = self.parse_answers(record, batch, iteration, number)
                     record["status"] = "success"
                 else:
                     record["status"] = "http_error"
                     retryable = status in {408, 429, 500, 502, 503, 504, 529}
-                    delay = shared.response_headers(record["http_metadata"]).get("retry-after", "")
-                    if delay:
-                        try:
-                            retry_after = max(retry_after, float(delay))
-                        except ValueError:
-                            pass
+                    retry_after = self.retry_delay(record, retry_after)
             except (OSError, subprocess.TimeoutExpired) as error:
                 record.update(status="connection_error", error_type=type(error).__name__,
                               error_message=str(error).replace(self.api_key, "[REDACTED]"))
@@ -231,12 +245,14 @@ class DecisionsClassifier:
             except (ValueError, TypeError) as error:
                 record.update(status="invalid_response", error_type=type(error).__name__, error_message=str(error))
             record.update(elapsed_seconds=time.perf_counter() - started, finished_at_utc=utc_now())
-            attach_usage(record)
+            self.record_usage(record)
+            will_retry = retryable and attempt < 3 and retry_after <= self.max_retry_wait
+            record["retry_backoff_seconds"] = retry_after if will_retry else 0
             shared.write_record(self.output_dir, prefix + f".attempt_{attempt:02d}.json", record)
             if record["status"] == "success":
                 return rows
-            if not retryable or attempt == 3 or retry_after > 30:
-                raise RuntimeError(f"OpenAI Decisions failed: layer {iteration}, batch {number}, {record['status']}, HTTP {record.get('http_status')}")
+            if not will_retry:
+                raise RuntimeError(f"{model} failed: layer {iteration}, batch {number}, {record['status']}, HTTP {record.get('http_status')}")
             time.sleep(retry_after)
         raise RuntimeError("Attempts exhausted")
 
@@ -303,25 +319,27 @@ def summarize_usage(directory: Path, bfs_seconds: float | None) -> dict:
             "cost_note": "Estimate for global endpoint, short context, default 30m cache TTL; unknown usage is not zero. Output is free. Cache reads/writes are subsets of input tokens."}
 
 
-def replay_jev(index, preset, prompt_path, exclusions, examples_path, directory):
+def replay_decision_run(index, preset, prompt_path, exclusions, examples_path, directory, model, provider):
     manifest, detail = read_json(directory / "manifest.json"), read_json(directory / "metrics.json")
-    if manifest["source_sha256"] != shared.SOURCE_SHA256 or manifest["prompt_file_sha256"] != file_hash(prompt_path):
-        raise ValueError("Jev source or prompt differs")
+    if (manifest["requested_model"] != model or manifest["source_sha256"] != shared.SOURCE_SHA256
+            or manifest["prompt_file_sha256"] != file_hash(prompt_path)):
+        raise ValueError(f"{model} model, source or prompt differs")
     if manifest["examples_sha256"] != file_hash(examples_path) or set(detail["exclude_evaluation_uris"]) != set(map(str, exclusions)):
-        raise ValueError("Jev held-out examples differ")
+        raise ValueError(f"{model} held-out examples differ")
     rows = read_csv(directory / "decisions.csv")
     mapping = {row["uri"]: row for row in rows}
 
     def cached(*, nodes, **_):
         return [{**node, "classification": mapping[node["uri"]]["classification"],
-                 "confidence": float(mapping[node["uri"]]["provider_confidence"])} for node in nodes]
+                 "confidence": float(mapping[node["uri"]]["provider_confidence"])
+                 if mapping[node["uri"]]["provider_confidence"] else None} for node in nodes]
 
-    replay = shared.run_bfs(index, preset, prompt_path, exclusions, examples_path, cached, "jev-1.14.0", "typesafe")
+    replay = shared.run_bfs(index, preset, prompt_path, exclusions, examples_path, cached, model, provider)
     if replay["metrics"] != detail["metrics"] or replay["iterations"] != detail["iterations"]:
-        raise ValueError("Jev replay differs")
+        raise ValueError(f"{model} replay differs")
     if {row["uri"] for row in replay["all_visited"]} != set(mapping):
-        raise ValueError("Jev visited set differs")
-    return {"model": "jev-1.14.0", "metrics": detail["metrics"],
+        raise ValueError(f"{model} visited set differs")
+    return {"model": model, "metrics": detail["metrics"],
             "included": sorted(row["uri"] for row in rows if row["classification"] == "INCLUDE"), "visited": sorted(mapping),
             "artifact": (directory / "metrics.json").relative_to(ROOT).as_posix(),
             "hashes": {path.relative_to(ROOT).as_posix(): file_hash(path) for path in directory.rglob("*")
@@ -453,7 +471,7 @@ def run_branch(branch: str, directory: Path, prepare_only: bool = False,
         exclusions = nalt.resolve_example_candidate_uris(index, examples)
         stage = time.perf_counter()
         baselines = shared.replay_baselines(index, preset, prompt_path, exclusions, examples)
-        baselines.append(replay_jev(index, preset, prompt_path, exclusions, examples, old_run))
+        baselines.append(replay_decision_run(index, preset, prompt_path, exclusions, examples, old_run, "jev-1.14.0", "typesafe"))
         manifest["baseline_replay_seconds"] = time.perf_counter() - stage
         write_json(directory / "preflight.json", {"source_triples": len(graph), "baselines": baselines,
                                                    "exclusions": sorted(map(str, exclusions)), "same_jev_settings": True})
